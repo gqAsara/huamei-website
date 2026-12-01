@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01",
+  "title": "Where should I put a USPS shipping label on a box?",
+  "summary": "Place the entire label flat on one face of the box so the address and every barcode are visible together.",
+  "items": [
+    {
+      "title": "Where should I put a USPS shipping label on a box?",
+      "summary": "For a package you’re mailing within the U.S. with USPS Click-N-Ship, place the entire label flat on one face of the box. Before you stick it down, check that all four corners fit. If the label would wrap around an edge, try a wider face.",
+      "buyerNote": "If you printed the label on plain paper, use clear packing tape along all four edges. Leave each barcode free of tape, including clear tape. For Priority Mail Express, also leave the area marked “Postal Use” uncovered.",
+      "sourceName": "United States Postal Service",
+      "sourceUrl": "https://faq.usps.com/articles/Knowledge/How-do-I-print-a-Click-N-Ship-label",
+      "sourceDate": "2026-12-01",
+      "kind": "question",
+      "image": {
+        "url": "/news-media/barcode-label-on-a-box.jpg",
+        "alt": "A person holds a phone over a QR code and barcode on a label lying flat on the lid of a cardboard box.",
+        "credit": "Kampus Production",
+        "sourceUrl": "https://www.pexels.com/photo/person-taking-photo-of-the-qr-code-7289717/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    }
+  ]
+}
