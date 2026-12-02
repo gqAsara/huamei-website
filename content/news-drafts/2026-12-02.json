@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-02",
+  "title": "How much ribbon do I need to tie a bow around a gift box?",
+  "summary": "For a 20 × 12 × 6 cm gift box, the two loops around the box use 88 cm of ribbon before you tie the bow.",
+  "items": [
+    {
+      "title": "How much ribbon do I need to tie a bow around a gift box?",
+      "summary": "Measure the outside of the closed box. Count the length twice, the width twice and the height four times for a ribbon that crosses the lid in both directions. Then add enough for your knot, bow and tails. On a 20 × 12 × 6 cm box, the lengthwise loop uses 52 cm and the widthwise loop uses 36 cm.",
+      "buyerNote": "If you’re wrapping several boxes, leave the ribbon on the roll for the first one. Wrap the box, tie the bow and trim the tails to the length you want. Untie that piece and measure it end to end. Use it as a cutting guide for boxes of the same size with the same ribbon and bow.",
+      "sourceName": "Wrap Crafters",
+      "sourceUrl": "https://www.wrapcrafters.com/blog/how-to-measure-how-much-ribbon-you-ll-need",
+      "sourceDate": "2026-03-30",
+      "kind": "question",
+      "image": {
+        "url": "/news-media/crossed-ribbon-on-gift-box.jpg",
+        "alt": "Two lengths of red ribbon cross on a white gift box and meet in a bow beside a paper tag.",
+        "credit": "Monstera Production",
+        "sourceUrl": "https://www.pexels.com/photo/handmade-gift-box-with-title-on-tag-on-christmas-day-5708960/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    }
+  ],
+  "study": {
+    "title": "Ribbon length for six rectangular gift boxes",
+    "method": "We calculated two loops for each of six example boxes, using outside measurements in centimetres. One loop passes across the length of the lid and base and down two sides. The other passes across the width of the lid and base and down the other two sides. Adding those distances gives 2 × length + 2 × width + 4 × height.",
+    "columns": [
+      "Box length (cm)",
+      "Box width (cm)",
+      "Box height (cm)",
+      "Lengthwise loop (cm)",
+      "Widthwise loop (cm)",
+      "Ribbon before tying (cm)"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "20",
+          "12",
+          "3",
+          "46",
+          "30",
+          "76"
+        ]
+      },
+      {
+        "cells": [
+          "20",
+          "12",
+          "6",
+          "52",
+          "36",
+          "88"
+        ]
+      },
+      {
+        "cells": [
+          "20",
+          "12",
+          "10",
+          "60",
+          "44",
+          "104"
+        ]
+      },
+      {
+        "cells": [
+          "30",
+          "20",
+          "3",
+          "66",
+          "46",
+          "112"
+        ]
+      },
+      {
+        "cells": [
+          "30",
+          "20",
+          "6",
+          "72",
+          "52",
+          "124"
+        ]
+      },
+      {
+        "cells": [
+          "30",
+          "20",
+          "10",
+          "80",
+          "60",
+          "140"
+        ]
+      }
+    ],
+    "findings": [
+      "Raising the lid from 3 cm to 10 cm above the base adds 28 cm of ribbon at either base size. Each of the four vertical runs grows by 7 cm.",
+      "At a height of 6 cm, changing the base from 20 × 12 cm to 30 × 20 cm increases the lengthwise loop by 20 cm and the widthwise loop by 16 cm, for 36 cm more ribbon overall."
+    ],
+    "limitations": "The table gives calculated lengths for ribbon lying flat against rectangular boxes with square corners. The knot, bow loops and tails use additional ribbon. A diagonal wrap follows a different path."
+  }
+}
