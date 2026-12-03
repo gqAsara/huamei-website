@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "title": "Can I recycle a greasy pizza box in Portland, Oregon?",
+  "summary": "In Portland, Oregon, an empty cardboard takeout pizza box can go in your recycling bin even if the cardboard has grease stains.",
+  "items": [
+    {
+      "title": "Can I recycle a greasy pizza box in Portland, Oregon?",
+      "summary": "In Portland, Oregon, you can recycle a cardboard takeout pizza box if grease stains are all that’s left. Lift out any crusts and toppings, then check the bottom. If cheese or sauce is still stuck to the cardboard, put the box in your curbside compost cart or the trash.",
+      "buyerNote": "Check under the last slice for a paper liner or a plastic pizza saver. Both go in the trash. The carton from a supermarket frozen pizza goes in the trash in Portland, too. Outside Portland, check your local collection guide.",
+      "sourceName": "City of Portland, Bureau of Planning and Sustainability",
+      "sourceUrl": "https://www.portland.gov/bps/garbage-recycling/news/2026/6/15/yes-you-can-recycle-pizza-boxes-and-other-recycling-updates",
+      "sourceDate": "2026-10-25",
+      "kind": "question",
+      "image": {
+        "url": "/news-media/grease-stains-in-a-pizza-box.jpg",
+        "alt": "An open cardboard pizza box with grease marks beneath a leftover slice and pieces of crust.",
+        "credit": "saad alawi",
+        "sourceUrl": "https://www.pexels.com/photo/a-pizza-box-and-a-cap-9954998/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    }
+  ]
+}
