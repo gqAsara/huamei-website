@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-05",
+  "title": "Can I pack soft and crisp cookies in the same gift box?",
+  "summary": "Soft and crisp cookies can share a gift box if you seal each type in its own food bag.",
+  "items": [
+    {
+      "title": "Can I pack soft and crisp cookies in the same gift box?",
+      "summary": "Yes, if you seal the soft cookies in one food bag and the crisp cookies in another before putting both in the box. Packed loose together, the crisp cookies absorb moisture from the soft ones. A gingersnap can lose its snap while a chewy oatmeal cookie starts to dry out.",
+      "buyerNote": "Let the cookies cool completely before bagging them. If the box has cardboard dividers, set a closed bag in each compartment. Give peppermint cookies a bag of their own, even if the other cookies are equally crisp, to keep the mint flavor from spreading.",
+      "sourceName": "King Arthur Baking Company",
+      "sourceUrl": "https://www.kingarthurbaking.com/blog/2024/12/03/cookie-storage-containers",
+      "sourceDate": "2024-12-03",
+      "kind": "question",
+      "image": {
+        "url": "/news-media/bagged-cookies-in-a-gift-box.jpg",
+        "alt": "Iced gingerbread trees and snowflakes in clear bags inside an open white gift box.",
+        "credit": "KATRIN BOLOVTSOVA",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-photo-of-gingerbread-cookies-in-plastic-pack-contained-in-a-box-5702691/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    }
+  ]
+}
