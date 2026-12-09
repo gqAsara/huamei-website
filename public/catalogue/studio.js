@@ -120,7 +120,7 @@ function archivalReference(id){
 function useLinks(){return '<div class="use-links"><b>Shop by use</b>'+[['Retail display',{format:'carton'}],['Gifting',{q:'gift'}],['E-commerce delivery',{format:'mailer'}],['Product launches',{q:'sample'}]].map(([name,filters])=>`<a href="${h(encode('cases',{type:'boxes',...filters}))}">${name} <span>→</span></a>`).join('')+'</div>'}
 function fieldStrip(){
  const scene=(id,title)=>{const r=byId.get(id);return `<a href="${h(refUrl(r))}"><figure>${img(r.photo,r.title)}<figcaption><b>${title}</b><span>Photography · ${h(r.author)}</span></figcaption></figure></a>`};
- const lead=`<a href="https://fatpompoms.co.uk/pages/about" target="_blank" rel="noopener noreferrer"><figure>${img('photographs/fat-pom-poms-jess.webp','Jess of Fat Pom Poms in her studio in front of shelves of coloured yarn')}<figcaption><b>Fat Pom Poms</b><span>Inside a British craft business</span></figcaption></figure></a>`;
+ const lead=`<a href="#factory"><figure>${img(own('sample-review'),'The Huamei team reviewing a packaging sample beside shelves of finished boxes')}<figcaption><b>Reviewing packaging samples</b><span>Inside the Huamei factory</span></figcaption></figure></a>`;
  return `<section class="field-strip"><div class="wrap block">${head('Packaging in use','Beyond the sample room.','<a class="under" href="#field-notes">Read the field notes →</a>')}<div class="field-diptych">${lead}${scene('px-7289727','Ready for dispatch')}</div></div></section>`;
 }
 function home(){
