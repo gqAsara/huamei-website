@@ -9,6 +9,7 @@ const industries = {
 };
 const formats = {
   rigid:{name:'Rigid boxes',short:'Rigid box',intro:'A board-built presentation box for retail handover and gifting.',prompt:'Specify the lid fit, board build and wrapped finish.'},
+  collapsible:{name:'Folding rigid boxes',short:'Folding rigid box',intro:'A gift box with rigid panels that stores flat and folds into shape at the packing table.',prompt:'Specify the assembled size, closure and space available for flat storage.'},
   carton:{name:'Folding cartons',short:'Folding carton',intro:'A flat-delivered carton for individual products or grouped units.',prompt:'Specify the packed size, closure and artwork for each panel.'},
   drawer:{name:'Drawer boxes',short:'Drawer box',intro:'A sliding tray and sleeve that reveal the product as the customer opens the pack.',prompt:'Specify the tray depth, pull and clearance around the item.'},
   bag:{name:'Paper bags',short:'Paper bag',intro:'A paper carrier sized for the purchase and the weight at handover.',prompt:'Specify the finished width, gusset, handle and loaded weight.'},
@@ -51,11 +52,11 @@ function drawerBrief(){
  const opening=byId.get(photoEdit.drawer), jewellery=byId.get(photoEdit.jewel);
  if(!opening || !jewellery)return null;
  const views=[
-   {ref:opening, short:'Sliding structure', label:'Sleeve and sliding tray · '+opening.title},
+   {ref:opening, short:'Sliding structure', label:'Drawer construction · '+opening.title},
    {ref:jewellery, short:'Jewellery presentation', label:'Jewellery presentation reference · '+jewellery.title}
  ];
  return {...opening,id:drawerBriefId,title:'Plan a jewellery drawer box',kind:'brief',sectors:['jewellery'],formats:['drawer'],
-  summary:'Specify a sliding paper box for your jewellery. The first photograph shows the sleeve and tray construction. The second shows how a piece of jewellery sits on an insert in a separate presentation box.',
+  summary:'The pink drawer slides out of a red sleeve with a ribbon pull. The second image shows another way to hold jewellery on an insert. Share the size of your piece to specify your own drawer box.',
   specs:[['Opening','Paper sleeve and sliding tray'],['For a quote','Share the size and weight of your piece and the insert you prefer.']],
   gallery:views.map(v=>({photo:v.ref.photo,alt:v.ref.title,label:v.label,short:v.short,record:v.ref}))};
 }
@@ -65,7 +66,9 @@ const legacyProducts={'huamei-rigid':'rigid','huamei-carton':'carton','huamei-ba
 const own=(id)=>'assets/'+id+'.webp';
 let slideIndex=0;
 function industryTiles(){return grid(Object.entries(industries).map(([id,s])=>tile(s.name,boxRows(findRows(id)).length+' packaging references',pick(photoEdit.industry[id],findRows(id)),encode('industry/'+id),'industry-tile')))}
-function formatCover(f){return pick(photoEdit.formats[f],boxRows(findRows('',f)))}
+function formatCover(f){
+ return pick(photoEdit.formats[f],boxRows(findRows('',f)));
+}
 function formatTiles(){return grid(Object.entries(formats).map(([id,f])=>tile(f.name,f.intro,formatCover(id),encode('packaging/'+id),'format-tile')))}
 const archivalSlides=['un-zPYro5uenhs','f52176619571','px-5477577','burst-gift-wrapped-with-bow'];
 const ar='<span aria-hidden="true">↗</span>';
@@ -89,9 +92,13 @@ function homeGallery(){
  featured.onclick=e=>{const b=e.target.closest('button[data-step]');if(!b)return;slideIndex=(slideIndex+Number(b.dataset.step)+archivalSlides.length)%archivalSlides.length;featured.innerHTML=heroFigure();fitHomePhotos(featured);featured.querySelector('[data-step="'+b.dataset.step+'"]').focus({preventScroll:true})};
 }
 function formatCards(){
- const hints=['For bottles, gift sets and keepsakes','For shelf-ready retail products','For gift collections and advent sets','For retail carryout and gifting','For courier delivery and returns','For shaped bottles and delicate items'];
- const ids=['px-4397912','px-14977429','drawer-18693815','f52177106830','px-9594426','px-13278153'];
- return ['rigid','carton','drawer','bag','mailer','inserts'].map((id,i)=>{const r=byId.get(ids[i]);return `<a class="pack-tile" href="#packaging/${id}"><div>${img(r.photo,r.title)}</div><h3>${formats[id].name}<span>↗</span></h3><p>${hints[i]} · ${boxRows(findRows('',id)).length} references</p></a>`}).join('');
+ const hints={rigid:'For bottles, gift sets and keepsakes',collapsible:'Flat storage, hinged panels and a magnetic lid',drawer:'For gift collections and advent sets',bag:'For retail carryout and gifting',mailer:'For courier delivery and returns',inserts:'For shaped bottles and delicate items'};
+ return Object.entries(hints).map(([id,hint])=>{
+  const r=formatCover(id);
+  const total=boxRows(findRows('',id)).length;
+  const detail=total===1?'1 reference':total+' references';
+  return `<a class="pack-tile" href="#packaging/${id}"><div>${img(r.photo,r.title)}</div><h3>${formats[id].name}<span>↗</span></h3><p>${hint} · ${detail}</p></a>`;
+ }).join('');
 }
 function marketCards(){
  const ids=['burst-packaged-soap','f23247639595','px-7318915','px-29844836','burst-gift-bag-with-bow','px-9159719'];
@@ -113,7 +120,8 @@ function archivalReference(id){
 function useLinks(){return '<div class="use-links"><b>Shop by use</b>'+[['Retail display',{format:'carton'}],['Gifting',{q:'gift'}],['E-commerce delivery',{format:'mailer'}],['Product launches',{q:'sample'}]].map(([name,filters])=>`<a href="${h(encode('cases',{type:'boxes',...filters}))}">${name} <span>→</span></a>`).join('')+'</div>'}
 function fieldStrip(){
  const scene=(id,title)=>{const r=byId.get(id);return `<a href="${h(refUrl(r))}"><figure>${img(r.photo,r.title)}<figcaption><b>${title}</b><span>Photography · ${h(r.author)}</span></figcaption></figure></a>`};
- return `<section class="field-strip"><div class="wrap block">${head('Packaging in use','Beyond the sample room.','<a class="under" href="#field-notes">Read the field notes →</a>')}<div class="field-diptych">${scene('px-7233944','Packing candles by hand')}${scene('px-7289727','Ready for dispatch')}</div></div></section>`;
+ const lead=`<a href="https://fatpompoms.co.uk/pages/about" target="_blank" rel="noopener noreferrer"><figure>${img('photographs/fat-pom-poms-jess.webp','Jess of Fat Pom Poms in her studio in front of shelves of coloured yarn')}<figcaption><b>Fat Pom Poms</b><span>Inside a British craft business</span></figcaption></figure></a>`;
+ return `<section class="field-strip"><div class="wrap block">${head('Packaging in use','Beyond the sample room.','<a class="under" href="#field-notes">Read the field notes →</a>')}<div class="field-diptych">${lead}${scene('px-7289727','Ready for dispatch')}</div></div></section>`;
 }
 function home(){
  return `<div class="wrap"><section class="hero"><div class="hero-copy"><div class="kicker"><i></i> Paper packaging manufacturer <span>/</span> Est. 1992</div><h1>Custom paper<br><em>packaging.</em></h1><p>Custom boxes, paper bags and inserts for retail shelves, gift sets and online orders. Start with your product or a reference you like.</p><div class="actions"><a class="btn primary" href="#quote">Request a quote ${ar}</a><a class="under" href="#packaging">Explore packaging →</a></div></div><figure class="hero-feature" id="feature">${heroFigure()}</figure></section></div>
@@ -123,10 +131,26 @@ function home(){
  <section class="wrap block">${head("Industries","Start with your market.")}<div class="market-tiles">${marketCards()}</div>${useLinks()}</section>
  ${fieldStrip()}
  <section class="wrap final-rfq">${invitation("What are you packing?","An approximate quantity and your product dimensions are enough to start a discussion.")}</section>`;}
-function directory(isMarket){return frame(bread([['Home','#home'],[isMarket?'Industries':'Packaging']])+'<div class="pagelead"><span class="suptitle">'+(isMarket?'Market applications':'Product library')+'</span><h1>'+(isMarket?'Industries':'Packaging formats')+'</h1><p>'+(isMarket?'Choose your market to explore product fit, opening styles and relevant packaging references.':'Compare six paper packaging structures. Choose one to explore examples and specify your own version.')+'</p></div>'+(isMarket?industryTiles():formatTiles()+'<section class="section-space">'+headline('Packaging photographs','Explore the details')+grid(featuredPhotos().map(r=>card(r)))+'</section>')+quoteStrip('Need help choosing?','Share what you are packing and how it will reach your customer.'))}
+function directory(isMarket){return frame(bread([['Home','#home'],[isMarket?'Industries':'Packaging']])+'<div class="pagelead"><span class="suptitle">'+(isMarket?'Market applications':'Product library')+'</span><h1>'+(isMarket?'Industries':'Packaging formats')+'</h1><p>'+(isMarket?'Choose your market to explore product fit, opening styles and relevant packaging references.':'Choose a paper packaging structure to explore its construction and specify your own version.')+'</p></div>'+(isMarket?industryTiles():formatTiles()+'<section class="section-space">'+headline('Packaging photographs','Explore the details')+grid(featuredPhotos().map(r=>card(r)))+'</section>')+quoteStrip('Need help choosing?','Share what you are packing and how it will reach your customer.'))}
 function feature(r,context){return '<section class="lead-feature section-space"><a href="'+h(refUrl(r,context))+'">'+img(r.photo,r.title)+'</a><div><span class="suptitle">'+h(viewName(r))+'</span><h2>'+h(r.title)+'</h2><p>'+h(r.summary||'Explore this packaging reference. Choose the details that matter for your product and include them in your inquiry.')+'</p>'+link(r.kind==='brief'?'Specify a drawer box':'Explore this reference',refUrl(r,context),'btn primary')+'</div></section>'}
 function industryPage(s){const market=industries[s],rows=findRows(s),packs=boxRows(rows);const primary=byId.get(photoEdit.features[s]);const r=primary||packs[0];const photo=pick(photoEdit.industry[s],rows);return frame(bread([['Home','#home'],['Industries','#industries'],[market.name]])+hero({label:market.name+' · Industry guide',heading:market.hero,copy:market.intro,cta:s==='jewellery'&&brief?'Specify a drawer box':'Explore the featured packaging',url:refUrl(s==='jewellery'&&brief?brief:r,{industry:s}),image:photo,caption:photo.title,source:photo.author})+feature(r,{industry:s})+'<section class="section-space">'+headline('Packaging references','Boxes for this market',link('View all '+packs.length,encode('cases',{industry:s,type:'boxes'})))+grid(packs.filter(x=>x!==r).slice(0,6).map(x=>card(x,{industry:s})))+'</section>'+((rows.some(x=>x.kind==='scene'||x.kind==='process'))?'<section class="section-space">'+headline('In use','At the counter & packing table',link('View industry photographs',encode('cases',{industry:s,type:'context'})))+grid(rows.filter(x=>['scene','process'].includes(x.kind)).slice(0,3).map(x=>card(x,{industry:s})))+'</section>':'')+quoteStrip('Start your '+market.name.toLowerCase()+' brief',market.prompt+'.',encode('quote',{industry:s})))}
-function formatPage(f){const fmt=formats[f],rows=findRows('',f),r=formatCover(f);return frame(bread([['Home','#home'],['Packaging','#packaging'],[fmt.name]])+hero({label:'Packaging format',heading:fmt.name,copy:fmt.intro+' '+fmt.prompt,cta:'Quote this format',url:encode('quote',{format:f}),image:r,caption:r.title,source:r.author})+(f==='drawer'&&brief?feature(brief,{format:f}):'')+'<section class="section-space">'+headline('Product library','See the structure',link('View all references',encode('cases',{format:f})))+grid(rows.slice(0,9).map(x=>card(x,{format:f})))+'</section>')}
+function formatPage(f){
+ const fmt=formats[f],r=formatCover(f);
+ const header=bread([['Home','#home'],['Packaging','#packaging'],[fmt.name]])+hero({label:'Packaging format',heading:fmt.name,copy:fmt.intro+' '+fmt.prompt,cta:'Quote this format',url:encode('quote',{format:f}),image:r,caption:r.title,source:r.author});
+ if(f==='collapsible'){
+  const reference='<section class="section-space">'+headline('External design reference','Six Realms handbag gift box')+'<p>Beige textured paper wraps the rigid panels. The magnetic lid carries a rose-gold foil mark, and the walls fold down for storage.</p><a class="under" target="_blank" rel="noopener noreferrer" href="https://packmojo.com/showcase/magnetic-rigid-boxes/six-realms/">View the original photographs at PackMojo ↗</a></section>';
+  return frame(header+link('View this packaging set',refUrl(r,{format:f}))+reference);
+ }
+ let rows=findRows('',f).filter(item=>item.id!==r.id);
+ let highlight='';
+ if(f==='drawer'&&brief)highlight=feature({...brief,photo:byId.get(photoEdit.jewel).photo},{format:f});
+ if(f==='inserts'){
+  const capsule=byId.get('un-UC5NEv7IZWg');
+  highlight=feature(capsule,{format:f});
+  rows=rows.filter(item=>item!==capsule);
+ }
+ return frame(header+link('View the featured reference',refUrl(r,{format:f}))+highlight+'<section class="section-space">'+headline('Product library','See the structure',link('View all references',encode('cases',{format:f})))+grid(rows.slice(0,9).map(x=>card(x,{format:f})))+'</section>');
+}
 
 const filters={all:'All images',boxes:'Packaging references',context:'Scenes & packing',archive:'Design archive'};
 function library(params){const s=Object.hasOwn(industries,params.get('industry'))?params.get('industry'):'',f=Object.hasOwn(formats,params.get('format'))?params.get('format'):'';
@@ -137,7 +161,11 @@ function library(params){const s=Object.hasOwn(industries,params.get('industry')
  const config={industry:s,format:f,type:type==='all'?'':type,q:term};
  const controls='<form id="catalog-filter" class="controlbar"><label>Industry<select name="industry" aria-label="Industry">'+opts(industries,s,'All industries')+'</select></label><label>Structure<select name="format" aria-label="Structure">'+opts(formats,f,'All structures')+'</select></label><label>Showing<select name="type" aria-label="Showing">'+Object.entries(filters).map(([k,v])=>'<option value="'+k+'" '+(k===type?'selected':'')+'>'+v+'</option>').join('')+'</select></label><label>Search<input name="q" type="search" value="'+h(term)+'" placeholder="Box, detail or photographer"></label><button class="btn primary" type="submit">Apply</button></form>';
  return frame(bread([['Home','#home'],['Design library']])+'<div class="pagelead"><span class="suptitle">Packaging research</span><h1>Design library</h1><p>Browse packaging photographs from makers, photographers and public collections. Each reference credits its source. Choose the structure or detail you want to include in your own brief.</p></div>'+controls+'<p class="result-count" role="status">'+(all.length?'Showing '+((n-1)*pp+1)+'–'+Math.min(n*pp,all.length)+' of '+count(all.length):'No matches. Try a different search or clear the filters.')+'</p>'+grid(all.slice((n-1)*pp,n*pp).map(r=>card(r,{industry:s,format:f})))+'<div class="pager">'+(n>1?link('Previous',encode('cases',{...config,page:n-1}), ''):'<span></span>')+'<span>Page '+n+' of '+pages+'</span>'+(n<pages?link('Next page',encode('cases',{...config,page:n+1}), ''):'<span></span>')+'</div>')}
-function credits(r,includeExtra=true){const external=(text,url)=>url?'<a href="'+h(url)+'" target="_blank" rel="noopener noreferrer">'+h(text)+'</a>':h(text);return '<div class="photo-credit">'+h(r.author)+' · '+external('Original on '+r.source,r.url)+(r.original?' · '+h(r.original):'')+' · '+external(r.license,r.terms)+(r.edit?' · '+h(r.edit):'')+'</div>'+(includeExtra&&r.additional?credits(r.additional,false):'')}
+function credits(r,includeExtra=true){
+ const external=(text,url)=>url?'<a href="'+h(url)+'" target="_blank" rel="noopener noreferrer">'+h(text)+'</a>':h(text);
+ const parts=[h(r.author),r.url&&external('Original on '+r.source,r.url),h(r.original),r.license&&external(r.license,r.terms),h(r.edit)];
+ return '<div class="photo-credit">'+parts.filter(Boolean).join(' · ')+'</div>'+(includeExtra&&r.additional?credits(r.additional,false):'');
+}
 function safeQty(s){return /^[1-9]\d{0,8}$/.test(s||'')?s:''}
 function selection(r,p){
  const industry=industryOf(r,p.get('industry')), format=formatOf(r,p.get('format'));
@@ -293,6 +321,8 @@ function render(){
  const download=$('#download-brief');if(download)download.onclick=()=>{const blob=new Blob([briefText(saved)],{type:'text/plain;charset=utf-8'});const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='Huamei-packaging-inquiry.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)};
  window.scrollTo(0,0);if(lastRoute)main.focus({preventScroll:true});lastRoute=location.hash||'#home';
  if(isHome&&p.get('view')==='uses')main.querySelector('.use-links')?.scrollIntoView();
+ if(isHome&&p.get('view')==='formats')main.querySelector('.pack-tiles')?.closest('section')?.scrollIntoView();
+ if(isHome&&p.get('view')==='field')main.querySelector('.field-strip')?.scrollIntoView();
  if(base==='ordering'&&p.get('view')==='faq')$('#faq')?.scrollIntoView();
 }
 menu.onclick=()=>{if(!mobile.hidden){closeMenu();return}mobile.hidden=false;menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label','Close navigation')};
