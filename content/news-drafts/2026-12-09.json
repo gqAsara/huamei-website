@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-09",
+  "title": "What size box do I need for four or six frosted cupcakes?",
+  "summary": "If your frosted cupcakes measure 2¾ inches across, a box measuring 7 × 7 inches inside fits four, or 10¼ × 7 inches fits six, with ½ inch between cupcakes and at each wall.",
+  "items": [
+    {
+      "title": "What size box do I need for four or six frosted cupcakes?",
+      "summary": "Measure the widest part of a finished cupcake, including any frosting or fruit that sticks out past the liner. Use the widest cupcake in the batch to plan two rows of two or three. Check the inside height separately. With the tallest cupcake sitting in its insert, measure from the box floor to the tip of its decoration and check that the closed lid clears it.",
+      "buyerNote": "To check a box you already have, cut paper circles the width of your widest cupcake. Lay them over the insert, with one centered on each hole. See whether any circles overlap or touch a wall. Then set one cupcake into the insert to check how the hole holds the liner and whether you can lift it out by the paper.",
+      "sourceName": "CubitPack",
+      "sourceUrl": "https://cubitpack.com/guides/what-size-cupcake-box-do-i-need",
+      "sourceDate": "2026-10-22",
+      "kind": "question",
+      "image": {
+        "url": "/news-media/fruit-topped-cupcakes-in-a-bakery-box.jpg",
+        "alt": "Four cupcakes topped with frosting and fruit sit in two rows in an open kraft bakery box.",
+        "credit": "Felicity Tai",
+        "sourceUrl": "https://www.pexels.com/photo/assorted-cupcakes-inside-a-box-7966452/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    }
+  ],
+  "study": {
+    "title": "Inside box dimensions for two rows of frosted cupcakes",
+    "method": "We calculated six layouts using three example cupcake diameters. Each cupcake takes up a circle as wide as its finished top. We allowed ½ inch between neighboring circles and ½ inch between the outside circles and each wall. For a row of three, add three diameters and four gaps to get the inside length. For a row of two, add two diameters and three gaps. Both layouts are two rows wide.",
+    "columns": [
+      "Finished cupcake diameter (in)",
+      "Cupcakes per box",
+      "Cupcakes along length × width",
+      "Inside length (in)",
+      "Inside width (in)"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "2.25",
+          "4",
+          "2 × 2",
+          "6",
+          "6"
+        ]
+      },
+      {
+        "cells": [
+          "2.25",
+          "6",
+          "3 × 2",
+          "8.75",
+          "6"
+        ]
+      },
+      {
+        "cells": [
+          "2.75",
+          "4",
+          "2 × 2",
+          "7",
+          "7"
+        ]
+      },
+      {
+        "cells": [
+          "2.75",
+          "6",
+          "3 × 2",
+          "10.25",
+          "7"
+        ]
+      },
+      {
+        "cells": [
+          "3.25",
+          "4",
+          "2 × 2",
+          "8",
+          "8"
+        ]
+      },
+      {
+        "cells": [
+          "3.25",
+          "6",
+          "3 × 2",
+          "11.75",
+          "8"
+        ]
+      }
+    ],
+    "findings": [
+      "At a finished diameter of 2¾ inches, moving from four cupcakes to six adds 3¼ inches to the box length. That is one more cupcake plus one more gap. The inside width stays at 7 inches.",
+      "For six cupcakes, increasing the finished diameter from 2¼ to 3¼ inches adds 3 inches to the inside length and 2 inches to the inside width."
+    ],
+    "limitations": "These are calculated footprints for straight rows of equal circles. The ½-inch gap is an example allowance. A folded insert or tapered box can reduce the space at frosting height. The table does not measure lid clearance or how far cupcakes move when carried."
+  }
+}
