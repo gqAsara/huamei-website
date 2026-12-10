@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-10",
+  "title": "Should I refrigerate a gift box of chocolates?",
+  "summary": "A cool, dry cupboard is usually enough for boxed chocolates sold at room temperature.",
+  "items": [
+    {
+      "title": "Should I refrigerate a gift box of chocolates?",
+      "summary": "Keep shelf-stable chocolates in their box in a cool, dry cupboard, or seal the whole box in an airtight container before refrigerating it in hot weather.",
+      "buyerNote": "Check the storage directions on the box first. An assortment marked “keep refrigerated” belongs in the fridge even when the kitchen is cool. If you chilled a shelf-stable box to protect it from heat, leave the outer container closed until the chocolates reach room temperature. Opening it while the pieces are cold lets moisture condense on their surface.",
+      "sourceName": "Lindt USA",
+      "sourceUrl": "https://lindtusa.zendesk.com/hc/en-us/articles/19229043178140-How-do-I-store-Lindt-Chocolate",
+      "sourceDate": "2026-04-09",
+      "kind": "question",
+      "image": {
+        "url": "/news-media/chocolate-truffles-in-a-gift-box.jpg",
+        "alt": "A hand reaches for a truffle in an open pink gift box with a gold compartment tray.",
+        "credit": "Darya Grey_Owl",
+        "sourceUrl": "https://www.pexels.com/photo/hand-over-chococlates-box-14720987/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    }
+  ]
+}
