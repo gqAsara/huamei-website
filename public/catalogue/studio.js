@@ -81,7 +81,7 @@ function heroFigure(){
   <div class="feature-bar"><a href="${href}"><small>Design reference · ${h(r.author)}</small><strong>${h(r.title)}</strong></a><div class="arrows"><button data-step="-1" aria-label="Previous featured reference">←</button><span class="mono">${slideIndex+1} / ${archivalSlides.length}</span><button data-step="1" aria-label="Next featured reference">→</button></div></div>`;
 }
 function fitHomePhotos(container){
- for(const photo of container.querySelectorAll('img')){
+ for(const photo of container.querySelectorAll('img:not(.pack-tile img)')){
   photo.style.objectFit='contain';
   photo.style.transform='none';
  }
