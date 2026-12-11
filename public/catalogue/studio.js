@@ -248,7 +248,9 @@ async function sendInquiry(brief,website){
   headers['X-Huamei-Order-Key']=inquiryAttemptId+':'+Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('');
  }
  const response=await fetch('/api/commission',{method:'POST',headers,body:fields});
- if(!response.ok||(await response.json()).ok!==true)throw new Error('Delivery failed');
+ const result=await response.json();
+ if(!response.ok||result.ok!==true)throw new Error('Delivery failed');
+ return result.analyticsLead===true;
 }
 async function saveInquiry(event,p){
  event.preventDefault();const form=event.currentTarget;
@@ -261,7 +263,11 @@ async function saveInquiry(event,p){
  if(online)button.textContent='Sending…';
  form.querySelector('#form-error').textContent='';
  try{if(localServer){const response=await fetch('/api/preview-inquiry',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(brief)});if(!response.ok)throw Error('Save failed');const receipt=await response.json();if(!receipt.id)throw Error('Missing receipt');brief['Local inquiry ID']=receipt.id}
-  if(online){await sendInquiry(brief,data.company_website);brief['Sent to']=inquiryEmail;inquiryAttemptId=undefined}
+  if(online){
+   const lead=await sendInquiry(brief,data.company_website);
+   if(lead)window.huameiTrackInquiry?.('generate_lead','catalogue');
+   brief['Sent to']=inquiryEmail;inquiryAttemptId=undefined;
+  }
   saved=brief;try{sessionStorage.setItem(sessionKey,JSON.stringify(saved))}catch{};drafts.delete(form.dataset.key);location.hash='#saved';
  }catch{
   const error=form.querySelector('#form-error');
@@ -277,6 +283,7 @@ function homeNavigation(){
 }
 function homeFooter(){return `<div class="wrap footer-grid"><div><a href="#home" class="foot-logo"><img src="${h(imageUrl('assets/huamei-logo-dark.png'))}" width="1818" height="431" alt="Huamei Product Packaging"></a><p>Custom paper packaging<br>Manufacturer since 1992</p><a href="mailto:${h(inquiryEmail)}">${h(inquiryEmail)}</a></div><div><h2>Packaging</h2>${Object.entries(formats).map(([id,f])=>`<a href="#packaging/${id}">${f.name}</a>`).join("")}</div><div><h2>Explore</h2><a href="#industries">Industries</a><a href="#cases">Case library</a><a href="#finishes">Materials &amp; finishes</a><a href="#field-notes">Packaging in use</a><a href="/news">Packaging Q&amp;A</a></div><div><h2>Work with us</h2><a href="#factory">Our factory &amp; team</a><a href="#ordering">Sampling &amp; production</a><a href="#contact">Contact</a><a href="#quote" class="footer-quote">Request a quote ↗</a></div></div><div class="wrap footer-end"><span>Huamei Packaging</span><a href="#credits">Image credits</a><a href="#privacy">Inquiry privacy</a></div>`;}
 let showingArchiveHeader;
+let inquiryOpen=false;
 function setCatalogueChrome(isHome){
  if(showingArchiveHeader===isHome)return;
  showingArchiveHeader=isHome;
@@ -314,7 +321,21 @@ function render(){
  const config=$('#configure');if(config&&r){rfq=configureUrl(r,p,config);config.oninput=()=>setQuoteLinks(configureUrl(r,p,config));config.onsubmit=e=>{e.preventDefault();location.hash=configureUrl(r,p,config)}}
  setQuoteLinks(rfq);
  const f=$('#catalog-filter');if(f){const apply=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(f));location.hash=encode('cases',{...v,type:v.type==='all'?'':v.type})};f.onsubmit=apply;f.onchange=e=>{if(e.target.tagName==='SELECT')apply(e)}}
- const inquiry=$('#inquiry');if(inquiry){inquiry.oninput=()=>{inquiry.elements.product.setCustomValidity('');drafts.set(inquiry.dataset.key,Object.fromEntries(new FormData(inquiry)))};inquiry.onsubmit=e=>saveInquiry(e,p)}
+ const inquiry=$('#inquiry');
+ if(inquiry){
+  if(!inquiryOpen)window.huameiTrackInquiry?.('quote_open','catalogue');
+  let started=false;
+  inquiry.oninput=event=>{
+   if(!started&&event.target.name&&event.target.name!=='company_website'&&event.target.type!=='hidden'){
+    started=true;
+    window.huameiTrackInquiry?.('quote_start','catalogue');
+   }
+   inquiry.elements.product.setCustomValidity('');
+   drafts.set(inquiry.dataset.key,Object.fromEntries(new FormData(inquiry)));
+  };
+  inquiry.onsubmit=e=>saveInquiry(e,p);
+ }
+ inquiryOpen=Boolean(inquiry);
  const gallery=r?.gallery||[];const setView=(i)=>{const v=gallery[i];if(!v)return;const photo=$('#large-image');photo.src=imageUrl(v.photo);photo.alt=v.alt||v.label;$('#view-description').textContent=v.label;$('#media-credit').innerHTML=credits(v.record||r);main.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.view)===i))};
  main.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(Number(b.dataset.view)));
  const zoom=$('#enlarge');if(zoom)zoom.onclick=()=>{const original=$('#large-image'),d=document.createElement('dialog');d.className='photo-view';d.setAttribute('aria-label',original.alt);d.innerHTML='<img src="'+h(original.src)+'" alt="'+h(original.alt)+'"><div class="viewer-bar"><p>'+h($('#view-description').textContent)+'</p><button autofocus type="button">Close</button></div>';document.body.append(d);d.showModal();d.querySelector('button').onclick=()=>d.close();d.addEventListener('close',()=>{d.remove();zoom.focus()},{once:true})};

@@ -52,7 +52,7 @@ test("sends real attachment bytes and repeated choices; escapes email HTML", asy
   data.append("attachments", new File([new Uint8Array([137, 80, 78, 71])], "reference.png", { type: "image/png" }));
   const response = await POST(request(data));
   assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { ok: true });
+  assert.deepEqual(await response.json(), { ok: true, analyticsLead: true });
   assert.equal(requests.length, 1);
   assert.equal(requests[0].url, "https://api.resend.com/emails");
   const sent = JSON.parse(String(requests[0].init?.body));
@@ -108,8 +108,26 @@ test("honeypot simulates success without emailing, including repeated trap field
   data.append("company_website", "bot");
   const response = await POST(request(data));
   assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { ok: true });
+  assert.deepEqual(await response.json(), { ok: true, analyticsLead: false });
   assert.equal(requests.length, 0);
+});
+
+test("inquiry emails identify website traffic and approximate visitor country without counting team leads", async () => {
+  const external = request(form());
+  external.headers.set("x-vercel-ip-country", "GR");
+  assert.deepEqual(await (await POST(external)).json(), { ok: true, analyticsLead: true });
+  const externalEmail = JSON.parse(String(requests[0].init?.body));
+  assert.match(externalEmail.html, /External website inquiry/);
+  assert.match(externalEmail.html, /Website visitor country \(estimated\).*?>GR<\/td>/);
+
+  const teamEmail = form();
+  teamEmail.set("email", "team@huamei.io");
+  const markedBrowser = request(form());
+  markedBrowser.headers.set("cookie", "other=1; huamei_team=1");
+  for (const team of [request(teamEmail), markedBrowser]) {
+    assert.deepEqual(await (await POST(team)).json(), { ok: true, analyticsLead: false });
+    assert.match(JSON.parse(String(requests.at(-1)?.init?.body)).html, /Huamei team inquiry/);
+  }
 });
 
 test("rejects more than five attachments and combined size overflow", async () => {

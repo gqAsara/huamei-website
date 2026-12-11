@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { GoogleAnalytics } from "@next/third-parties/google";
+import Script from "next/script";
 import { fontDisplay, fontBody, fontLabel, fontCN } from "./fonts";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { organizationGraph } from "@/lib/schema/organization";
@@ -45,7 +45,9 @@ export default function RootLayout({
         <JsonLd data={organizationGraph} />
         {children}
       </body>
-      {GA_ID ? <GoogleAnalytics gaId={GA_ID} /> : null}
+      {GA_ID ? (
+        <Script src="/catalogue/inquiry-analytics.js" strategy="beforeInteractive" data-ga-id={GA_ID} />
+      ) : null}
     </html>
   );
 }

@@ -57,7 +57,7 @@ const nextConfig: NextConfig = {
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://*.tawk.to https://cdn.jsdelivr.net",
       "img-src 'self' data: blob: https://cdn.sanity.io https://www.googletagmanager.com https://www.google-analytics.com https:",
       "font-src 'self' data: https://fonts.gstatic.com https://*.tawk.to",
-      "connect-src 'self' https://www.google-analytics.com https://*.sanity.io wss://*.sanity.io https://api.resend.com https://*.vercel-insights.com https://*.tawk.to wss://*.tawk.to",
+      "connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://www.google.com https://*.sanity.io wss://*.sanity.io https://api.resend.com https://*.vercel-insights.com https://*.tawk.to wss://*.tawk.to",
       "frame-src 'self' https://*.sanity.io https://*.tawk.to",
       "worker-src 'self' blob:",
       "object-src 'none'",

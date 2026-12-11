@@ -6,6 +6,7 @@ import {
   useEffect,
   useRef,
   useState,
+  type ChangeEvent,
   type FormEvent,
   type ReactNode,
 } from "react";
@@ -14,15 +15,43 @@ import { ATTACHMENT_ACCEPT, validateAttachments } from "@/lib/commission";
 const PendingContext = createContext(false);
 const DELIVERY_ERROR = "Couldn't deliver right now. Please try again or email jackychan@huamei.io.";
 
+type InquiryEvent = "quote_open" | "quote_start" | "generate_lead";
+declare global {
+  interface Window {
+    huameiTrackInquiry?: (event: InquiryEvent, entry: "catalogue" | "begin") => void;
+  }
+}
+
 export function BeginForm({ children }: { children: ReactNode }) {
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const inFlight = useRef(false);
+  const opened = useRef(false);
+  const started = useRef(false);
   const errorRef = useRef<HTMLParagraphElement>(null);
+
+  useEffect(() => {
+    if (opened.current) return;
+    opened.current = true;
+    window.huameiTrackInquiry?.("quote_open", "begin");
+  }, []);
 
   useEffect(() => {
     if (error) errorRef.current?.focus();
   }, [error]);
+
+  function start() {
+    if (started.current) return;
+    started.current = true;
+    window.huameiTrackInquiry?.("quote_start", "begin");
+  }
+
+  function startFromField(event: ChangeEvent<HTMLFormElement>) {
+    const field = event.target;
+    if (!(field instanceof HTMLInputElement || field instanceof HTMLSelectElement || field instanceof HTMLTextAreaElement)) return;
+    if (!field.name || field.name === "company_website" || field.type === "hidden") return;
+    start();
+  }
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -55,6 +84,7 @@ export function BeginForm({ children }: { children: ReactNode }) {
         );
         return;
       }
+      if (result.analyticsLead === true) window.huameiTrackInquiry?.("generate_lead", "begin");
       window.location.assign("/begin/sent");
     } catch {
       setError(DELIVERY_ERROR);
@@ -73,6 +103,10 @@ export function BeginForm({ children }: { children: ReactNode }) {
         autoComplete="off"
         encType="multipart/form-data"
         aria-busy={pending}
+        onChange={startFromField}
+        onDrop={(event) => {
+          if (event.dataTransfer.files.length && event.target instanceof Element && event.target.closest(".bg-drop")) start();
+        }}
         onSubmit={submit}
       >
         {children}
