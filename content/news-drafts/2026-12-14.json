@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "title": "Can I tie string around a package I’m mailing with USPS?",
+  "summary": "Keep string off the outside of a USPS package because it can catch in sorting equipment.",
+  "items": [
+    {
+      "title": "Can I tie string around a package I’m mailing with USPS?",
+      "summary": "Keep string off the outside of a USPS package because it can catch in sorting equipment and damage the box.",
+      "buyerNote": "If you have tied a bow around a gift, put the wrapped gift inside a shipping box and cushion it so it stays in place. If the string is already around the shipping box itself, remove it. Seal the flaps and reinforce the seams with 2-inch-wide packing tape, including the seam across the bottom.",
+      "sourceName": "United States Postal Service",
+      "sourceUrl": "https://faq.usps.com/s/article/What-is-the-Best-Way-to-Prepare-a-Parcel-for-Shipping",
+      "sourceDate": "2023-12-14",
+      "kind": "question",
+      "image": {
+        "url": "/news-media/tying-twine-around-a-gift.jpg",
+        "alt": "Hands tie twine over a gift tag on a brown paper package, with scissors and a coil of twine alongside.",
+        "credit": "Pavel Danilyuk",
+        "sourceUrl": "https://www.pexels.com/photo/a-person-wrapping-a-package-using-brown-paper-6461510/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    }
+  ]
+}
