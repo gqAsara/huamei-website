@@ -131,7 +131,10 @@ function setupFilm(){
     if(disposed)return;
     const Hls=window.Hls;
     if(!Hls.isSupported())return useMp4();
-    player=new Hls({maxBufferLength:9,maxMaxBufferLength:12,backBufferLength:12});
+    player=new Hls({
+     maxBufferLength:6,maxMaxBufferLength:6,backBufferLength:12,
+     abrBandWidthFactor:0.8,abrBandWidthUpFactor:0.55,
+    });
     player.on(Hls.Events.ERROR,(_,error)=>{if(error.fatal)useMp4()});
     player.loadSource(playlist);
     player.attachMedia(video);
@@ -152,7 +155,12 @@ function setupFilm(){
   play();
  };
  // Only resume after a visibility pause. Respect pauses made by the visitor.
- video.onpause=()=>{if(active)resume=false};
+ // Reserve more headroom for slow segments only while the film is playing.
+ video.onplaying=()=>{if(player)player.config.maxMaxBufferLength=42};
+ video.onpause=()=>{
+  if(player)player.config.maxMaxBufferLength=6;
+  if(active)resume=false;
+ };
  video.onplay=()=>{resume=true};
  video.onvolumechange=()=>{video.loop=video.muted};
  if('IntersectionObserver' in window){
