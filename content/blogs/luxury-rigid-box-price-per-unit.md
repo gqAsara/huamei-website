@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — international commercial terms for shipping" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Greyboard thickness range: 1.5–3.0 mm"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -102,4 +102,4 @@ A request that produces a useful quote contains: finished external dimensions (L
 
 A brief that omits closure type, surface decoration, and quantity cannot produce a meaningful per-unit figure — the range between a simple and a complex spec at 200 pieces is wide enough to change the sourcing decision.
 
-Huamei's standard sample cycle is 7–10 days from artwork and specification lock; production follows at 15–20 days. MOQ floor is 200+ pieces. Start a brief at [/begin](/begin) — the quoting form captures the specification variables above and routes to the factory team in Henan.
+Huamei's standard sample cycle is 7–10 days from artwork and specification lock; production follows at 15–20 days. MOQ floor is 300+ pieces. Start a brief at [/begin](/begin) — the quoting form captures the specification variables above and routes to the factory team in Henan.

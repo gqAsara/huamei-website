@@ -35,7 +35,7 @@ firstPartyData:
   - "Certifications held: BSCI, CE, EQS, FSC, SGS"
   - ">80% green energy (primarily solar) across four factories"
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, compression"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
@@ -106,4 +106,4 @@ Three verification steps before placing an order with any claimed FSC-certified 
 2. Request a copy of the most recent FSC audit report or transaction certificate issued to a previous buyer. A legitimate FSC-certified factory can provide this without restriction.
 3. Confirm the specific paper and board grades the factory plans to use on your order are covered by the certificate scope — some factories hold FSC certification for selected paper grades, not all stock.
 
-Huamei's FSC certificate number and current scope are available on request from the factory team. To start a brief for FSC-certified rigid box packaging, use [/begin](/begin). MOQ is 200+ pieces; sample lead time is 7–10 days.
+Huamei's FSC certificate number and current scope are available on request from the factory team. To start a brief for FSC-certified rigid box packaging, use [/begin](/begin). MOQ is 300+ pieces; sample lead time is 7–10 days.

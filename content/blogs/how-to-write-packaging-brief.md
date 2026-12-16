@@ -37,7 +37,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — FOB definition and logistics terms" }
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Ocean freight: 3–4 weeks to US West Coast, 5–6 weeks to US East Coast (FOB Shanghai / Ningbo)"
   - "Ninety-nine structures on file; eighty papers; seventeen foils"
@@ -79,7 +79,7 @@ Foil (hot or cold), emboss, deboss, soft-touch lamination, spot UV, offset print
 
 ## Decision 4: Quantity
 
-Custom packaging from Huamei starts at 200 pieces. The quantity drives unit cost: tooling is amortised across the run, so a 500-piece run has a higher unit cost than a 3,000-piece run on the same structure. Give the target quantity for the first production run and, if known, the annual forecast quantity — the annual figure helps the factory recommend which options (custom tooling vs on-file die) make economic sense.
+Custom packaging from Huamei starts at 300 pieces. The quantity drives unit cost: tooling is amortised across the run, so a 500-piece run has a higher unit cost than a 3,000-piece run on the same structure. Give the target quantity for the first production run and, if known, the annual forecast quantity — the annual figure helps the factory recommend which options (custom tooling vs on-file die) make economic sense.
 
 ## Decision 5: Destination and Incoterms
 
@@ -109,5 +109,5 @@ An incomplete brief — missing two or more of the eight items — adds an excha
 
 - ICC Incoterms 2020 — FOB definition, https://iccwbo.org/business-solutions/incoterms-rules/
 - ISO 9001:2015 — Quality management systems, https://www.iso.org/iso-9001-quality-management.html
-- Huamei production data: 200+ MOQ floor, 7–10 day samples, 15–20 day production, 3–4 weeks US West Coast freight; locked 2026-05-04
+- Huamei production data: 7–10 day samples, 15–20 day production, 3–4 weeks US West Coast freight; locked 2026-05-04
 - Huamei homepage facts: four factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992, 99 structures, 17 foils, 80 papers

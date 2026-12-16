@@ -1,6 +1,6 @@
 ---
 title: "Jewelry rigid box manufacturer in China: what to evaluate, certifications, and MOQ"
-description: "A buyer's guide to qualifying a jewelry rigid box manufacturer in China. Covers board weights, insert types, international certifications (BSCI, FSC, SGS), transit testing, and what to include in a sourcing brief. MOQ from 200 pieces."
+description: "A buyer's guide to qualifying a jewelry rigid box manufacturer in China. Covers board weights, insert types, international certifications (BSCI, FSC, SGS), transit testing, and what to include in a sourcing brief. MOQ from 300 pieces."
 slug: "jewelry-rigid-box-manufacturer-china"
 section: "blogs"
 primaryKeyword: "jewelry rigid box manufacturer china"
@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Seventeen curated hot-foil colours in-house; eighty papers on file"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What should I look for in a jewelry rigid box manufacturer in China?"
-  answer: "Evaluate a Chinese jewelry rigid box manufacturer on four criteria: greyboard weight (1.5–2.5 mm for jewellery formats), insert precision (foam, velvet, or vacuum-form cut to the jewellery's dimensions), international certifications (BSCI, FSC, SGS for audit-ready supply chains), and transit testing evidence covering temperature range, vibration, and drop. MOQ from 200 pieces."
+  answer: "Evaluate a Chinese jewelry rigid box manufacturer on four criteria: greyboard weight (1.5–2.5 mm for jewellery formats), insert precision (foam, velvet, or vacuum-form cut to the jewellery's dimensions), international certifications (BSCI, FSC, SGS for audit-ready supply chains), and transit testing evidence covering temperature range, vibration, and drop. MOQ from 300 pieces."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -56,7 +56,7 @@ The evaluation framework for a Chinese jewelry rigid box manufacturer is not pri
 
 ## What should I look for in a jewelry rigid box manufacturer in China?
 
-> Evaluate a Chinese jewelry rigid box manufacturer on four criteria: greyboard weight (1.5–2.5 mm for jewellery formats), insert precision (foam, velvet, or vacuum-form cut to the jewellery's dimensions), international certifications (BSCI, FSC, SGS for audit-ready supply chains), and transit testing evidence covering temperature range, vibration, and drop. MOQ from 200 pieces.
+> Evaluate a Chinese jewelry rigid box manufacturer on four criteria: greyboard weight (1.5–2.5 mm for jewellery formats), insert precision (foam, velvet, or vacuum-form cut to the jewellery's dimensions), international certifications (BSCI, FSC, SGS for audit-ready supply chains), and transit testing evidence covering temperature range, vibration, and drop. MOQ from 300 pieces.
 
 The first filter is structure: does the factory produce genuine rigid boxes (wrap-around greyboard construction, not folding cartons passed off as rigid)? The second filter is insert capability: can the factory produce die-cut foam or vacuum-form inserts sized to the specific jewellery piece, not generic well shapes? The third filter is certification: are BSCI, FSC, and SGS certificates current and verifiable? The fourth filter is transit testing: does the factory test finished samples, not just finished boxes?
 
@@ -96,4 +96,4 @@ Huamei's factory floor runs all five on sample batches before production release
 
 Huamei holds certifications across BSCI, CE, EQS, FSC, and SGS — covering the audit standards most commonly required by US and EU jewellery brand buyers. The factory energy mix is >80% solar across the four provincial sites, which contributes to Huamei's positioning as an ESG-compliant supplier for brands with published sustainability commitments.
 
-Jewelry rigid box samples at Huamei run 7–10 days; production orders from 200 pieces run 15–20 days. For accessory and cosmetics packaging that shares insert and board technology, see [cosmetics packaging at Huamei](/industry/cosmetic). Start a brief at [/begin](/begin).
+Jewelry rigid box samples at Huamei run 7–10 days; production orders from 300 pieces run 15–20 days. For accessory and cosmetics packaging that shares insert and board technology, see [cosmetics packaging at Huamei](/industry/cosmetic). Start a brief at [/begin](/begin).

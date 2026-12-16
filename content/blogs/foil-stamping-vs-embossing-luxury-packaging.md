@@ -37,7 +37,7 @@ firstPartyData:
   - "Eighty wrapping papers on file"
   - "Heidelberg and KBA offset presses on-site"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
 featuredSnippetTarget:
   question: "What is the difference between hot-foil stamping and embossing in luxury packaging?"
@@ -107,4 +107,4 @@ The sequence matters when using lamination: [matte lamination followed by foil s
 
 - FSEA — Foil & Specialty Effects Association; hot-foil stamping, embossing, and combination technique standards, https://www.fsea.com/
 - ISO 12647-2:2013 — press process control standard used to validate colour before foil and emboss stages, https://www.iso.org/standard/71982.html
-- Huamei production facts: ±0.1 mm foil registration, 17 foils in-house, 80 papers on file, Heidelberg and KBA presses, MOQ 200+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: ±0.1 mm foil registration, 17 foils in-house, 80 papers on file, Heidelberg and KBA presses, MOQ 300+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

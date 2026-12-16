@@ -1,3 +1,4 @@
+import { MINIMUM_ORDER_QUANTITY } from "@/lib/order-terms";
 import Link from "next/link";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { breadcrumbList } from "@/lib/schema/breadcrumbs";
@@ -7,7 +8,7 @@ import "./industry.css";
 export const metadata = {
   title: "Luxury packaging by industry — cosmetic, spirits, gifting, wellness",
   description:
-    "Custom luxury packaging across four sectors: cosmetic & skincare (Collgene, Kefumei, indie houses), wine spirits & tea (Wuliangye, Yangshao, Dukang), seasonal gifting, and wellness. MOQ 200+, since 1992.",
+    `Custom luxury packaging across four sectors: cosmetic & skincare (Collgene, Kefumei, indie houses), wine spirits & tea (Wuliangye, Yangshao, Dukang), seasonal gifting, and wellness. MOQ ${MINIMUM_ORDER_QUANTITY} pieces, since 1992.`,
   alternates: { canonical: "/industry" },
 };
 

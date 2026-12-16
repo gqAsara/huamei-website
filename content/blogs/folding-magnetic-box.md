@@ -1,6 +1,6 @@
 ---
 title: "Folding magnetic box: structure, use cases, and how it differs from a rigid setup box"
-description: "A technical and commercial guide to folding magnetic boxes — how they are constructed, when to use them over rigid setup boxes, board grades, surface decoration options, and MOQ from 200 pieces."
+description: "Compare folding magnetic boxes with assembled rigid boxes. Check the board, finish, freight and local assembly costs. Huamei’s minimum order is 300 pieces."
 slug: "folding-magnetic-box"
 section: "blogs"
 primaryKeyword: "folding magnetic box"
@@ -11,7 +11,7 @@ secondaryKeywords:
   - "magnetic folding gift box"
   - "foldable magnetic gift box"
 intent: "commercial"
-wordCount: 960
+wordCount: 835
 author:
   name: "Sonia Sun"
   role: "Founder"
@@ -19,7 +19,7 @@ author:
   factory: "Henan"
   url: "/house/people"
 publishedAt: "2026-06-02T10:00:00+08:00"
-updatedAt: "2026-06-02T10:00:00+08:00"
+updatedAt: "2026-12-16T16:49:00+08:00"
 schema: "Article"
 internalLinks:
   - "/craft/magnetic"
@@ -30,8 +30,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
-  - "Sample lead time: 7–10 days; production lead time: 15–20 days"
+  - "Minimum order: 300 pieces"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Ninety-nine structures on file, including folding and rigid magnetic formats"
   - "Seventeen curated hot-foil colours in-house; eighty papers on file"
@@ -40,7 +39,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What is a folding magnetic box?"
-  answer: "A folding magnetic box is a collapsible paper-based packaging format that uses embedded magnets to close the lid securely while allowing the box to flatten for shipping and storage. It differs from a rigid setup box in that it folds flat when empty, reducing freight volume by 60–70% compared to a non-collapsible rigid box."
+  answer: "A folding magnetic box has rigid panels, folding corners and a lid held closed by magnets. It can travel flat and take shape at the packing table. Compare the packed carton sizes and local assembly costs before choosing a shipping format."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -48,23 +47,23 @@ geo:
 
 # Folding magnetic box: structure, use cases, and how it differs from a rigid setup box
 
-By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 2 June 2026. Updated 2 June 2026.
+By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 2 June 2026. Updated 16 December 2026.
 
 Sonia Sun has built magnetic closure packaging across Huamei's four factories in Henan, Zhejiang, Sichuan, and Guizhou since founding the company in Zhengzhou in 1992 — across rigid and collapsible formats for gifting, cosmetics, spirits, and DTC brands shipping to international markets. The full range of magnetic closure structures is at [magnetic closure boxes](/craft/magnetic); structural comparisons with rigid formats are at [rigid box structures](/craft/rigid).
 
-The folding magnetic box occupies a specific position in the packaging spectrum: it delivers the tactile closure experience of a magnetic lid while shipping flat. For brands ordering across ocean freight, or brands that need to stock empty boxes in a warehouse before fulfilling to order, that freight efficiency is the primary commercial argument.
+A folding magnetic box gives you a magnetic lid and a flat pack for storage. If you fill the boxes at your own warehouse, the decision depends on the carton space you save and the extra work at the packing table.
 
 ## What is a folding magnetic box?
 
-> A folding magnetic box is a collapsible paper-based packaging format that uses embedded magnets to close the lid securely while allowing the box to flatten for shipping and storage. It differs from a rigid setup box in that it folds flat when empty, reducing freight volume by 60–70% compared to a non-collapsible rigid box.
+> A folding magnetic box has rigid panels, folding corners and a lid held closed by magnets. It can travel flat and take shape at the packing table. Compare the packed carton sizes and local assembly costs before choosing a shipping format.
 
-The structure is built from a single scored and folded board sheet — typically 1.2–1.8 mm greyboard — that snaps into shape when opened and collapses flat when pushed. Magnets are embedded in the lid flap at the point that meets the box front face. The result is a box that closes with the same tactile click as a rigid magnetic box but arrives from the factory in a flat stack rather than an assembled three-dimensional form.
+The box has rigid panels joined by folds. Magnets sit under the wrap where the lid flap meets the front face. Check the alignment with the product and insert in place.
 
 ## How does a folding magnetic box differ from a rigid setup box?
 
-A rigid setup box is a non-collapsible format: the lid and base are separately constructed from greyboard, wrapped in paper, and cannot be disassembled without damaging the structure. The folding magnetic box is constructed to collapse and reassemble without structural change.
+A rigid setup box leaves the factory fully assembled. A folding magnetic box leaves flat. Some designs use adhesive tabs to secure the corners on assembly, so ask whether you can flatten the sample again after setup.
 
-That difference produces two practical consequences. First, freight cost: a folding magnetic box reduces per-unit freight volume by 60–70% compared to a rigid setup box — the key cost argument for brands ordering across ocean freight. Second, board weight: a folding magnetic box uses 1.2–1.8 mm greyboard — thinner than the 2.0–3.0 mm used in rigid setup boxes — because structural stiffness comes from the assembled form and the scored fold lines, not the raw board weight alone.
+The space required in transit depends on how many complete sets fit in each carton. Include any separate insert cartons. Compare the assembled samples with the product in place before you select a board grade.
 
 Rigid setup boxes carry heavier products and project higher perceived weight in the hand. Folding magnetic boxes are lighter, better suited to accessories, cosmetics, and gifting formats where the assembled box volume is the cost constraint. Huamei's ninety-nine structures on file include both formats; selection depends on the product weight, the freight route, and the retail position.
 
@@ -90,4 +89,4 @@ A rigid magnetic box suits scenarios where the product is heavy (a 750 ml bottle
 
 [BSCI](https://www.amfori.org/en/tools-and-services/amfori-bsci) audit certification from amfori confirms social compliance at Huamei's factories across labour conditions, wages, and factory safety — a standard requirement for EU and US brand procurement.
 
-Folding magnetic boxes at Huamei ship from a 200-piece MOQ, with 7–10 day samples and 15–20 day production runs. The cosmetics sector overview at [/industry/cosmetic](/industry/cosmetic) covers how folding and rigid magnetic box formats are used across the fragrance, skincare, and colour segments. Start a brief at [/begin](/begin).
+Huamei’s minimum order for folding magnetic boxes is 300 pieces. Send the dimensions, finish and required arrival date so we can confirm the sample and production schedule. See [cosmetics packaging](/industry/cosmetic) for fragrance, skincare and colour applications.

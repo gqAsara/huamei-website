@@ -1,6 +1,6 @@
 ---
 title: "Luxury packaging for premium food and functional nutrition brands: rigid box formats, certifications, and specifications"
-description: "How premium food, functional nutrition, and health brand founders specify luxury rigid box packaging — formats for multi-SKU gift sets, FSC and SGS certification requirements for EU and US food retail, surface treatments, and MOQ from 200 pieces."
+description: "How premium food, functional nutrition, and health brand founders specify luxury rigid box packaging — formats for multi-SKU gift sets, FSC and SGS certification requirements for EU and US food retail, surface treatments, and MOQ from 300 pieces."
 slug: "premium-food-brand-luxury-packaging"
 section: "blogs"
 primaryKeyword: "premium food packaging luxury"
@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; chain-of-custody standard for paper and board sourcing in food-adjacent luxury packaging" }
   - { url: "https://www.sgs.com/en/services/product-testing", what: "SGS — Société Générale de Surveillance; independent product testing and quality certification, the standard required by EU and US food retail pre-qualification" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Hot-foil palette: seventeen curated colours, in-house"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -61,7 +61,7 @@ The two-piece lift-off lid box is an alternative for confectionery and bakery gi
 
 Sleeve-and-tray construction — a rigid sleeve that the inner tray pulls free from — is used for formats where the sleeve carries full branding and the tray is the product-presentation surface. For a supplement brand launching a starter kit with a full-height sleeve, the tray exposes all products at once when it slides forward, which suits a DTC unboxing video better than a lid-open format.
 
-"Huamei manufactures luxury rigid box packaging for premium food and functional nutrition brands from MOQ 200 pieces, with 7–10 day samples and 15–20 day production runs from four factories across Henan, Zhejiang, Sichuan, and Guizhou."
+"Huamei manufactures luxury rigid box packaging for premium food and functional nutrition brands from MOQ 300 pieces, with 7–10 day samples and 15–20 day production runs from four factories across Henan, Zhejiang, Sichuan, and Guizhou."
 
 ## What certifications does premium food packaging from China require?
 
@@ -89,11 +89,11 @@ A premium food gift set with three to six SKUs — a protein powder, two supplem
 
 Paper pulp inserts are an alternative for food formats where the brand wants to signal recyclability. A moulded paper-pulp tray for a three-SKU supplement set is heavier than an equivalent EVA foam insert and requires tooling (a mould for each tray configuration), but the resulting insert is compostable in commercial waste streams and fits the sustainability narrative of most functional nutrition brands.
 
-The [Heritage Tea case study](/volumes/heritage-tea) shows a multi-SKU sleeve-and-tray format for a premium botanical tea brand — a useful reference for food brands briefing a first luxury format at 200+ pieces.
+The [Heritage Tea case study](/volumes/heritage-tea) shows a multi-SKU sleeve-and-tray format for a premium botanical tea brand — a useful reference for food brands briefing a first luxury format at 300+ pieces.
 
 ## What MOQ and lead time apply to premium food packaging from Huamei?
 
-Huamei's public MOQ floor is 200+ pieces. For a premium food gift set with a custom insert and a soft-touch-laminated outer, sample production takes 7–10 days from artwork approval; production runs take 15–20 days. At 500 pieces, the per-unit cost includes the insert tooling amortised across the run.
+Huamei's public MOQ floor is 300+ pieces. For a premium food gift set with a custom insert and a soft-touch-laminated outer, sample production takes 7–10 days from artwork approval; production runs take 15–20 days. At 500 pieces, the per-unit cost includes the insert tooling amortised across the run.
 
 "Over 80% of Huamei's factory energy comes from solar generation — premium food brands with sustainability commitments can include Huamei's green energy share in their packaging origin and supply chain stories."
 

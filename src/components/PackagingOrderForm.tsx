@@ -4,6 +4,7 @@ import { useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { PreviewNotice, useFormReady } from "@/components/PreviewNotice";
 import { isLocalPreview } from "@/lib/local-preview";
+import { minimumOrder } from "@/lib/quote-terms";
 import BoxOutline from "./BoxOutline";
 import { BOX_TYPES, FINISHES, MAX_DESIGN_BYTES } from "@/lib/order-request";
 
@@ -78,7 +79,7 @@ export default function PackagingOrderForm({initialBox="mailer"}:{initialBox?:st
         <label>Unit<select name="unit" defaultValue="mm"><option value="mm">mm</option><option value="cm">cm</option><option value="in">inches</option></select></label>
       </div>
       <label className="pack-order-quantity">Quantity<input name="quantity" type="number" inputMode="numeric" min="1" max="1000000" step="1" required placeholder="Number of boxes" /></label>
-      <p className="pack-order-hint">Minimum quantities depend on the structure, materials and finish. Submitting a request does not confirm production availability.</p>
+      <p className="pack-order-hint">{minimumOrder}</p>
     </fieldset>
 
     <fieldset disabled={pending}>

@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody certification for paper and board" }
   - { url: "https://www.amfori.org/en/solutions/social/about-bsci", what: "amfori BSCI — Business Social Compliance Initiative, social audit standard required by EU and US retail buyers" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What rigid box format should a cosmetic brand order first?"
-  answer: "A cosmetic brand ordering rigid boxes for the first time should start with a two-piece nested lift-off lid box in greyboard at 2.0 mm, wrapped in soft-touch laminated art paper. This format is structurally simple, available at 200+ pieces MOQ, and samples in 7–10 days — enough to validate the design before committing to a full production run."
+  answer: "A cosmetic brand ordering rigid boxes for the first time should start with a two-piece nested lift-off lid box in greyboard at 2.0 mm, wrapped in soft-touch laminated art paper. This format is structurally simple, available at 300+ pieces MOQ, and samples in 7–10 days — enough to validate the design before committing to a full production run."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -56,7 +56,7 @@ A cosmetic brand commissioning a rigid box for the first time faces two decision
 
 ## What rigid box format should a cosmetic brand order first?
 
-> A cosmetic brand ordering rigid boxes for the first time should start with a two-piece nested lift-off lid box in greyboard at 2.0 mm, wrapped in soft-touch laminated art paper. This format is structurally simple, available at 200+ pieces MOQ, and samples in 7–10 days — enough to validate the design before committing to a full production run.
+> A cosmetic brand ordering rigid boxes for the first time should start with a two-piece nested lift-off lid box in greyboard at 2.0 mm, wrapped in soft-touch laminated art paper. This format is structurally simple, available at 300+ pieces MOQ, and samples in 7–10 days — enough to validate the design before committing to a full production run.
 
 The two-piece nested set — a separate lid that lifts clear — is the most instructive first sample a cosmetic brand can commission. It reveals the interior in a single gesture, which is the correct format for a hero product reveal: a perfume bottle centred in a foam insert, a serum set displayed in a scored-paper tray, a foundation compact in a mirrored-interior base. The simplicity of the format means there are no moving parts to go wrong on the first production run.
 
@@ -92,11 +92,11 @@ More than 80% of Huamei's factory energy comes from solar generation — a suppl
 
 ## What are the MOQ and lead times for cosmetic brand rigid boxes?
 
-Huamei's public MOQ floor is 200+ pieces across all structures. For a first-time cosmetic brand, this means a launch quantity is achievable without committing to a volume that outpaces initial demand. Sample lead time is 7–10 days from a confirmed brief and approved artwork; production runs are 15–20 days.
+Huamei's public MOQ floor is 300+ pieces across all structures. For a first-time cosmetic brand, this means a launch quantity is achievable without committing to a volume that outpaces initial demand. Sample lead time is 7–10 days from a confirmed brief and approved artwork; production runs are 15–20 days.
 
 For a cosmetic brand planning a direct-to-consumer launch with a US or European ship-to address, the timeline from brief to product-in-box at a domestic warehouse is typically 35–45 days, including ocean freight. The sample step — days 1 to 10 — is the highest-leverage investment in the timeline: a correctly sampled box shortens every subsequent production cycle.
 
-"Custom rigid boxes for cosmetic brands at Huamei start from a 200-piece MOQ floor, with samples in 7–10 days and production runs in 15–20 days."
+"Custom rigid boxes for cosmetic brands at Huamei start from a 300-piece MOQ floor, with samples in 7–10 days and production runs in 15–20 days."
 
 [Start a brief →](/begin)
 

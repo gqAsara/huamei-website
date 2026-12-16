@@ -1,6 +1,6 @@
 ---
 title: "Luxury packaging for tech accessories: rigid box structures for earbuds, cables, and premium gadgets"
-description: "How consumer electronics and tech accessory brands specify luxury rigid box packaging — insert precision for small form factors, magnetic closures, transit testing, and MOQ from 200 pieces with BSCI and FSC certification."
+description: "How consumer electronics and tech accessory brands specify luxury rigid box packaging — insert precision for small form factors, magnetic closures, transit testing, and MOQ from 300 pieces with BSCI and FSC certification."
 slug: "tech-accessories-luxury-packaging"
 section: "blogs"
 primaryKeyword: "luxury packaging for tech accessories"
@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, empty-box compression"
@@ -41,7 +41,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What rigid box specifications work for luxury tech accessory packaging?"
-  answer: "Luxury tech accessory packaging typically uses 1.5–2.0 mm greyboard with a die-cut foam insert sized to the device and accessories, a magnetic closure with 15–25 g pull-force for repeat-open formats, and soft-touch matte lamination on the outer surface. MOQ from 200 pieces; sample lead time 7–10 days."
+  answer: "Luxury tech accessory packaging typically uses 1.5–2.0 mm greyboard with a die-cut foam insert sized to the device and accessories, a magnetic closure with 15–25 g pull-force for repeat-open formats, and soft-touch matte lamination on the outer surface. MOQ from 300 pieces; sample lead time 7–10 days."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -57,7 +57,7 @@ Consumer electronics and tech accessory brands are entering the luxury packaging
 
 ## What rigid box specifications work for luxury tech accessory packaging?
 
-> Luxury tech accessory packaging typically uses 1.5–2.0 mm greyboard with a die-cut foam insert sized to the device and accessories, a magnetic closure with 15–25 g pull-force for repeat-open formats, and soft-touch matte lamination on the outer surface. MOQ from 200 pieces; sample lead time 7–10 days.
+> Luxury tech accessory packaging typically uses 1.5–2.0 mm greyboard with a die-cut foam insert sized to the device and accessories, a magnetic closure with 15–25 g pull-force for repeat-open formats, and soft-touch matte lamination on the outer surface. MOQ from 300 pieces; sample lead time 7–10 days.
 
 Board weight selection for tech packaging starts at 1.5 mm greyboard — lighter than the 2.0–3.0 mm used in spirits or jewellery gifting, because tech accessories are typically lighter than the products that drive heavier greyboard specification. A 1.5 mm lid-and-base for a premium earbud case (total package weight 300–600 g) has the correct perceived weight. Moving to 2.0 mm is appropriate when the tech product itself is heavier — a wireless charger with a metal housing, a portable speaker, a set of accessories with multiple heavy components — and the packaging must convey structural equivalence.
 
@@ -103,4 +103,4 @@ For brands importing into the EU, [BSCI](https://www.amfori.org/en/tools-and-ser
 
 "Huamei holds CE certification alongside BSCI, EQS, FSC, and SGS — covering the international certification requirements for tech accessory packaging entering EU and US markets."
 
-MOQ for tech accessory rigid box packaging is 200+ pieces per SKU. Sample lead time is 7–10 days; production lead time is 15–20 days. For custom insert engineering on a new device format, include the device dimensions and weight in the brief at [/begin](/begin).
+MOQ for tech accessory rigid box packaging is 300 pieces. Confirm the split by SKU before ordering. Sample lead time is 7–10 days; production lead time is 15–20 days. For custom insert engineering on a new device format, include the device dimensions and weight in the brief at [/begin](/begin).

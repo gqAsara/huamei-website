@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — sustainable paper sourcing chain-of-custody certification" }
   - { url: "https://www.amfori.org/en/initiatives/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative, social audit standard for supply-chain compliance" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Ninety-nine structures on file"
@@ -42,7 +42,7 @@ firstPartyData:
   - ">80% solar energy across Huamei factories"
 featuredSnippetTarget:
   question: "What is the minimum order quantity for custom gift boxes?"
-  answer: "The standard minimum order quantity for custom gift boxes from a Chinese rigid-box manufacturer is 200+ pieces per SKU. Below that threshold, per-unit costs are uneconomical because the tooling, die-cutting, and setup costs are fixed regardless of quantity. Sample runs of 5–10 units are available in 7–10 days before committing to production."
+  answer: "Huamei’s minimum order is 300 pieces. Send quantities by design and ask which variants can share a run. Confirm sampling and production separately."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -58,13 +58,11 @@ The first custom gift box order carries a set of decisions that stay with every 
 
 ## What is the minimum order quantity for custom gift boxes?
 
-> The standard MOQ for custom gift boxes from a Chinese rigid-box manufacturer is 200+ pieces per SKU. Per-unit costs below that threshold are uneconomical because tooling, die-cutting, and setup costs are fixed regardless of quantity. Sample runs of 5–10 units are available in 7–10 days before committing to production.
+> Huamei’s minimum order is 300 pieces. Send quantities by design and ask which variants can share a run. Confirm sampling and production separately.
 
-Huamei's public MOQ floor is 200+ pieces. This is the production threshold at which per-unit economics are meaningful: the cutting die, greyboard wastage, press setup, and hand-assembly time are spread across a large enough run to bring per-unit cost below a viable retail ceiling. Below 200 pieces, a brand is essentially paying for a small run at a per-unit premium that rarely makes commercial sense.
+The cutting die and press setup are fixed costs. When comparing quotes, ask for a breakdown of these costs at the same quantity and specification.
 
-The 200+ floor applies per SKU — not per order. A brand ordering three SKUs (three box sizes or three colourways for a gift set) places three separate production runs, each at 200+ pieces. If the brand needs a structural sample before committing to 200 pieces, the sample run — 5–10 units, production-representative, not a mock-up — is available in 7–10 days from an approved brief.
-
-Internal MOQ records show some structures going as low as 100 pieces, but the public floor is held at 200+ to keep the published number conservative and protect tier pricing for volume accounts.
+For a gift set in three sizes or colours, list the number of boxes for each version. A total of 300 pieces does not guarantee that three designs of 100 pieces each can be combined.
 
 ## How do sample and production lead times work for custom gift boxes?
 
@@ -72,7 +70,7 @@ The custom gift box process has two timed stages: sampling and production.
 
 **Sampling: 7–10 days.** From the day a complete brief is approved, a physical sample is produced in 7–10 working days. The sample is production-representative: the same greyboard, the same wrap paper, the same foil and emboss, assembled by hand in the factory's sample room. It is not a digital render, a prototype, or a mock-up using different materials. The sample is the go/no-go decision point for production approval.
 
-**Production: 15–20 days.** From the day a sample is approved (confirmed in writing), production runs for 15–20 working days — this covers press time, lamination, foil stamping, die-cutting, hand assembly, quality inspection, master-carton packing, and freight booking. The 15–20 day window applies at 200–2,000 pieces; higher volumes extend this by 3–5 days depending on complexity.
+**Production: 15–20 days.** From the day a sample is approved (confirmed in writing), production runs for 15–20 working days — this covers press time, lamination, foil stamping, die-cutting, hand assembly, quality inspection, master-carton packing, and freight booking. The 15–20 day window applies at 300–2,000 pieces; higher volumes extend this by 3–5 days depending on complexity.
 
 Transit adds to the total timeline. Sea freight from China to the US West Coast runs 18–22 days; air freight runs 4–6 days. A US brand placing a first custom order should plan a total lead time of 6–9 weeks from brief approval to US warehouse arrival by sea, or 4–5 weeks by air.
 
@@ -118,13 +116,13 @@ For the cosmetics and personal care sector, see [/industry/cosmetic](/industry/c
 
 For US and EU buyers, the certifications that gate supplier approval are typically FSC (sustainable paper sourcing), BSCI (social audit), and SGS (independent quality verification). Huamei holds BSCI, CE, EQS, FSC, and SGS certifications on file. Huamei's factories run on more than 80% green energy, primarily solar, across all four sites — a supply-chain ESG data point for buyers reporting Scope 3 emissions.
 
-"Huamei's public MOQ floor for custom gift boxes is 200+ pieces per SKU, with production-representative sampling completed in 7–10 days and production running 15–20 days from sample approval."
+Huamei’s minimum order for custom gift boxes is 300 pieces. Confirm the sample type, timing and any split by design with the supplier.
 
 "Custom gift box production at Huamei covers ninety-nine structures, seventeen foil colours, and eighty paper substrates — all from four factories in Henan, Zhejiang, Sichuan, and Guizhou, founded 1992."
 
 "Huamei holds FSC, BSCI, CE, EQS, and SGS certifications — the standard documentation set required by EU and US retail buyers for luxury packaging supplier approval."
 
-"A US brand placing a first custom gift box order at 200+ pieces by sea freight should plan a total lead time of 6–9 weeks from brief approval to US warehouse arrival."
+"A US brand placing a first custom gift box order at 300+ pieces by sea freight should plan a total lead time of 6–9 weeks from brief approval to US warehouse arrival."
 
 "Huamei's factories run on more than 80% green energy, primarily solar — a supply-chain ESG credential for brands reporting Scope 3 emissions to retail buyers."
 

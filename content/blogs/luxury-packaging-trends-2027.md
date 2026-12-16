@@ -101,4 +101,4 @@ The commercial driver is differentiation at the point of unboxing. In a category
 
 "Ninety-nine rigid box structures are on file at Huamei, including the shoulder-and-neck and telescope formats that 2027 briefs are specifying as brand-differentiated constructions at the premium tier."
 
-Begin a brief for 2027 production at [/begin](/begin). Samples in 7–10 days; production runs from 200 pieces in 15–20 days.
+Begin a brief for 2027 production at [/begin](/begin). Samples in 7–10 days; production runs from 300 pieces in 15–20 days.

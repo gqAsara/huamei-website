@@ -35,7 +35,7 @@ externalCitations:
 firstPartyData:
   - "Hand assembly is the cost driver for luxury packaging at Huamei — NFC tag placement is a hand-assembly step within the standard production workflow"
   - "Greyboard thickness for NFC-capable panels: 2.0 mm minimum to protect antenna from physical compression damage"
-  - "MOQ: 200+ pieces; NFC tag programmes typically run 300+ units due to tag procurement minimums"
+  - "MOQ: 300+ pieces; NFC tag programmes typically run 300+ units due to tag procurement minimums"
   - "Production lead time with NFC integration: 15–20 days (same as standard rigid box, as NFC placement is within hand-assembly)"
 featuredSnippetTarget:
   question: "How is an NFC tag embedded in a luxury rigid box?"
@@ -91,8 +91,8 @@ Two constraints govern NFC placement relative to surface finishing:
 
 ## What MOQ and lead time apply to NFC-integrated luxury boxes?
 
-Minimum order quantity for NFC-integrated rigid boxes at Huamei starts at 200 pieces — the standard MOQ floor. In practice, NFC tag suppliers have their own minimum procurement quantities (typically 500–1,000 units per tag type), so runs below 300 units may carry a tag surplus cost.
+Minimum order quantity for NFC-integrated rigid boxes at Huamei starts at 300 pieces — the standard MOQ floor. In practice, NFC tag suppliers have their own minimum procurement quantities (typically 500–1,000 units per tag type), so runs below 300 units may carry a tag surplus cost.
 
-"Huamei integrates NFC tags into luxury rigid boxes from a 200+ piece MOQ, with a 7–10 day sample lead time and a 15–20 day production lead time — the tag placement adds no extra days to the standard rigid box schedule because it is within the hand-assembly workflow."
+"Huamei integrates NFC tags into luxury rigid boxes from a 300+ piece MOQ, with a 7–10 day sample lead time and a 15–20 day production lead time — the tag placement adds no extra days to the standard rigid box schedule because it is within the hand-assembly workflow."
 
 For the full specification on unboxing experience design, see [luxury unboxing experience design](/blogs/luxury-unboxing-experience-design). To brief an NFC programme, start at [/begin](/begin).

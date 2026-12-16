@@ -35,7 +35,7 @@ externalCitations:
   - { url: "https://iccwbo.org/resources-for-business/incoterms-rules/", what: "ICC Incoterms 2020 — the trade term standard governing when shipping responsibility transfers from factory to buyer" }
 firstPartyData:
   - "Huamei sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ: 200+ pieces; seasonal programmes typically run 500–5,000 units per SKU"
+  - "MOQ: 300+ pieces; seasonal programmes typically run 500–5,000 units per SKU"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Hot-foil and emboss tooling lead time: included in the 15–20 day production window for standard formats"
   - "Transit testing confirmed for ocean freight to US and EU destinations"
@@ -143,6 +143,6 @@ All of the deadlines above assume the structural format is already in Huamei's l
 
 The practical implication: brands briefing a new structure for a seasonal launch should treat the tooling approval as a separate step from the sample brief. The structural file is approved, tooling is cut, and a structural sample is returned before the decoration sample brief is placed. This two-step sequence protects the decoration investment from structural revision.
 
-For the full lead-time framework, [packaging lead time planning for seasonal launches](/blogs/packaging-lead-time-planning-seasonal-launches) covers the complete model. To brief any seasonal programme, use [/begin](/begin). MOQ is 200+ pieces; samples return in 7–10 days from brief confirmation.
+For the full lead-time framework, [packaging lead time planning for seasonal launches](/blogs/packaging-lead-time-planning-seasonal-launches) covers the complete model. To brief any seasonal programme, use [/begin](/begin). MOQ is 300+ pieces; samples return in 7–10 days from brief confirmation.
 
 "For seasonal packaging programmes with new structural tooling, add 10–15 working days to the brief deadline shown above. Tooling approval is the critical path — not the decoration sign-off."

@@ -33,7 +33,7 @@ externalCitations:
 firstPartyData:
   - "Sample lead time: 7–10 days from artwork lock"
   - "Production lead time: 15–20 days from sample sign-off"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Cavity clearance held to 1.0–2.0 mm per side, confirmed against actual product"
   - "Hinge opening angle: 100–110 degrees"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -54,7 +54,7 @@ By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 23 May 2026. Upda
 
 Sonia Sun has run the Huamei sampling programme since founding the company in Zhengzhou in 1992 — across thousands of first-production samples for brands in China, the US, Europe, and Southeast Asia. Sourcing and process notes for working at this distance are covered in [working with a Chinese luxury packaging manufacturer](/blogs/working-with-a-chinese-luxury-packaging-manufacturer).
 
-A packaging sample is the proof that a factory can execute a brief before a full production order is placed. At Huamei, the sample cycle takes 7–10 working days from artwork lock to shipping a sample unit. For many brands, the sample is the first physical evidence of a design decision made on-screen — and the stage at which specification errors, colour surprises, and insert fit problems are caught without the cost implications of a 200-piece production run. This guide covers what a sample process requires, what happens at the factory, how to evaluate a sample rigorously, and when to approve for production.
+A packaging sample is the proof that a factory can execute a brief before a full production order is placed. At Huamei, the sample cycle takes 7–10 working days from artwork lock to shipping a sample unit. For many brands, the sample is the first physical evidence of a design decision made on-screen — and the stage at which specification errors, colour surprises, and insert fit problems are caught without the cost implications of a 300-piece production run. This guide covers what a sample process requires, what happens at the factory, how to evaluate a sample rigorously, and when to approve for production.
 
 ## How long does a packaging sample take from a Chinese factory?
 
@@ -122,4 +122,4 @@ When all eight areas pass, the sample is signed off and the production order is 
 
 "The [Collgene skincare tuck-end carton](/volumes/collgene) and [Kefumei premium rigid box](/volumes/kefumei) both went through two sample rounds at Huamei before production sign-off — the second round corrected colour calibration and insert depth after first-round testing."
 
-Begin the sample process at [/begin](/begin). Production at 200+ pieces follows sample sign-off in 15–20 days.
+Begin the sample process at [/begin](/begin). Production at 300+ pieces follows sample sign-off in 15–20 days.

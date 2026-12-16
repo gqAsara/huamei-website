@@ -1,6 +1,6 @@
 ---
 title: "Corporate award and recognition packaging: rigid boxes for trophies, plaques, and presentation kits"
-description: "A production guide for corporate award and recognition packaging — rigid box structures for trophies, plaques, certificates, and presentation kits. MOQ 200+, samples in 7–10 days."
+description: "A production guide for corporate award and recognition packaging — rigid box structures for trophies, plaques, certificates, and presentation kits. MOQ 300+, samples in 7–10 days."
 slug: "corporate-award-recognition-packaging"
 section: "blogs"
 primaryKeyword: "corporate award packaging"
@@ -34,7 +34,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.amfori.org/en/initiatives/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative, an international social audit standard for manufacturing supply chains" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production: 15–20 days"
   - "EVA foam insert positional tolerance: ±1 mm"
   - "Greyboard 1.5–3.0 mm on file; 2.5–3.0 mm typical for trophy base panels"
@@ -91,7 +91,7 @@ A debossed lid with a foil-stamped year label and a matte-laminated interior is 
 
 ## What are the MOQ, lead times, and planning cycle for award programs?
 
-Huamei's public MOQ floor is 200 pieces for custom corporate award rigid boxes. For annual award programs with a fixed schedule, this is typically the right run size — most organizations award 200–2,000 individuals per cycle.
+Huamei's public MOQ floor is 300 pieces for custom corporate award rigid boxes. For annual award programs with a fixed schedule, this is typically the right run size — most organizations award 200–2,000 individuals per cycle.
 
 Samples clear in 7–10 days from brief sign-off. Production ships in 15–20 days. For programs with a fixed presentation date, the planning sequence is: brief (6 weeks before) → sample approval (3.5 weeks before) → production (2.5 weeks before) → freight (10–20 days depending on route) → delivery.
 

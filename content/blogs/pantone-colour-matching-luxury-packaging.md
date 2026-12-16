@@ -36,7 +36,7 @@ firstPartyData:
   - "Seventeen curated hot-foil colours in-house"
   - "Eighty papers on file for rigid box wrap application"
   - "Hot-foil registration held to ±0.1 mm"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:

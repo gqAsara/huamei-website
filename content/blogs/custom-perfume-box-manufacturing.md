@@ -36,7 +36,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council sustainable paper-sourcing standard" }
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -46,7 +46,7 @@ firstPartyData:
 firstPartyDataSource: "Discovery interview, confirmed 2026-05-04"
 featuredSnippetTarget:
   question: "What is the standard structure for a custom perfume box?"
-  answer: "A custom perfume box is typically a rigid magnetic-closure box or a telescoping lift-off structure, built from 2.0–2.5 mm greyboard wrapped in 128–350 gsm paper and decorated with hot-foil and emboss. The bottle sits in a moulded insert or a paper-engineered cradle inside. MOQ starts at 200 pieces; samples take 7–10 days."
+  answer: "A custom perfume box is typically a rigid magnetic-closure box or a telescoping lift-off structure, built from 2.0–2.5 mm greyboard wrapped in 128–350 gsm paper and decorated with hot-foil and emboss. The bottle sits in a moulded insert or a paper-engineered cradle inside. MOQ starts at 300 pieces; samples take 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -60,9 +60,9 @@ A perfume bottle is a small, dense, fragile object with high perceived value and
 
 ## What is the standard structure for a custom perfume box?
 
-> A custom perfume box is typically a rigid magnetic-closure box or a telescoping lift-off structure, built from 2.0–2.5 mm greyboard wrapped in 128–350 gsm paper and decorated with hot-foil and emboss. The bottle sits in a moulded insert or a paper-engineered cradle inside. MOQ starts at 200 pieces; samples take 7–10 days.
+> A custom perfume box is typically a rigid magnetic-closure box or a telescoping lift-off structure, built from 2.0–2.5 mm greyboard wrapped in 128–350 gsm paper and decorated with hot-foil and emboss. The bottle sits in a moulded insert or a paper-engineered cradle inside. MOQ starts at 300 pieces; samples take 7–10 days.
 
-The two most common structures in fragrance packaging are the magnetic-closure lid-over-base and the telescoping lift-off. The magnetic version presents the bottle through a front-opening reveal; the lift-off version raises the entire lid away from the base in a vertical movement. Both are rigid construction — greyboard core, offset-printed wrap, hand-assembled finish. Both carry the same minimum order of 200 pieces and the same 7–10 day sample turnaround. The construction context for this sits in [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing), which walks through greyboard, wrapping, and assembly tolerances end-to-end.
+The two most common structures in fragrance packaging are the magnetic-closure lid-over-base and the telescoping lift-off. The magnetic version presents the bottle through a front-opening reveal; the lift-off version raises the entire lid away from the base in a vertical movement. Both are rigid construction — greyboard core, offset-printed wrap, hand-assembled finish. Both carry the same minimum order of 300 pieces and the same 7–10 day sample turnaround. The construction context for this sits in [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing), which walks through greyboard, wrapping, and assembly tolerances end-to-end.
 
 A third option — the drawer-and-slipcase — suits limited-edition or gift-set formats where the secondary item (a travel size, a candle, or a small card) shares the box. The slipcase lifts off to reveal a pull-out drawer; the draw of the drawer spaces the reveal over two movements, slowing the opening experience. This is the structure closest to the jewellery box format and it reads as the highest-tier format in the fragrance market.
 
@@ -94,7 +94,7 @@ Huamei's magnetic closures range from 6 to 50 grams of pull-force at 2,800 Gauss
 
 ## Lead times and MOQ for fragrance packaging
 
-Huamei's MOQ floor for rigid box fragrance packaging is 200 pieces. This applies to both the magnetic-closure and telescoping lift-off formats. The drawer-and-slipcase format carries the same floor; bespoke structural configurations with new tooling may carry a higher floor depending on die-cutting setup cost.
+Huamei's MOQ floor for rigid box fragrance packaging is 300 pieces. This applies to both the magnetic-closure and telescoping lift-off formats. The drawer-and-slipcase format carries the same floor; bespoke structural configurations with new tooling may carry a higher floor depending on die-cutting setup cost.
 
 Sample turnaround is 7–10 days from artwork lock — meaning once the die-line, colour references, and foil specifications are confirmed. Production runs complete in 15–20 days from press start. For seasonal fragrance launches (Valentine's, CNY, Christmas), the production schedule should be locked eight to ten weeks before the in-market date to leave room for the sample round, production, and ocean freight.
 

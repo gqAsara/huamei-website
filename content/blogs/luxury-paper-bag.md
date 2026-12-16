@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
 firstPartyData:
   - "Eighty papers on file across four factories"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Hot-foil registration: ±0.1 mm"
   - "Seventeen foil colours on file"
@@ -41,7 +41,7 @@ firstPartyData:
   - "Four factories: Henan, Zhejiang, Sichuan, Guizhou. Founded 1992."
 featuredSnippetTarget:
   question: "What makes a luxury paper bag different from a standard one?"
-  answer: "A luxury paper bag uses heavier paper stock (120–200 gsm), a separately attached handle — twisted cord, satin ribbon, or cotton rope — and full-coverage printing with foil or emboss accents. The handle attachment point is board-reinforced. Paper is FSC chain-of-custody certified. MOQ is 200+ pieces."
+  answer: "A luxury paper bag uses heavier paper stock (120–200 gsm), a separately attached handle — twisted cord, satin ribbon, or cotton rope — and full-coverage printing with foil or emboss accents. The handle attachment point is board-reinforced. Paper is FSC chain-of-custody certified. MOQ is 300+ pieces."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -57,7 +57,7 @@ A paper bag is often the last piece of packaging a buyer holds before the produc
 
 ## What makes a luxury paper bag different from a standard one?
 
-> A luxury paper bag uses heavier paper stock (120–200 gsm), a separately attached handle — twisted cord, satin ribbon, or cotton rope — and full-coverage printing with foil or emboss accents. The handle attachment point is board-reinforced. Paper is FSC chain-of-custody certified. MOQ is 200+ pieces.
+> A luxury paper bag uses heavier paper stock (120–200 gsm), a separately attached handle — twisted cord, satin ribbon, or cotton rope — and full-coverage printing with foil or emboss accents. The handle attachment point is board-reinforced. Paper is FSC chain-of-custody certified. MOQ is 300+ pieces.
 
 The difference is structural and material, not decorative. A commodity paper bag is built from 80–100 gsm paper with a die-cut handle hole and a single-colour print. A luxury paper bag starts at 120 gsm, peaks at 200 gsm for heavyweight kraft formats, and carries a separately attached handle — twisted paper cord, flat satin ribbon, or cotton rope — anchored through a board-reinforced strip at the bag opening.
 
@@ -106,7 +106,7 @@ A complete brief for a luxury paper bag includes:
 - **Handle type** — twisted cord, flat ribbon, or cotton rope; include colour reference
 - **Print specification** — Pantone references or CMYK breakdown; foil colour from Huamei's seventeen-colour palette; any spot-UV areas
 - **Surface finish** — laminate type (matte or gloss), soft-touch if required
-- **Quantity** — MOQ 200+ pieces
+- **Quantity** — MOQ 300+ pieces
 - **Destination market** — determines whether transit-grade environmental testing is required before shipment
 
 Sample lead time is 7–10 days from an approved brief. Production runs 15–20 days from sample approval.
@@ -117,5 +117,5 @@ Sample lead time is 7–10 days from an approved brief. Production runs 15–20 
 
 - [FSC — Forest Stewardship Council](https://fsc.org/en)
 - [amfori BSCI — Business Social Compliance Initiative](https://www.amfori.org/en/tools-and-services/amfori-bsci)
-- Huamei first-party data: eighty papers on file; MOQ 200+ pieces; sample 7–10 days; production 15–20 days; hot-foil registration ±0.1 mm; seventeen foil colours (confirmed 2026-05-04)
+- Huamei first-party data: eighty papers on file; sample 7–10 days; production 15–20 days; hot-foil registration ±0.1 mm; seventeen foil colours (confirmed 2026-05-04)
 - Huamei four-factory footprint: Henan, Zhejiang, Sichuan, Guizhou; founded 1992

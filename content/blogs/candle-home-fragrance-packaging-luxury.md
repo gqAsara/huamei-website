@@ -1,6 +1,6 @@
 ---
 title: "Luxury candle and home fragrance packaging: structures, finishes, and specifications"
-description: "How to specify rigid box packaging for luxury candles and home fragrance products — covering glass vessel protection, board weights, matte and soft-touch finishes, FSC-certified substrate, transit-grade testing, and how to brief a custom candle box from MOQ 200 upward."
+description: "How to specify rigid box packaging for luxury candles and home fragrance products — covering glass vessel protection, board weights, matte and soft-touch finishes, FSC-certified substrate, transit-grade testing, and how to brief a custom candle box from MOQ 300 upward."
 slug: "candle-home-fragrance-packaging-luxury"
 section: "blogs"
 primaryKeyword: "luxury candle packaging"
@@ -31,7 +31,7 @@ internalLinks:
 externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody certification for responsible paper sourcing" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Transit-grade testing: high 50°C / low -30°C, 24-hour vibration, drop, aging, empty-box compression"
@@ -39,7 +39,7 @@ firstPartyData:
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
 featuredSnippetTarget:
   question: "What packaging structures work for luxury candle products?"
-  answer: "Luxury candle packaging most commonly uses two rigid box structures: the two-piece nested box (an outer lid over a base with a custom die-cut paper insert that holds the vessel) and the magnetic-flap box with a cavity insert that suspends the vessel at the correct height. Both structures are available from MOQ 200 pieces with 7–10 day samples and 15–20 day production runs."
+  answer: "Luxury candle packaging most commonly uses two rigid box structures: the two-piece nested box (an outer lid over a base with a custom die-cut paper insert that holds the vessel) and the magnetic-flap box with a cavity insert that suspends the vessel at the correct height. Both structures are available from MOQ 300 pieces with 7–10 day samples and 15–20 day production runs."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -55,7 +55,7 @@ Candle packaging has a structural brief that differs from most other luxury cate
 
 ## What packaging structures work for luxury candle products?
 
-> Luxury candle packaging most commonly uses two rigid box structures: the two-piece nested box (an outer lid over a base with a custom die-cut paper insert that holds the vessel) and the magnetic-flap box with a cavity insert that suspends the vessel at the correct height. Both structures are available from MOQ 200 pieces with 7–10 day samples and 15–20 day production runs.
+> Luxury candle packaging most commonly uses two rigid box structures: the two-piece nested box (an outer lid over a base with a custom die-cut paper insert that holds the vessel) and the magnetic-flap box with a cavity insert that suspends the vessel at the correct height. Both structures are available from MOQ 300 pieces with 7–10 day samples and 15–20 day production runs.
 
 The two-piece nested box — a lid that slides over a base — is the more common format at low volumes because it requires no magnet tooling and is straightforward to hand-assemble. The lid sits over the base at 3–5 mm overlap, which locks the box during transit without a separate closure mechanism. The base carries a hand-assembled paper insert that cradles the vessel; the insert is die-cut to the vessel's outer diameter and folded to form a collar that holds the glass at the correct height with 1–2 mm clearance above the insert rim.
 
@@ -81,7 +81,7 @@ Hot-foil stamping is used sparingly on candle and fragrance packaging — typica
 
 ## How do MOQ and lead times work for custom candle packaging?
 
-Custom candle packaging from Huamei runs at MOQ 200+ pieces with 7–10 day samples and 15–20 day production runs from sample sign-off.
+Custom candle packaging from Huamei runs at MOQ 300+ pieces with 7–10 day samples and 15–20 day production runs from sample sign-off.
 
 The insert is the variable that most commonly extends the sample timeline. If the insert is a standard die-cut collar — the most common configuration — it is included within the 7–10 day sample window. If the insert requires a custom-tooled foam profile or a moulded pulp tray for vessels with irregular profiles, add 2–3 days for insert tooling fabrication.
 

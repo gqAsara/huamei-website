@@ -35,7 +35,7 @@ firstPartyData:
   - "Production lead time: 15–20 days"
   - "Ocean freight West Coast US: 3–4 weeks from Shanghai or Ningbo"
   - "Ocean freight East Coast US: 5–6 weeks"
-  - "MOQ: 200+ pieces"
+  - "MOQ: 300+ pieces"
   - "Founded 1992; four factories across Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "When should I order Christmas 2027 gift packaging?"

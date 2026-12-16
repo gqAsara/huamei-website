@@ -1,6 +1,6 @@
 ---
 title: "Custom candle gift box: structures, finishes, and the production briefing guide"
-description: "How to specify a custom candle gift box for retail, corporate gifting, or seasonal launches — rigid box formats, surface finishes, insert types, MOQ from 200 pieces, and the 7–10 day sample timeline."
+description: "How to specify a custom candle gift box for retail, corporate gifting, or seasonal launches — rigid box formats, surface finishes, insert types, MOQ from 300 pieces, and the 7–10 day sample timeline."
 slug: "candle-gift-box-custom-packaging"
 section: "blogs"
 primaryKeyword: "candle gift box custom packaging"
@@ -34,7 +34,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — FSC chain-of-custody certification for paper and board" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative, standard social audit for US and EU procurement" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -43,7 +43,7 @@ firstPartyData:
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
 featuredSnippetTarget:
   question: "What structures suit a custom candle gift box?"
-  answer: "A magnetic-flap rigid box in 2.0–2.5 mm greyboard is the standard structure for candle gift sets: it holds the vessel securely, opens with a deliberate tactile motion, and keeps its shape on a shelf. Lift-off lid is used for single-candle retail gifting; sleeve-plus-tray for multi-SKU sets. MOQ from 200 pieces."
+  answer: "A magnetic-flap rigid box in 2.0–2.5 mm greyboard is the standard structure for candle gift sets: it holds the vessel securely, opens with a deliberate tactile motion, and keeps its shape on a shelf. Lift-off lid is used for single-candle retail gifting; sleeve-plus-tray for multi-SKU sets. MOQ from 300 pieces."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -59,7 +59,7 @@ A candle gift box is a different brief from a candle retail box. The retail box 
 
 ## What structures suit a custom candle gift box?
 
-A magnetic-flap rigid box in 2.0–2.5 mm greyboard is the standard structure for candle gift sets: it holds the vessel securely, opens with a deliberate tactile motion, and keeps its shape on a shelf. Lift-off lid is used for single-candle retail gifting; sleeve-plus-tray for multi-SKU sets. MOQ from 200 pieces.
+A magnetic-flap rigid box in 2.0–2.5 mm greyboard is the standard structure for candle gift sets: it holds the vessel securely, opens with a deliberate tactile motion, and keeps its shape on a shelf. Lift-off lid is used for single-candle retail gifting; sleeve-plus-tray for multi-SKU sets. MOQ from 300 pieces.
 
 The three most-specified structures for candle gifting programs:
 
@@ -69,7 +69,7 @@ The three most-specified structures for candle gifting programs:
 
 **Sleeve + tray.** The highest-flexibility option for multi-candle gift sets or three-wick products where the vessel diameter varies across SKUs. A printed sleeve slides off a tray insert; the tray accommodates card partitions for two or three candles simultaneously. Useful for holiday gift collections where the same structure runs across multiple fragrance variants.
 
-"A custom candle gift box in 2.0 mm greyboard with a magnetic-flap closure and moulded paper-pulp insert can be produced at Huamei from 200 pieces, with samples in 7–10 days."
+"A custom candle gift box in 2.0 mm greyboard with a magnetic-flap closure and moulded paper-pulp insert can be produced at Huamei from 300 pieces, with samples in 7–10 days."
 
 ## What finishes work on a candle gift box?
 

@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; FSC-certified packaging papers are relevant for Diwali programmes targeting European and premium Indian retail accounts with sustainability requirements" }
 firstPartyData:
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Seventeen curated hot-foil colours in-house, including warm golds, champagne, antique gold, and deep copper"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Transit-grade testing: high 50 °C / low -30 °C environmental, 24-hour transit vibration, drop"
@@ -106,4 +106,4 @@ BSCI and SGS certifications at Huamei are on file for buyers requiring social co
 
 - India Brand Equity Foundation (IBEF) — Indian retail and festive spending data, https://ibef.org/industry/retail-industry-india
 - FSC Chain-of-Custody standard, https://fsc.org/en
-- Huamei production facts: sample 7–10 days, production 15–20 days, MOQ 200+, 17 foils, magnetic closure 6–50 g at 2,800 Gauss, transit-grade testing (50 °C / -30 °C, 24-hr vibration, drop), founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: sample 7–10 days, production 15–20 days, MOQ 300+, 17 foils, magnetic closure 6–50 g at 2,800 Gauss, transit-grade testing (50 °C / -30 °C, 24-hr vibration, drop), founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

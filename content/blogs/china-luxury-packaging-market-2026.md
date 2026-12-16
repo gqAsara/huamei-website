@@ -39,7 +39,7 @@ firstPartyData:
   - "Huamei founded 1992, four factories across Henan, Zhejiang, Sichuan, Guizhou"
   - "22,000 m² of press and assembly capacity across four provinces"
   - "99 structures, 17 curated foil colours, 80 papers on file"
-  - "MOQ public floor: 200+ pieces; sample lead time 7–10 days; production 15–20 days"
+  - "Huamei minimum order: 300 pieces; sample lead time 7–10 days; production 15–20 days"
   - "Certifications held: BSCI, CE, EQS, FSC, SGS"
   - ">80% green energy (primarily solar) across four factories"
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, aging, compression"
@@ -110,9 +110,9 @@ Five practical criteria for shortlisting:
 1. **Certification portfolio.** FSC, BSCI, and SGS should be current and searchable. Request the certificate numbers and verify them independently.
 2. **Transit testing documentation.** Ask for test parameters and the most recent test report. A factory that cannot provide one has not run systematic export qualification.
 3. **Structural depth.** The number of structures on file signals manufacturing breadth. Fewer than 30 limits design flexibility for complex programme requirements.
-4. **MOQ and sample schedule.** Public MOQ floor of 200+ pieces and a committed sample schedule (7–10 days) are baseline indicators of programme readiness, not just craft capability.
+4. **MOQ and sample schedule.** Public MOQ floor of 300+ pieces and a committed sample schedule (7–10 days) are baseline indicators of programme readiness, not just craft capability.
 5. **Client portfolio in your segment.** A factory with documented work in your category — spirits, cosmetics, or gifting — has already solved the structural and decorative problems specific to that product type.
 
 For a detailed evaluation framework, [best Chinese luxury packaging manufacturers](/blogs/best-chinese-luxury-packaging-manufacturers) covers the full shortlist process. [Sourcing luxury packaging from China](/blogs/sourcing-packaging-china-guide) addresses the procurement audit sequence for US and EU buyers specifically.
 
-Huamei holds 99 structures, 17 foil colours, and 80 paper grades on file across 22,000 m² of production capacity in four provinces. MOQ is 200+ pieces; samples return in 7–10 days. Brief a programme at [/begin](/begin).
+Huamei holds 99 structures, 17 foil colours, and 80 paper grades on file across 22,000 m² of production capacity in four provinces. MOQ is 300+ pieces; samples return in 7–10 days. Brief a programme at [/begin](/begin).

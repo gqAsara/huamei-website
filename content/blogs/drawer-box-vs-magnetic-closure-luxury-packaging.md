@@ -38,7 +38,7 @@ externalCitations:
 firstPartyData:
   - "Magnetic pull-force: 6–50 g at 2,800 Gauss across closure types and board weights"
   - "Greyboard 1.5–3.0 mm for both drawer and magnetic-flap construction"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Ninety-nine structures on file"
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
@@ -80,7 +80,7 @@ Huamei holds magnetic pull-force to 6–50 grams at 2,800 Gauss across closure t
 
 ## How do the two structures compare on cost and MOQ?
 
-Both formats start at the same public MOQ floor — 200 pieces — and run on the same 7–10 day sample, 15–20 day production schedule. The cost difference between the two is in tooling rather than unit price at moderate volumes. A drawer box requires tooling for the sleeve die, the tray die, and the ribbon or finger-notch cut. A magnetic-closure lid-and-base requires the lid die, the base die, and the magnet insert (neodymium disc or bar magnets, epoxy-mounted in the greyboard layer). At low volumes, the tooling amortisation per unit is higher for the drawer box because it has more distinct components. At higher volumes (2,000+), the per-unit cost difference between the two formats narrows to the material cost of the magnets.
+Both formats start at the same public MOQ floor — 300 pieces — and run on the same 7–10 day sample, 15–20 day production schedule. The cost difference between the two is in tooling rather than unit price at moderate volumes. A drawer box requires tooling for the sleeve die, the tray die, and the ribbon or finger-notch cut. A magnetic-closure lid-and-base requires the lid die, the base die, and the magnet insert (neodymium disc or bar magnets, epoxy-mounted in the greyboard layer). At low volumes, the tooling amortisation per unit is higher for the drawer box because it has more distinct components. At higher volumes (2,000+), the per-unit cost difference between the two formats narrows to the material cost of the magnets.
 
 Neither structure has a decorative capability the other lacks — both accept full hot foil, emboss, deboss, spot UV, and soft-touch lamination on their outer surfaces. See [/craft/hot-foil](/craft/hot-foil) and [/craft/emboss](/craft/emboss) for surface-treatment compatibility guidance.
 
@@ -99,5 +99,5 @@ The brief question that decides is: **what is the consumer doing when they open 
 ## Sources
 
 - ISO 9001:2015 — Quality management systems, https://www.iso.org/iso-9001-quality-management.html
-- Huamei production data: 99 structures, 200+ MOQ floor, 7–10 day samples, 1.5–3.0 mm greyboard, magnetic pull-force 6–50 g at 2,800 Gauss; locked 2026-05-04
+- Huamei production data: 99 structures, 7–10 day samples, 1.5–3.0 mm greyboard, magnetic pull-force 6–50 g at 2,800 Gauss; locked 2026-05-04
 - Huamei homepage facts: four factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992

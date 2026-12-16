@@ -34,7 +34,7 @@ firstPartyData:
   - "Hot-foil-to-emboss registration held to ±0.1 mm at Huamei"
   - "Heidelberg and KBA offset presses on the Huamei press floor"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What is spot UV registration tolerance on luxury packaging?"

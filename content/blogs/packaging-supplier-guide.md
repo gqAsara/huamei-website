@@ -35,7 +35,7 @@ externalCitations:
   - { url: "https://www.sgs.com/", what: "SGS — international quality inspection and certification body" }
 firstPartyData:
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Hot-foil registration: ±0.1 mm"
   - "Magnetic pull-force: 6–50 g at 2,800 Gauss"
@@ -45,7 +45,7 @@ firstPartyData:
   - "Four factories: Henan, Zhejiang, Sichuan, Guizhou. Founded 1992."
 featuredSnippetTarget:
   question: "How do you choose a packaging supplier?"
-  answer: "Choose a packaging supplier by assessing five factors: capability range (structures, finishes, materials on file), certification portfolio (FSC, BSCI, SGS for US/EU buyers), MOQ and lead-time reality (200+ pieces, 7–10 day samples), transit-grade testing standards, and ESG audit-readiness including energy sourcing and social-compliance documentation."
+  answer: "Choose a packaging supplier by assessing five factors: capability range (structures, finishes, materials on file), certification portfolio (FSC, BSCI, SGS for US/EU buyers), minimum order and sample timing (Huamei’s minimum is 300 pieces), transit-grade testing standards, and ESG audit-readiness including energy sourcing and social-compliance documentation."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -61,7 +61,7 @@ Choosing a packaging supplier is a decision that is easy to reverse at the sampl
 
 ## How do you choose a packaging supplier?
 
-> Choose a packaging supplier by assessing five factors: capability range (structures, finishes, materials on file), certification portfolio (FSC, BSCI, SGS for US/EU buyers), MOQ and lead-time reality (200+ pieces, 7–10 day samples), transit-grade testing standards, and ESG audit-readiness including energy sourcing and social-compliance documentation.
+> Choose a packaging supplier by assessing five factors: capability range (structures, finishes, materials on file), certification portfolio (FSC, BSCI, SGS for US/EU buyers), minimum order and sample timing (Huamei’s minimum is 300 pieces), transit-grade testing standards, and ESG audit-readiness including energy sourcing and social-compliance documentation.
 
 The five factors are ordered by how difficult they are to fake. A beautiful sample can be produced by almost any supplier. A consistent certification portfolio cannot.
 
@@ -89,7 +89,7 @@ Huamei holds BSCI, CE, EQS, FSC, and SGS certifications. Scans are published at 
 
 MOQ (minimum order quantity) and lead time are the two numbers a supplier has the strongest incentive to misrepresent during a sales conversation. Both are set by production economics, not by willingness. A supplier that claims "MOQ 50 pieces" on a hand-assembled rigid box is either describing a loss-leader sample service, or describing a factory that cannot sustain that service profitably across a production run.
 
-Huamei's public MOQ floor is 200+ pieces — a conservative published number that protects the cost integrity of the quoted price. The lead time structure is 7–10 days for a sample from an approved brief, and 15–20 days for a production run from sample approval. Both timelines assume a complete brief on day one. An incomplete brief — missing Pantone references, missing dimension sign-off, missing closure specification — restarts the clock.
+Huamei’s minimum production order is 300 pieces. The lead time structure is 7–10 days for a sample from an approved brief, and 15–20 days for a production run from sample approval. Both timelines assume a complete brief on day one. An incomplete brief — missing Pantone references, missing dimension sign-off, missing closure specification — restarts the clock.
 
 Ask for references from a buyer who has run three or more production orders with the supplier. The gap between the first order and the third order reveals whether the supplier can hold quality and timeline at scale.
 
@@ -128,5 +128,5 @@ The [Wuliangye 68](/volumes/wuliangye-68) red and gold rigid box and the [Luoyan
 - [amfori BSCI — Business Social Compliance Initiative](https://www.amfori.org/en/tools-and-services/amfori-bsci)
 - [FSC — Forest Stewardship Council](https://fsc.org/en)
 - [SGS — international quality inspection and certification](https://www.sgs.com/)
-- Huamei first-party data: ninety-nine structures; seventeen foils; eighty papers; MOQ 200+ pieces; sample 7–10 days; production 15–20 days; transit test thresholds 50°C / −30°C / 24-hour vibration; >80% solar energy share (confirmed 2026-05-04 and 2026-05-13)
+- Huamei first-party data: ninety-nine structures; seventeen foils; eighty papers; sample 7–10 days; production 15–20 days; transit test thresholds 50°C / −30°C / 24-hour vibration; >80% solar energy share (confirmed 2026-05-04 and 2026-05-13)
 - Huamei four-factory footprint: Henan, Zhejiang, Sichuan, Guizhou; founded 1992

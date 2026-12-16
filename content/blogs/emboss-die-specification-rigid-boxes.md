@@ -35,7 +35,7 @@ firstPartyData:
   - "Hot-foil-to-emboss registration held to ±0.1 mm — three times tighter than the industry-typical ±0.3 mm"
   - "Emboss depth range: 0.3–2.0 mm depending on greyboard weight and paper type"
   - "Seventeen curated hot-foil colours for registered emboss applications"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
@@ -105,6 +105,6 @@ A complete emboss brief for a luxury rigid box states:
 
 "A multi-level emboss die creates foreground and background planes within a single mark — the central motif at 1.5 mm, a surrounding frame at 0.8 mm — visible from oblique angles in a way that a single-level die cannot produce."
 
-Production at [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html)-governed process control means that every emboss depth and registration measurement is verified at the press sign-off step before the full run proceeds. Huamei's 7–10 day sample cycle delivers a physical box with the emboss at the specified depth for client approval before production of 200+ pieces begins at 15–20 days.
+Production at [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html)-governed process control means that every emboss depth and registration measurement is verified at the press sign-off step before the full run proceeds. Huamei's 7–10 day sample cycle delivers a physical box with the emboss at the specified depth for client approval before production of 300+ pieces begins at 15–20 days.
 
 Start an emboss-specification brief at [/begin](/begin).

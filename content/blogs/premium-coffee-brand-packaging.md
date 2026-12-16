@@ -1,6 +1,6 @@
 ---
 title: "Premium coffee brand packaging: gift box structures and finishes for specialty roasters"
-description: "Structure and material guide for specialty coffee brands commissioning luxury outer packaging — drawer box formats for gift sets, insert specifications for tins and pouches, surface finishes, and MOQ from 200 pieces."
+description: "Structure and material guide for specialty coffee brands commissioning luxury outer packaging — drawer box formats for gift sets, insert specifications for tins and pouches, surface finishes, and MOQ from 300 pieces."
 slug: "premium-coffee-brand-packaging"
 section: "blogs"
 primaryKeyword: "premium coffee brand packaging"
@@ -34,7 +34,7 @@ externalCitations:
   - { url: "https://www.ico.org/pages/en/about-the-ico-e.asp", what: "International Coffee Organization — global coffee market and trade data" }
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — FSC chain-of-custody certification for packaging materials" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Ninety-nine structures on file across four factories"
   - "Hot-foil-to-emboss registration: ±0.1 mm"
@@ -43,7 +43,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What outer packaging formats work best for premium coffee gift sets?"
-  answer: "Specialty coffee brands use three outer packaging formats: a two-piece rigid box housing a foil tin and accessories tray, a drawer-style rigid box that presents the coffee vessel as a designed object on pull-out, and a magnetic closure box for single-vessel corporate gift programs. MOQ starts at 200 pieces; samples in 7–10 days."
+  answer: "Specialty coffee brands use three outer packaging formats: a two-piece rigid box housing a foil tin and accessories tray, a drawer-style rigid box that presents the coffee vessel as a designed object on pull-out, and a magnetic closure box for single-vessel corporate gift programs. MOQ starts at 300 pieces; samples in 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -59,13 +59,13 @@ The specialty coffee category, tracked by the [International Coffee Organization
 
 ## What outer packaging formats work best for premium coffee gift sets?
 
-Specialty coffee brands use three outer packaging formats: a two-piece rigid box housing a foil tin and accessories tray, a drawer-style rigid box that presents the coffee vessel as a designed object on pull-out, and a magnetic closure box for single-vessel corporate gift programs. MOQ starts at 200 pieces; samples in 7–10 days.
+Specialty coffee brands use three outer packaging formats: a two-piece rigid box housing a foil tin and accessories tray, a drawer-style rigid box that presents the coffee vessel as a designed object on pull-out, and a magnetic closure box for single-vessel corporate gift programs. MOQ starts at 300 pieces; samples in 7–10 days.
 
 **Two-piece rigid box with insert tray.** The standard format for multi-component gift sets — a tin or pouch of coffee alongside accessories such as a pour-over filter set, a cupping spoon, or a branded tin scoop. The outer box is a two-piece telescoping lid-and-base in greyboard at 2.0–2.5 mm; the insert is a card tray cut to hold each component at a fixed position, with 0.5–1.0 mm channel clearance around each vessel. See [rigid box construction](/craft/rigid) for greyboard weight reference and [box inserts and tray construction](/blogs/box-inserts-luxury-packaging) for insert clearance specification.
 
 **Drawer-style rigid box.** The outer sleeve carries the brand print and surface decoration; the inner drawer houses the coffee tin, bag, or accessories in a moulded paper-pulp or card nest. The drawer-pull gesture — the product revealing itself as the drawer opens — is the design feature that differentiates a premium coffee gift from a box that simply contains one. See [drawer box construction](/craft/drawer). Used when the packaging will be unboxed on camera for content, or given at a corporate event where the opening is part of the presentation.
 
-**Magnetic closure box for single-vessel gifting.** A single premium tin or bag inside a hinged magnetic closure box — pull-force tuned to the lid weight — is the most compact premium coffee gift format. Used for corporate gifting and DTC subscription upgrades where the brief calls for one product, presented as a considered gift rather than a multiplex. MOQ: 200+ pieces.
+**Magnetic closure box for single-vessel gifting.** A single premium tin or bag inside a hinged magnetic closure box — pull-force tuned to the lid weight — is the most compact premium coffee gift format. Used for corporate gifting and DTC subscription upgrades where the brief calls for one product, presented as a considered gift rather than a multiplex. MOQ: 300+ pieces.
 
 "A drawer-style rigid box for a specialty coffee gift program — outer sleeve printed offset, inner drawer with moulded paper-pulp nest to the tin profile — takes 7–10 days for samples and 15–20 days for production at Huamei."
 
@@ -93,7 +93,7 @@ For coffee gift programs shipping to US buyers: transit testing at Huamei covers
 
 Read [premium food brand luxury packaging](/blogs/premium-food-brand-luxury-packaging) for the broader food-and-beverage luxury outer packaging category.
 
-Brief a coffee gift box program at [/begin](/begin) with vessel dimensions (tin diameter and height, or bag flat dimensions), set contents, quantity, in-hands date, and target surface finish. Huamei returns a structure recommendation within two business days. MOQ: 200+ pieces.
+Brief a coffee gift box program at [/begin](/begin) with vessel dimensions (tin diameter and height, or bag flat dimensions), set contents, quantity, in-hands date, and target surface finish. Huamei returns a structure recommendation within two business days. MOQ: 300+ pieces.
 
 ## Sources
 

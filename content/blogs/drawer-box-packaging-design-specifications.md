@@ -1,6 +1,6 @@
 ---
 title: "Drawer box packaging: structures, specifications, and when to choose it"
-description: "Ribbon-pull drawer box: board weights, surface finishes, when it outperforms a magnetic-flap lid, and how to spec it. MOQ 200+, lead time 22–30 days."
+description: "Ribbon-pull drawer box: board weights, surface finishes, when it outperforms a magnetic-flap lid, and how to spec it. MOQ 300+, lead time 22–30 days."
 slug: "drawer-box-packaging-design-specifications"
 section: "blogs"
 primaryKeyword: "drawer box packaging"
@@ -31,7 +31,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -51,7 +51,7 @@ By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 18 May 2026. Upda
 
 Sonia Sun has produced drawer box packaging at Huamei's Henan factory since founding the company in Zhengzhou in 1992 — including the [Oriental Memoirs](/volumes/oriental-memoirs) laser-cut gift set, a drawer format with a ribbon pull and a die-cut interior showcase used for premium gifting presentation. For the structural detail, see [drawer box vs. magnetic closure](/blogs/drawer-box-vs-magnetic-closure-luxury-packaging).
 
-The drawer box is the oldest luxury gift-box format in continuous production. It appears in tea chest design from the eighteenth century, in jewellery trade packaging from the mid-nineteenth, and today in premium gifting at MOQ 200 and above. Its longevity comes from a combination of structural qualities no other rigid box format fully replicates: the controlled reveal of a sliding tray, the structural rigidity of a nested sleeve, and the visible premium signal of a ribbon tab even before the box is opened. The construction context for this sits in [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing), which walks through greyboard, wrapping, and assembly tolerances end-to-end.
+The drawer box is the oldest luxury gift-box format in continuous production. It appears in tea chest design from the eighteenth century, in jewellery trade packaging from the mid-nineteenth, and today in premium gifting at MOQ 300 and above. Its longevity comes from a combination of structural qualities no other rigid box format fully replicates: the controlled reveal of a sliding tray, the structural rigidity of a nested sleeve, and the visible premium signal of a ribbon tab even before the box is opened. The construction context for this sits in [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing), which walks through greyboard, wrapping, and assembly tolerances end-to-end.
 
 ## What is a drawer box?
 
@@ -93,7 +93,7 @@ The [Oriental Memoirs](/volumes/oriental-memoirs) drawer set uses a laser-cut wi
 
 Drawer box samples run on the same 7–10 day timeline as other [rigid box](/craft/rigid) formats, with one additional variable: the ribbon slot punch. The die for the ribbon slot is fabricated in 1–2 days and is part of the sample tooling. If the ribbon spec changes — width, material, colour — after sample approval, the slot die may require adjustment before production lock.
 
-Production runs complete in 15–20 days from sample sign-off at MOQ 200+. Hand-assembly — aligning the ribbon slot, threading the ribbon, and sealing the attachment — is the rate-limiting step for complex configurations. The two-tier double-drawer format adds approximately 2–3 days to the standard production window at 200-piece volumes.
+Production runs complete in 15–20 days from sample sign-off at MOQ 300+. Hand-assembly — aligning the ribbon slot, threading the ribbon, and sealing the attachment — is the rate-limiting step for complex configurations. The two-tier double-drawer format adds approximately 2–3 days to the standard production window at 300-piece volumes.
 
 Huamei carries [Wuliangye Premium Brew](/volumes/wuliangye-clamshell) and comparable spirits formats in its production history across all four factories in Henan, Zhejiang, Sichuan, and Guizhou. [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) quality management covers the full production process at each site.
 

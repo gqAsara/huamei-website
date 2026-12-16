@@ -1,6 +1,6 @@
 ---
 title: "Perfume bottle with box packaging: rigid box structures, inserts, and surface treatments for fragrance brands"
-description: "A manufacturing guide for fragrance brands specifying rigid box packaging that holds and presents a perfume bottle. Covers insert geometry, board weights, surface decoration, transit testing, and MOQ from 200 pieces."
+description: "A manufacturing guide for fragrance brands specifying rigid box packaging that holds and presents a perfume bottle. Covers insert geometry, board weights, surface decoration, transit testing, and MOQ from 300 pieces."
 slug: "perfume-bottle-with-box-packaging"
 section: "blogs"
 primaryKeyword: "perfume bottle with box packaging"
@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house; eighty papers on file"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What is perfume bottle with box packaging?"
-  answer: "Perfume bottle with box packaging is a rigid box format engineered to hold, protect, and display a fragrance bottle as part of the consumer opening experience. Board weight, insert geometry, and surface decoration are calibrated to the bottle's dimensions and the brand's visual register. MOQ from 200 pieces."
+  answer: "Perfume bottle with box packaging is a rigid box format engineered to hold, protect, and display a fragrance bottle as part of the consumer opening experience. Board weight, insert geometry, and surface decoration are calibrated to the bottle's dimensions and the brand's visual register. MOQ from 300 pieces."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -56,7 +56,7 @@ A perfume bottle with box packaging is a system design problem. The box and bott
 
 ## What is perfume bottle with box packaging?
 
-> Perfume bottle with box packaging is a rigid box format engineered to hold, protect, and display a fragrance bottle as part of the consumer opening experience. Board weight, insert geometry, and surface decoration are calibrated to the bottle's dimensions and the brand's visual register. MOQ from 200 pieces.
+> Perfume bottle with box packaging is a rigid box format engineered to hold, protect, and display a fragrance bottle as part of the consumer opening experience. Board weight, insert geometry, and surface decoration are calibrated to the bottle's dimensions and the brand's visual register. MOQ from 300 pieces.
 
 The packaging frame — lid, base, and insert — communicates the fragrance's position before the bottle is visible. A 2.0 mm greyboard base with soft-touch matte lamination and a single gold-foil brand mark reads in the luxury-niche tier. A 1.5 mm base with gloss lamination and full-cover print reads in the accessible-premium tier. The distinction is structural as much as aesthetic: the weight of the box in the hand precedes the visual read.
 
@@ -90,6 +90,6 @@ Huamei runs transit-grade testing across the following parameters: high 50°C / 
 
 A perfume bottle packaging brief requires five fixed inputs: the bottle dimensions (height, maximum diameter, base diameter, neck diameter), the target retail price tier, the surface decoration shortlist, the quantity, and the ship date.
 
-From those inputs, Huamei's technical team builds a structural brief covering board weight, insert geometry, closure type (magnetic or friction-fit), and decoration sequence. Magnetic closure pull-force for a perfume box lid sits at 6–50 g at 2,800 Gauss, adjustable by closure count and board weight. Samples run in 7–10 days; production runs in 15–20 days from sample approval. MOQ is 200 pieces.
+From those inputs, Huamei's technical team builds a structural brief covering board weight, insert geometry, closure type (magnetic or friction-fit), and decoration sequence. Magnetic closure pull-force for a perfume box lid sits at 6–50 g at 2,800 Gauss, adjustable by closure count and board weight. Samples run in 7–10 days; production runs in 15–20 days from sample approval. MOQ is 300 pieces.
 
 For a full view of how packaging strategy differs across fragrance, skincare, and colour cosmetics, see [cosmetics packaging at Huamei](/industry/cosmetic). Start a packaging brief at [/begin](/begin).

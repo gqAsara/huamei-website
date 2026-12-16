@@ -34,7 +34,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.fsc.org/en", what: "Forest Stewardship Council — FSC certification for sustainably sourced paper and packaging board" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces — viable for limited-edition runs above 200 units"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production: 15–20 days"
   - "Seventeen foil colours on file — gold, silver, holographic, and colour foils available"
   - "Hot-foil registration: ±0.1 mm — sufficient for single-unit number callouts"
@@ -97,7 +97,7 @@ Seventeen foil colours are on file at Huamei, including gold, silver, rose-gold,
 
 ## What are the MOQ and production timelines for limited runs?
 
-Huamei's public MOQ floor is 200 pieces, which aligns with limited-edition economics: a run of 200–500 numbered units is a viable first release for a new collectible IP or a seasonal limited release.
+Huamei's public MOQ floor is 300 pieces, which aligns with limited-edition economics: a run of 300–500 numbered units is a viable first release for a new collectible IP or a seasonal limited release.
 
 Samples clear in 7–10 days. Production ships in 15–20 days. All packaging is transit-tested against the full protocol: high-temperature 50 °C, low-temperature -30 °C, 24-hour vibration, drop, and empty-box compression — the sequence that covers both warehouse storage and global last-mile logistics. Certifications: BSCI, FSC, SGS, CE, EQS.
 

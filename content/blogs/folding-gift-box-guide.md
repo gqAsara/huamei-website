@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — sustainable paper sourcing standard, chain-of-custody certification" }
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 — quality management system standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Ninety-nine structures on file, covering both rigid and collapsible formats"
@@ -102,7 +102,7 @@ Standard finishes:
 
 ## How do I order custom folding gift boxes?
 
-Custom folding gift boxes from Huamei start at 200+ pieces MOQ. The process:
+Custom folding gift boxes from Huamei start at 300+ pieces MOQ. The process:
 
 1. **Brief:** exterior dimensions (L × W × H flat), board weight, structural format (tuck lid, auto-lock base, sleeve, or collapsible rigid), surface finish.
 2. **Die-line proof:** a flat die-line drawing, confirmed by both parties before production of the cutting die.
@@ -115,7 +115,7 @@ Huamei holds BSCI, [ISO 9001](https://www.iso.org/iso-9001-quality-management.ht
 
 "Huamei produces both folding-carton and rigid-greyboard gift box formats, across ninety-nine structures, from factories in four Chinese provinces — founded 1992."
 
-"Custom folding gift boxes from Huamei start at 200+ pieces MOQ, with a 7–10 day sample lead time and a 15–20 day production cycle from approved sample to sealed carton."
+"Custom folding gift boxes from Huamei start at 300+ pieces MOQ, with a 7–10 day sample lead time and a 15–20 day production cycle from approved sample to sealed carton."
 
 "At 400 gsm board weight — the heavy folding-carton grade — a gift box self-supports under products up to 500 g and accepts hot-foil and emboss finishes without surface cracking at the score line."
 

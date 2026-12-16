@@ -1,6 +1,6 @@
 ---
 title: "Custom luxury cigar box manufacturer: structures, inserts, and surface finishes"
-description: "A manufacturing guide for cigar brands and gifting companies commissioning custom luxury cigar boxes. Hinged-lid formats, cutter-slot inserts, band-recess trays, leatherette and paper wrap, and MOQ from 200 pieces at 15–20 day production."
+description: "A manufacturing guide for cigar brands and gifting companies commissioning custom luxury cigar boxes. Hinged-lid formats, cutter-slot inserts, band-recess trays, leatherette and paper wrap, and MOQ from 300 pieces at 15–20 day production."
 slug: "cigar-box-manufacturer-luxury"
 section: "blogs"
 primaryKeyword: "cigar box manufacturer luxury"
@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — FSC chain-of-custody certification for wood-derived and paper materials" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Seventeen curated hot-foil colours in-house; eighty papers on file"
@@ -39,7 +39,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What structures are used in custom luxury cigar boxes?"
-  answer: "Custom luxury cigar boxes are built on a rigid greyboard frame (1.5–2.5 mm) with a hinged or lift-off lid and an insert tray holding cigars in individual pockets, cutter slots, and band-recess recesses. Leatherette and textured paper wraps are standard. MOQ from 200 pieces."
+  answer: "Custom luxury cigar boxes are built on a rigid greyboard frame (1.5–2.5 mm) with a hinged or lift-off lid and an insert tray holding cigars in individual pockets, cutter slots, and band-recess recesses. Leatherette and textured paper wraps are standard. MOQ from 300 pieces."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -55,7 +55,7 @@ A luxury cigar box is not a humidor. It is a presentation case: the packaging th
 
 ## What structures are used in custom luxury cigar boxes?
 
-> Custom luxury cigar boxes are built on a rigid greyboard frame (1.5–2.5 mm) with a hinged or lift-off lid and an insert tray holding cigars in individual pockets, cutter slots, and band-recess recesses. Leatherette and textured paper wraps are standard. MOQ from 200 pieces.
+> Custom luxury cigar boxes are built on a rigid greyboard frame (1.5–2.5 mm) with a hinged or lift-off lid and an insert tray holding cigars in individual pockets, cutter slots, and band-recess recesses. Leatherette and textured paper wraps are standard. MOQ from 300 pieces.
 
 Three formats dominate the category:
 
@@ -87,7 +87,7 @@ For paper-wrapped cigar boxes (typically for mid-tier gift sets), the paper surf
 
 Huamei holds [BSCI](https://www.amfori.org/en/tools-and-services/amfori-bsci) (Business Social Compliance Initiative) certification from amfori, confirming that Huamei's factory operations meet the social audit standards required by European and North American retail accounts. [FSC](https://fsc.org/en) chain-of-custody certification confirms that paper and board materials are sourced from responsibly managed forests — increasingly a condition of supplier approval for brands with ESG commitments.
 
-"Custom luxury cigar boxes at Huamei are built on 1.5–2.5 mm greyboard wrapped in leatherette or textured paper, with individual foam cigar pockets and optional cutter-slot inserts, from a 200-piece MOQ."
+"Custom luxury cigar boxes at Huamei are built on 1.5–2.5 mm greyboard wrapped in leatherette or textured paper, with individual foam cigar pockets and optional cutter-slot inserts, from a 300-piece MOQ."
 
 "Magnetic closure pull-force on a cigar presentation box lid runs 6–50 g at 2,800 Gauss — light enough to open one-handed, secure enough to hold through handling."
 
@@ -95,4 +95,4 @@ Huamei holds [BSCI](https://www.amfori.org/en/tools-and-services/amfori-bsci) (B
 
 Transit testing at Huamei covers high 50°C, low −30°C environmental exposure, 24-hour vibration simulation, drop testing, and empty-box compression — confirming that leatherette adhesion, foil-stamped marks, and insert foam retain integrity through ocean freight.
 
-Cigar presentation boxes ship from a 200-piece MOQ, with 7–10 day samples and 15–20 day production runs. For similar bespoke format work in the spirits category, the [Cobalt Drum case study](/volumes/cobalt-drum) illustrates how cylindrical leatherette packaging and metallic foil detail are handled. Begin a brief at [/begin](/begin).
+Cigar presentation boxes ship from a 300-piece MOQ, with 7–10 day samples and 15–20 day production runs. For similar bespoke format work in the spirits category, the [Cobalt Drum case study](/volumes/cobalt-drum) illustrates how cylindrical leatherette packaging and metallic foil detail are handled. Begin a brief at [/begin](/begin).

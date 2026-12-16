@@ -34,7 +34,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.fsc.org/en", what: "Forest Stewardship Council — FSC certification for sustainably sourced paper and packaging board" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production: 15–20 days"
   - "Ninety-nine structures, eighty papers on file"
   - "EVA foam insert positional tolerance: ±1 mm"
@@ -87,7 +87,7 @@ A debossed brand mark on the outside of the lid is the understated signal that r
 
 ## What are the MOQ, lead times, and planning timeline for footwear gift boxes?
 
-Huamei's public MOQ floor is 200 pieces for custom rigid footwear gift boxes. First samples clear in 7–10 days from brief sign-off. Production runs ship in 15–20 days.
+Huamei's public MOQ floor is 300 pieces for custom rigid footwear gift boxes. First samples clear in 7–10 days from brief sign-off. Production runs ship in 15–20 days.
 
 For a limited-edition drop or a seasonal release, the planning sequence runs: brief → sample approval (2 rounds typical) → production → transit. Total calendar from brief to warehouse is 35–45 days for a first production run, plus freight time. Sea freight from Zhengzhou to a US coastal port currently runs 25–35 days depending on the service level.
 

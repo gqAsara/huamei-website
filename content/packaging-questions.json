@@ -1,5 +1,37 @@
 [
   {
+    "title": "How can I compare quotes for two quantities of the same rigid box?",
+    "summary": "Send each supplier the same box format, dimensions, board weight and finish details. Ask for separate prices for each run size and for samples. Use the same delivery point and arrival date for both quantities.",
+    "buyerNote": "Check each quote against your artwork and foil coverage. A change in the finish or shipping terms can make the unit prices hard to compare.",
+    "sourceUrl": "https://huamei.io/blogs/packaging-rfq-template-luxury-brand",
+    "sourceName": "Huamei buyer guides",
+    "sourceDate": "2026-06-05"
+  },
+  {
+    "title": "What can a digital proof tell me about a new foil logo?",
+    "summary": "Use the digital proof to check the logo position and artwork. To judge the foil on a new paper, request a physical proof with the specified stock and finish. The screen cannot show how the foil reflects light on that surface.",
+    "buyerNote": "Send your supplier the approved artwork, paper reference and foil selection together. Check the proof against those references before approving the run.",
+    "sourceUrl": "https://huamei.io/blogs/digital-proof-vs-press-proof-luxury-packaging",
+    "sourceName": "Huamei buyer guides",
+    "sourceDate": "2026-08-09"
+  },
+  {
+    "title": "Should I approve a box insert before seeing the outer box?",
+    "summary": "Check the insert inside a sample of the intended box with the actual product in place. An insert can hold the item securely on its own and still sit too high for the lid to close.",
+    "buyerNote": "Give the supplier the product dimensions and weight, the box structure and the insert material. Include the lining in the sample so you can check the assembled fit.",
+    "sourceUrl": "https://huamei.io/blogs/box-inserts-luxury-packaging",
+    "sourceName": "Huamei buyer guides",
+    "sourceDate": "2026-05-16"
+  },
+  {
+    "title": "What should I check on a hinged box sample before approving production?",
+    "summary": "Compare the inside and outside dimensions with the brief. Load the actual product and check its clearance, then open and close the lid several times. Watch for a raised lid, rubbing corners or a hinge that resists closing.",
+    "buyerNote": "If the lid sits high, compare the loaded and empty box. Report the measurements and whether the problem appears only with the product in place.",
+    "sourceUrl": "https://huamei.io/blogs/packaging-sample-process-china-factory",
+    "sourceName": "Huamei buyer guides",
+    "sourceDate": "2026-05-23"
+  },
+  {
     "title": "Can I mail a gift box without putting it in another box?",
     "summary": "Use a separate shipping carton for a decorative gift box unless the box was designed to travel on its own. A lift-off lid can separate, and the paper wrap can pick up scuffs or shipping labels.",
     "buyerNote": "Pack the finished gift in a sturdy outer carton with cushioning on every side. Close the carton and gently tilt it. If the gift box slides into a wall, adjust the cushioning before sealing.",

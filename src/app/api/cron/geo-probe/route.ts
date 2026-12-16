@@ -74,12 +74,24 @@ async function processOne(
     competitorsCited: analysis.competitorsCited,
     error: result.error,
   });
-  return {
-    engine,
-    promptId: prompt._id,
-    ourDomainCited: analysis.ourDomainCited,
-    error: result.error ?? null,
-  };
+  return !result.error;
+}
+
+async function runProbes(
+  c: ReturnType<typeof client>,
+  prompts: PromptDoc[],
+  competitors: CompetitorDoc[],
+  engines: Engine[],
+) {
+  const results = await Promise.allSettled(
+    prompts.flatMap((prompt) =>
+      engines.map((engine) => processOne(c, prompt, competitors, engine)),
+    ),
+  );
+  const valid = results.filter((r) => r.status === "fulfilled" && r.value).length;
+  const failures = results.length - valid;
+  if (failures) console.warn(`[geo-probe] ${failures}/${results.length} failed`);
+  return { ok: failures === 0, runs: results.length, valid, failures };
 }
 
 /**
@@ -98,7 +110,7 @@ async function processOne(
 function kickNextBatch(req: NextRequest, nextOffset: number, batchSize: number, engineFilter: string | null) {
   if (!cronSecret) {
     console.warn("[geo-probe] cron secret missing — cannot chain to next batch");
-    return;
+    return false;
   }
   const url = new URL(req.url);
   url.searchParams.set("offset", String(nextOffset));
@@ -113,11 +125,12 @@ function kickNextBatch(req: NextRequest, nextOffset: number, batchSize: number, 
         method: "POST",
         headers: { Authorization: `Bearer ${cronSecret}` },
       });
-      console.log(`[geo-probe] chain dispatched offset=${nextOffset}: ${res.status}`);
+      if (!res.ok) console.warn(`[geo-probe] chain failed offset=${nextOffset}: ${res.status}`);
     } catch (err) {
       console.warn("[geo-probe] chain fetch error", err);
     }
   });
+  return true;
 }
 
 export async function GET(req: NextRequest) {
@@ -136,10 +149,20 @@ async function run(req: NextRequest) {
   const url = new URL(req.url);
   const promptIdFilter = url.searchParams.get("promptId");
   const engineFilter = url.searchParams.get("engine") as Engine | null;
-  const offset = Math.max(0, parseInt(url.searchParams.get("offset") ?? "0", 10));
-  const requestedBatch = parseInt(url.searchParams.get("batchSize") ?? `${DEFAULT_BATCH_SIZE}`, 10);
-  const batchSize = Math.min(MAX_BATCH_SIZE, Math.max(1, requestedBatch));
-  const chain = url.searchParams.get("chain") !== "0"; // default on
+  if (engineFilter !== null && !ENGINES.includes(engineFilter)) {
+    return NextResponse.json({ ok: false, error: "invalid engine" }, { status: 400 });
+  }
+  const engines = engineFilter ? [engineFilter] : ENGINES;
+
+  // Vercel's scheduled GET runs one rotating sample. The admin "Run all"
+  // button uses POST, which retains explicit pagination and self-chaining.
+  const daily = req.method === "GET" && !url.searchParams.has("offset");
+  const start = Number(url.searchParams.get("offset") ?? 0);
+  const size = Number(url.searchParams.get("batchSize") ?? DEFAULT_BATCH_SIZE);
+  if (!Number.isSafeInteger(start) || start < 0 || !Number.isSafeInteger(size) || size < 1) {
+    return NextResponse.json({ ok: false, error: "invalid batch parameters" }, { status: 400 });
+  }
+  const batchSize = Math.min(req.method === "GET" ? DEFAULT_BATCH_SIZE : MAX_BATCH_SIZE, size);
 
   let c;
   try {
@@ -151,94 +174,61 @@ async function run(req: NextRequest) {
     );
   }
 
-  // Single-prompt mode bypasses batching entirely.
-  if (promptIdFilter) {
-    const [prompt, competitors] = await Promise.all([
-      c.fetch<PromptDoc | null>(`*[_type=="geoPrompt" && _id==$id][0]{ _id, text }`, { id: promptIdFilter }),
-      c.fetch<CompetitorDoc[]>(`*[_type=="geoCompetitor" && isActive==true]{ brand, domains }`),
-    ]);
-    if (!prompt) {
-      return NextResponse.json({ ok: false, error: "prompt not found" }, { status: 404 });
-    }
-    const enginesToRun = engineFilter && ENGINES.includes(engineFilter) ? [engineFilter] : ENGINES;
-    const results = await Promise.all(
-      enginesToRun.map((e) => processOne(c, prompt, competitors, e).catch((err) => ({
-        engine: e,
-        promptId: prompt._id,
-        ourDomainCited: false,
-        error: err instanceof Error ? err.message : String(err),
-      }))),
-    );
-    return NextResponse.json({
-      ok: true,
-      mode: "single-prompt",
-      promptId: prompt._id,
-      runs: results.length,
-      failures: results.filter((r) => (r as { error: string | null }).error).length,
-    });
-  }
-
-  // Batched mode — paginate active prompts and self-chain.
-  const [batch, total, competitors] = await Promise.all([
-    c.fetch<PromptDoc[]>(
-      `*[_type=="geoPrompt" && isActive==true] | order(priority asc, _createdAt asc) [$start...$end]{ _id, text }`,
-      { start: offset, end: offset + batchSize },
-    ),
-    c.fetch<number>(`count(*[_type=="geoPrompt" && isActive==true])`),
+  const [prompts, competitors] = await Promise.all([
+    promptIdFilter
+      ? c.fetch<PromptDoc[]>(`*[_type=="geoPrompt" && _id==$id]{ _id, text }`, { id: promptIdFilter })
+      : c.fetch<PromptDoc[]>(
+          `*[_type=="geoPrompt" && isActive==true] | order(priority asc, _createdAt asc, _id asc){ _id, text }`,
+        ),
     c.fetch<CompetitorDoc[]>(`*[_type=="geoCompetitor" && isActive==true]{ brand, domains }`),
   ]);
 
-  if (!batch.length) {
-    return NextResponse.json({
-      ok: true,
-      mode: "batched",
-      processed: 0,
-      offset,
-      total,
-      done: true,
-      note: "no prompts at this offset",
-    });
+  if (promptIdFilter) {
+    if (!prompts.length) {
+      return NextResponse.json({ ok: false, error: "prompt not found" }, { status: 404 });
+    }
+    const summary = await runProbes(c, prompts, competitors, engines);
+    return NextResponse.json(
+      { ...summary, mode: "single-prompt", promptId: promptIdFilter },
+      { status: summary.valid ? 200 : 502 },
+    );
   }
 
-  const enginesToRun = engineFilter && ENGINES.includes(engineFilter) ? [engineFilter] : ENGINES;
+  const total = prompts.length;
+  if (!total) {
+    return NextResponse.json({ ok: false, runs: 0, valid: 0, error: "no active prompts" }, { status: 503 });
+  }
+  if (start >= total) {
+    return NextResponse.json({ ok: false, total, error: "offset out of range" }, { status: 400 });
+  }
 
-  // For each prompt, run all engines in parallel. Prompts within a batch
-  // also run in parallel — a 10-prompt batch × 3 engines = 30 concurrent
-  // probes, fits well within provider rate limits.
-  const results = await Promise.all(
-    batch.flatMap((p) =>
-      enginesToRun.map((e) =>
-        processOne(c, p, competitors, e).catch((err) => ({
-          engine: e,
-          promptId: p._id,
-          ourDomainCited: false,
-          error: err instanceof Error ? err.message : String(err),
-        })),
-      ),
-    ),
-  );
+  // Move forward by one batch each UTC day. Wrap inside a batch so a
+  // 51-prompt pool has ten unique prompts per day and full coverage in six days.
+  const day = Math.floor(Date.now() / 86_400_000);
+  const offset = daily ? (day * batchSize) % total : start;
+  const batch = prompts.slice(offset, offset + batchSize);
+  if (daily && batch.length < Math.min(batchSize, total)) {
+    batch.push(...prompts.slice(0, Math.min(batchSize, total) - batch.length));
+  }
 
+  const summary = await runProbes(c, batch, competitors, engines);
   const nextOffset = offset + batch.length;
-  const hasMore = nextOffset < total;
-
-  // Fire next batch if there's more and chaining isn't disabled.
-  // kickNextBatch is sync — it registers an `after()` callback that
-  // fires the chain link post-response.
-  if (hasMore && chain) {
-    kickNextBatch(req, nextOffset, batchSize, engineFilter);
-  }
+  const remaining = daily ? 0 : total - nextOffset;
+  // Stop a failed manual sweep before it spends more on later batches.
+  const shouldChain = req.method === "POST" && remaining > 0 &&
+    url.searchParams.get("chain") !== "0" && summary.valid > 0;
+  const chained = shouldChain && kickNextBatch(req, nextOffset, batchSize, engineFilter);
 
   return NextResponse.json({
-    ok: true,
-    mode: "batched",
+    ...summary,
+    ok: summary.ok && (!shouldChain || chained),
+    mode: daily ? "daily" : "batched",
     processed: batch.length,
-    runs: results.length,
-    failures: results.filter((r) => (r as { error: string | null }).error).length,
     offset,
-    nextOffset: hasMore ? nextOffset : null,
+    nextOffset: remaining ? nextOffset : null,
     total,
-    remaining: Math.max(0, total - nextOffset),
-    done: !hasMore,
-    chained: hasMore && chain,
-  });
+    remaining,
+    done: remaining === 0,
+    chained,
+  }, { status: summary.valid === 0 ? 502 : shouldChain && !chained ? 503 : 200 });
 }

@@ -35,7 +35,7 @@ firstPartyData:
   - "Certifications on file: BSCI, CE, EQS, FSC, SGS"
   - ">80% green energy (primarily solar) across four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Greyboard standard in rigid box construction: 1.5–2.5 mm depending on application"
-  - "Founded 1992; MOQ 200+ pieces; sample 7–10 days; production 15–20 days"
+  - "Founded 1992; MOQ 300+ pieces; sample 7–10 days; production 15–20 days"
 featuredSnippetTarget:
   question: "What is post-consumer recycled board in packaging?"
   answer: "Post-consumer recycled board (PCR board) is greyboard or paperboard manufactured from paper fibre recovered after the consumer use cycle — not from factory trim or pre-consumer waste. For luxury packaging, PCR board can replace virgin greyboard in rigid box construction while supporting FSC Recycled or FSC Mix labelling and EU PPWR recycled content compliance."

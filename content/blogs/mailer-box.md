@@ -29,7 +29,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.ista.org/", what: "ISTA — International Safe Transit Association, the body that defines packaging performance test protocols for products shipped through distribution environments" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Greyboard core: 1.5–3.0 mm"
@@ -103,7 +103,7 @@ The [Man Made Crayon](/volumes/man-made-crayon) kraft puzzle book-style mailer s
 
 ## What is the MOQ and lead time for a custom rigid mailer box?
 
-Custom rigid mailer boxes at Huamei start at MOQ 200+ pieces — the public floor across all rigid box and mailer formats. Sample lead time is 7–10 days from confirmed brief and artwork; production lead time is 15–20 days from press start after sample sign-off.
+Custom rigid mailer boxes at Huamei start at MOQ 300+ pieces — the public floor across all rigid box and mailer formats. Sample lead time is 7–10 days from confirmed brief and artwork; production lead time is 15–20 days from press start after sample sign-off.
 
 Huamei tests all export-grade rigid mailers to high 50 °C / low -30 °C temperature cycling, 24-hour transit vibration simulation, drop testing, and empty-box compression — the standard transit test suite for products shipping in international courier networks.
 
@@ -115,4 +115,4 @@ All four factories in Henan, Zhejiang, Sichuan, and Guizhou hold [FSC](https://f
 
 - ISTA, https://www.ista.org/
 - FSC, https://fsc.org/en
-- Huamei first-party data: greyboard range 1.5–3.0 mm, MOQ 200+, lead times 7–10 day sample / 15–20 day production, transit testing thresholds, foil palette seventeen colours in-house, four factories, founded 1992
+- Huamei first-party data: greyboard range 1.5–3.0 mm, MOQ 300+, lead times 7–10 day sample / 15–20 day production, transit testing thresholds, foil palette seventeen colours in-house, four factories, founded 1992

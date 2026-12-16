@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { breadcrumbList } from "@/lib/schema/breadcrumbs";
 import { displayablePhoto, formatNewsDate, getNewsIssues, NEWS_URL } from "@/lib/news";
 import { NewsPhoto } from "./NewsPhoto";
 
-const description = "Practical answers to everyday questions about choosing, measuring, using and recycling paper packaging.";
+const description = "Practical answers for packaging buyers comparing suppliers, requesting quotes and approving samples.";
 
 export const revalidate = 60;
 
@@ -35,9 +36,9 @@ export default async function PackagingNewsPage() {
           })),
         },
       }} />
-      <div className="news-crumb"><a href="/">Home</a><span aria-hidden="true">/</span>Packaging Q&amp;A</div>
+      <div className="news-crumb"><Link href="/" prefetch={false}>Home</Link><span aria-hidden="true">/</span>Packaging Q&amp;A</div>
       <header className="news-mast">
-        <div><h1>Packaging Q&amp;A</h1><p>One everyday packaging question answered each day. Our weekly study includes the method, results and data you can download.</p></div>
+        <div><h1>Packaging Q&amp;A</h1><p>One packaging decision each day, from the first quote to sample approval. Our weekly study includes the method, results and data you can download.</p></div>
         <div className="news-mast-links">
           {previousStudy && <a className="news-rss" href={"/news/" + previousStudy.date}>Latest packaging study</a>}
           <a className="news-rss" href="/news/feed.xml">RSS feed</a>
@@ -63,7 +64,7 @@ export default async function PackagingNewsPage() {
           </li>;
         })}</ol>
       </section>}
-      <div className="news-related"><a href="/volumes">Explore the packaging library</a><a href="/#quote">Request a packaging quote</a></div>
+      <div className="news-related"><a href="/work">Explore Huamei packaging</a><Link href="/#quote?source=article" prefetch={false}>Request a packaging quote</Link></div>
     </main>
   );
 }

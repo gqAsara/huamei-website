@@ -34,7 +34,7 @@ firstPartyData:
   - "Huamei factories run on >80% green energy, primarily solar"
   - "Transit testing: high 50 °C, low -30 °C environmental; 24-hour transit vibration simulation; drop test; aging test; empty-box compression test"
   - "International certifications: BSCI, CE, EQS, FSC, SGS"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production runs"
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou; 3,000+ employees"
 featuredSnippetTarget:
@@ -100,7 +100,7 @@ A credible evaluation of a Chinese luxury packaging manufacturer for a US or EU 
 1. **Which certifications are current?** Request copies, not references. BSCI, FSC, SGS, CE, and EQS each have an expiry date and an issuing body that can be verified.
 2. **What is the transit test protocol?** Ask for the testing methodology and, ideally, the test reports for the most recent comparable production run. A manufacturer that does not test transit performance cannot certify the quality of the package at delivery, only at dispatch.
 3. **What is the renewable energy share?** For brands with ESG reporting requirements, a verified figure from the manufacturer's energy sourcing record is more useful than a general claim.
-4. **What is the MOQ and lead time structure?** Huamei's public MOQ floor is 200 pieces, with 7–10 day samples and 15–20 day production runs. Understanding both figures prevents brief-to-delivery timeline surprises.
+4. **What is the MOQ and lead time structure?** Huamei's public MOQ floor is 300 pieces, with 7–10 day samples and 15–20 day production runs. Understanding both figures prevents brief-to-delivery timeline surprises.
 5. **What is the long-term supply continuity track record?** A manufacturer founded in 1992 — with 3,000+ employees across four factories — has a different risk profile than a contract manufacturer operating on a shorter tenure.
 
 See [/house/certifications](/house/certifications) for Huamei's full certification documentation. See [T2 True Brews](/volumes/t2-tea) and [Wuliangye 68](/volumes/wuliangye-68) for examples of international and domestic brand partnerships operating across Huamei's production system.

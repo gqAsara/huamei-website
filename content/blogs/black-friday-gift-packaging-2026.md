@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://nrf.com/research-insights/holiday-data-and-trends", what: "National Retail Federation — annual US holiday retail spending data" }
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — defines cost and risk transfer in international packaging shipments" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days from approved artwork"
   - "Production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
@@ -93,7 +93,7 @@ Gold and warm metallic foil, soft-touch laminate, and spot-UV are the three fini
 
 ## What are the MOQ and certifications for Black Friday gift packaging?
 
-MOQ for custom Black Friday gift boxes starts at 200+ pieces. Sample lead time is 7–10 days from approved artwork; production lead time is 15–20 days.
+MOQ for custom Black Friday gift boxes starts at 300+ pieces. Sample lead time is 7–10 days from approved artwork; production lead time is 15–20 days.
 
 Huamei holds BSCI, CE, EQS, [FSC](https://fsc.org/en), and SGS certifications — relevant for US corporate procurement teams that require supplier social and environmental compliance documentation. The factories operate on more than 80% green energy, primarily solar, across all four manufacturing sites.
 

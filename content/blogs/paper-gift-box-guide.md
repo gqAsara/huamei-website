@@ -33,7 +33,7 @@ externalCitations:
 firstPartyData:
   - "Eighty paper substrates on file at Huamei's factories"
   - "Seventeen foil colours, in-house"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Heidelberg and KBA offset presses on floor"
@@ -98,7 +98,7 @@ The most useful paper specification in a brief is a reference sample — a swatc
 
 If no reference is available, specify by category (coated / uncoated / pearlescent) and by intended decoration: "matte-coated art paper for soft-touch laminate with gold foil" reads unambiguously. Colour is confirmed at the press-proof stage, not at the paper-selection stage.
 
-Custom paper gift boxes from Huamei start at 200+ pieces MOQ. Sampling runs 7–10 days from a complete brief; production runs 15–20 days from sample approval.
+Custom paper gift boxes from Huamei start at 300+ pieces MOQ. Sampling runs 7–10 days from a complete brief; production runs 15–20 days from sample approval.
 
 "Eighty paper substrates are on file at Huamei's factories — covering coated art, uncoated naturals, specialty surface stocks, and FSC-certified papers across all four categories."
 

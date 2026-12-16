@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://www.icao.int/safety/DangerousGoods/Pages/technical-instructions.aspx", what: "ICAO Technical Instructions for the Safe Transport of Dangerous Goods by Air — the underlying international standard that IATA DGR implements" }
 firstPartyData:
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Transit-grade testing: high 50 °C / low -30 °C, 24-hour vibration simulation, drop test, aging test, empty-box compression"
   - "International certifications: BSCI, CE, EQS, FSC, SGS"
@@ -96,4 +96,4 @@ The [rigid box](/craft/rigid) brief template at Huamei includes a field for inte
 
 - IATA Dangerous Goods Regulations — Packing Instruction 953 (magnetized material), https://www.iata.org/en/programs/cargo/dgr/
 - ICAO Technical Instructions for the Safe Transport of Dangerous Goods by Air, https://www.icao.int/safety/DangerousGoods/Pages/technical-instructions.aspx
-- Huamei production facts: magnetic pull-force 6–50 g at 2,800 Gauss, BSCI / CE / EQS / FSC / SGS certifications, transit-grade testing thresholds, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou), MOQ 200+, sample 7–10 days, production 15–20 days
+- Huamei production facts: magnetic pull-force 6–50 g at 2,800 Gauss, BSCI / CE / EQS / FSC / SGS certifications, transit-grade testing thresholds, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou), MOQ 300+, sample 7–10 days, production 15–20 days

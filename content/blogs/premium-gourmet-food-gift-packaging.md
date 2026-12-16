@@ -31,7 +31,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.fsc.org/en", what: "Forest Stewardship Council — FSC certification for sustainably sourced paper and packaging board" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Eighty paper stocks on file, including uncoated, textured, and FSC options"
@@ -96,7 +96,7 @@ For brands that source from Huamei and want to reference manufacturing sustainab
 
 The decision between a rigid box and a folding carton for food gifting comes down to the price point of the gift and the expected end-recipient relationship with the packaging. For a gift intended to signal a value of €30 and above, rigid construction is the correct default: the tactile weight difference between a rigid and a folding carton is immediately apparent in the hand, and the structural permanence of the rigid box communicates care in a way that a folding carton cannot, regardless of print quality. For more on when each format is appropriate, see [rigid box vs folding carton](/blogs/rigid-box-vs-folding-carton).
 
-MOQ is 200 pieces. Samples in 7–10 days from locked artwork. Production in 15–20 days. See [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing) for the full production timeline.
+MOQ is 300 pieces. Samples in 7–10 days from locked artwork. Production in 15–20 days. See [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing) for the full production timeline.
 
 [Begin a brief →](/begin)
 

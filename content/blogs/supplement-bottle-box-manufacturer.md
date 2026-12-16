@@ -1,6 +1,6 @@
 ---
 title: "Supplement bottle box manufacturer: rigid box structures for cylindrical packaging"
-description: "A specification guide for supplement and nutraceutical brands commissioning luxury rigid boxes for cylindrical bottles — shoulder-neck construction, drawer formats, insert types to hold round vessels, and MOQ from 200 pieces."
+description: "A specification guide for supplement and nutraceutical brands commissioning luxury rigid boxes for cylindrical bottles — shoulder-neck construction, drawer formats, insert types to hold round vessels, and MOQ from 300 pieces."
 slug: "supplement-bottle-box-manufacturer"
 section: "blogs"
 primaryKeyword: "supplement bottle box manufacturer"
@@ -34,7 +34,7 @@ externalCitations:
   - { url: "https://www.sgs.com/en/our-services/quality/consumer-goods-and-retail/health-sciences-and-wellness", what: "SGS health sciences and wellness product testing and certification" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — social compliance audit standard for US and EU supplement brand procurement" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Hot-foil-to-emboss registration: ±0.1 mm"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -66,7 +66,7 @@ Two structures dominate supplement bottle box production:
 
 **Drawer rigid box with moulded pulp nest.** The outer sleeve carries the brand print; the inner drawer houses a moulded paper-pulp insert shaped to the bottle profile. The drawer-and-sleeve format is used when the packaging doubles as a display piece on a retail shelf or e-commerce unboxing video — the drawer pull reveals the bottle as a designed gesture. See [rigid box manufacturing](/craft/rigid) for drawer construction specifications and greyboard weight guidance.
 
-"A supplement bottle box in 2.0 mm greyboard with shoulder-neck insert to hold a 100 ml cylindrical bottle can be produced at Huamei from 200 pieces, with samples in 7–10 days."
+"A supplement bottle box in 2.0 mm greyboard with shoulder-neck insert to hold a 100 ml cylindrical bottle can be produced at Huamei from 300 pieces, with samples in 7–10 days."
 
 ## How should the insert be specified for a cylindrical supplement bottle?
 

@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 — quality management standard under which sample sign-off and production inspection are documented" }
 firstPartyData:
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Seventeen curated hot-foil colours in-house"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Ninety-nine structures on file across rigid, magnetic, drawer, book families"
@@ -99,4 +99,4 @@ A brief that starts now — with a sample in hand a full year before the festiva
 
 - FSC Chain-of-Custody standard, https://fsc.org/en
 - ISO 9001:2015 — Quality management systems, https://www.iso.org/iso-9001-quality-management.html
-- Huamei production facts: 99 structures, 17 foils, 80 papers, 4 factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992, MOQ 200+, sample 7–10 days, production 15–20 days, magnetic pull-force 6–50 g at 2,800 Gauss, hot-foil registration ±0.1 mm
+- Huamei production facts: 99 structures, 17 foils, 80 papers, 4 factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992, MOQ 300+, sample 7–10 days, production 15–20 days, magnetic pull-force 6–50 g at 2,800 Gauss, hot-foil registration ±0.1 mm

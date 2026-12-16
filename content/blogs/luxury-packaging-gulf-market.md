@@ -35,7 +35,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — social compliance audit standard applicable to Gulf retail and hospitality procurement" }
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — FSC chain-of-custody certification for paper and board materials" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Transit testing: 50 °C high, −30 °C low, 24-hour vibration, drop, compression"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -110,7 +110,7 @@ Huamei holds [amfori BSCI](https://www.amfori.org/en/tools-and-services/amfori-b
 
 The [Collgene skincare program](/volumes/collgene) — a foil-finish rigid box built to export quality standards — illustrates the production register and documentation set applicable to Gulf-market programs.
 
-Brief a Gulf-market rigid box program at [/begin](/begin) with product dimensions, quantity, in-hands date, target market (KSA, UAE, or broader GCC), and any applicable distributor compliance requirements. Huamei returns a structure recommendation and certification document set within two business days. MOQ: 200+ pieces.
+Brief a Gulf-market rigid box program at [/begin](/begin) with product dimensions, quantity, in-hands date, target market (KSA, UAE, or broader GCC), and any applicable distributor compliance requirements. Huamei returns a structure recommendation and certification document set within two business days. MOQ: 300+ pieces.
 
 ## Sources
 

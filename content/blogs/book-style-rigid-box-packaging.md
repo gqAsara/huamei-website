@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard for paper sourcing" }
 firstPartyData:
   - "Ninety-nine structures on file"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
@@ -110,6 +110,6 @@ A complete specification for a book-style box brief covers:
 - **Decoration**: foil colours (from Huamei's palette of seventeen in-house), emboss / deboss area maps, spot UV registration, and any cross-spine continuity requirements.
 - **Interior liner**: paper type, colour, and whether an insert (foam, EVA, paperboard tray) is required.
 
-Samples from a complete specification take 7–10 days at Huamei. Production runs take 15–20 days from press start at MOQ 200+ pieces. Sampling before production release is standard on all book-style formats — the hinge tolerance and closure calibration require physical confirmation before a run begins.
+Samples from a complete specification take 7–10 days at Huamei. Production runs take 15–20 days from press start at MOQ 300+ pieces. Sampling before production release is standard on all book-style formats — the hinge tolerance and closure calibration require physical confirmation before a run begins.
 
 A note on [ISO 9001](https://www.iso.org/iso-9001-quality-management.html) dimensional standards: book-style boxes are classified as a custom assembly under ISO 9001 quality management frameworks, which means the critical-to-quality dimensions (hinge width, closure alignment, cover-to-base register) should be called out explicitly on the spec sheet rather than left to general-purpose tolerances. For the structural detail, see [rigid box lid styles](/blogs/rigid-box-lid-styles-hinged-lift-off-book).

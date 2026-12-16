@@ -1,6 +1,6 @@
 ---
 title: "Luxury packaging for premium honey and gourmet food brands: rigid boxes, jar clearances, and shelf presence"
-description: "How premium honey, artisan olive oil, and gourmet food brands use luxury rigid box packaging — jar clearances, food-adjacent materials, surface finishes that signal provenance, and MOQ from 200 pieces."
+description: "How premium honey, artisan olive oil, and gourmet food brands use luxury rigid box packaging — jar clearances, food-adjacent materials, surface finishes that signal provenance, and MOQ from 300 pieces."
 slug: "premium-honey-gourmet-food-packaging"
 section: "blogs"
 primaryKeyword: "luxury packaging for premium food brands"
@@ -32,7 +32,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.fao.org/faostat/", what: "FAO — UN Food and Agriculture Organization, source for premium food trade data and packaging standards context" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "7–10 day samples, 15–20 day production runs"
   - "Ninety-nine structures on file, including window-cutout lid-and-base, sleeve-and-tray, and clamshell"
   - "Eighty specialty papers on file, including coated art, kraft, and textured uncoated sheets"
@@ -40,7 +40,7 @@ firstPartyData:
   - "FSC certification on file"
 featuredSnippetTarget:
   question: "What rigid box structure works best for premium honey or gourmet food jars?"
-  answer: "Premium honey and gourmet food jars are most commonly packaged in a rigid lid-and-base box with a foam or pulp-moulded insert that holds the jar securely in a centred position. A window cutout on the lid lets the product show before opening. Board weight is typically 2.0–2.5 mm greyboard. MOQ from 200 pieces."
+  answer: "Premium honey and gourmet food jars are most commonly packaged in a rigid lid-and-base box with a foam or pulp-moulded insert that holds the jar securely in a centred position. A window cutout on the lid lets the product show before opening. Board weight is typically 2.0–2.5 mm greyboard. MOQ from 300 pieces."
 geo:
   citablePassageCount: 4
   freshnessTarget: "annual"
@@ -56,7 +56,7 @@ Premium honey, artisan olive oil, aged balsamic, and similar gourmet food produc
 
 ## What rigid box structure works best for premium honey or gourmet food jars?
 
-> Premium honey and gourmet food jars are most commonly packaged in a rigid lid-and-base box with a foam or pulp-moulded insert that holds the jar securely in a centred position. A window cutout on the lid lets the product show before opening. Board weight is typically 2.0–2.5 mm greyboard. MOQ from 200 pieces.
+> Premium honey and gourmet food jars are most commonly packaged in a rigid lid-and-base box with a foam or pulp-moulded insert that holds the jar securely in a centred position. A window cutout on the lid lets the product show before opening. Board weight is typically 2.0–2.5 mm greyboard. MOQ from 300 pieces.
 
 The standard structure for a single-jar premium food gift box is a two-piece lid-and-base (telescoping), where the lid drops over the base and the jar sits in a moulded insert inside the base. This structure is stable in transit, stacks efficiently for freight, and presents the jar as the centrepiece when the lid is lifted.
 
@@ -88,9 +88,9 @@ The surface finishes that most effectively signal provenance for premium food pa
 
 ## What lead times and MOQs apply to gourmet food packaging?
 
-Production timing at Huamei is the same across all rigid box categories: 7–10 working days to first sample from a confirmed brief and dieline; 15–20 working days to production crate from sample approval. MOQ starts at 200+ pieces.
+Production timing at Huamei is the same across all rigid box categories: 7–10 working days to first sample from a confirmed brief and dieline; 15–20 working days to production crate from sample approval. MOQ starts at 300+ pieces.
 
-For gourmet food brands launching a gift-pack SKU for the first time, the 200-piece MOQ allows a genuine retail or direct-to-consumer test without over-committing to packaging inventory before sell-through is established. If the brief requires multiple SKUs — a 250 g jar and a 500 g jar, same outer box design — the two sizes share the structural die (where dimensions allow) but require separate inserts, which affects the tooling budget per SKU.
+For gourmet food brands launching a gift-pack SKU for the first time, the 300-piece MOQ allows a genuine retail or direct-to-consumer test without over-committing to packaging inventory before sell-through is established. If the brief requires multiple SKUs — a 250 g jar and a 500 g jar, same outer box design — the two sizes share the structural die (where dimensions allow) but require separate inserts, which affects the tooling budget per SKU.
 
 Huamei holds [FSC](https://fsc.org/), [BSCI](https://www.amfori.org/en/initiatives/amfori-bsci), CE, EQS, and [SGS](https://www.sgs.com/) certifications. For food brands whose procurement teams run supplier audits, the BSCI certification covers social compliance; FSC covers responsible paper sourcing — both are standard requirements for European and UK retailer supplier lists in the food-gifting category.
 

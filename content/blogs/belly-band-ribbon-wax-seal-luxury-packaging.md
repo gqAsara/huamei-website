@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://www.iso.org/standard/60232.html", what: "ISO 11607 — packaging for terminally sterilised medical devices, referenced for tamper-evidence closure principles applicable to luxury packaging" }
 firstPartyData:
   - "Hand-assembly is the cost driver for true luxury — belly bands and ribbon pulls are both hand-applied at Huamei"
-  - "MOQ 200+ pieces; sample lead time 7–10 days; production 15–20 days"
+  - "MOQ 300+ pieces; sample lead time 7–10 days; production 15–20 days"
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
   - "Foil palette: seventeen curated colours available in-house"
 featuredSnippetTarget:

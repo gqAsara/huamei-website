@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody for paper and board used in gift packaging" }
   - { url: "https://www.ista.org/", what: "ISTA — International Safe Transit Association, transit simulation protocols for protective packaging" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen curated foil colours in-house"
@@ -41,7 +41,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What packaging formats work best for gift-with-purchase promotions?"
-  answer: "A shallow two-piece nested rigid box or a rigid tray with a fitted lid are the most practical gift-with-purchase formats: both fill quickly on a brand's packing line, ship flat-packed to reduce freight cost, and present as premium at the counter. MOQ starts from 200+ pieces with a 15–20 day production lead time."
+  answer: "A shallow two-piece nested rigid box or a rigid tray with a fitted lid are the most practical gift-with-purchase formats: both fill quickly on a brand's packing line, ship flat-packed to reduce freight cost, and present as premium at the counter. MOQ starts from 300+ pieces with a 15–20 day production lead time."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -57,7 +57,7 @@ A gift-with-purchase box is a different brief from a hero product box. It must p
 
 ## What packaging formats work best for gift-with-purchase promotions?
 
-> A shallow two-piece nested rigid box or a rigid tray with a fitted lid are the most practical gift-with-purchase formats: both fill quickly on a brand's packing line, ship flat-packed to reduce freight cost, and present as premium at the counter. MOQ starts from 200+ pieces with a 15–20 day production lead time.
+> A shallow two-piece nested rigid box or a rigid tray with a fitted lid are the most practical gift-with-purchase formats: both fill quickly on a brand's packing line, ship flat-packed to reduce freight cost, and present as premium at the counter. MOQ starts from 300+ pieces with a 15–20 day production lead time.
 
 A two-piece nested set — a separate lid and base — is the most broadly applicable GWP format. The lid lifts clear, the product or sample set is visible immediately, and the box can be filled by hand in under ten seconds without guidance. For a cosmetic GWP containing a travel-size serum and a sample sachet set, a two-piece nested box at 30–40 mm depth is typically sufficient. The lid-to-base fit is controlled at sampling; a friction-fit that requires a slight press to close is the target — open too easily and the box feels cheap; too tight and it becomes a counter-service problem. Adjacent vertical-specific guidance lives in [cosmetic rigid box packaging](/blogs/cosmetic-packaging-luxury-rigid-box).
 
@@ -91,12 +91,12 @@ Transit performance for the flat-packed GWP box is tested against [ISTA](https:/
 
 ## What are the MOQ and lead times for GWP packaging?
 
-MOQ floor for GWP boxes at Huamei is 200+ pieces. Sample lead time is 7–10 days from a confirmed brief and approved artwork file; production runs complete in 15–20 days.
+MOQ floor for GWP boxes at Huamei is 300+ pieces. Sample lead time is 7–10 days from a confirmed brief and approved artwork file; production runs complete in 15–20 days.
 
 For seasonal GWP programmes — Christmas counter gifts, Chinese New Year sets, Mother's Day promotions — the right briefing window is 10–12 weeks before in-store date, accounting for sampling, production, freight, and the brand's own fill time. Missing the sampling window is the most common cause of GWP programmes arriving at retail in a stock box rather than the intended custom brief.
 
 "Huamei's GWP production floor has run gift-with-purchase briefs since 1992, across cosmetic, skincare, spirits, and tea categories — four factories in Henan, Zhejiang, Sichuan, and Guizhou."
 
-"A rigid GWP box at Huamei starts from a 200-piece MOQ floor, with a 7–10 day sample lead time and a 15–20 day production run."
+"A rigid GWP box at Huamei starts from a 300-piece MOQ floor, with a 7–10 day sample lead time and a 15–20 day production run."
 
 "Huamei holds FSC, BSCI, CE, EQS, and SGS certifications on file — the documentation set most commonly required for GWP packaging in EU and US retail programmes."

@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody certification for paper and board sourcing" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative, social audit standard required by many EU and US retail procurement teams" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Transit testing: high 50 °C / low -30 °C environmental, 24-hour vibration, drop, aging, empty-box compression"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What rigid box formats work best for supplement packaging?"
-  answer: "A two-piece nested rigid box is the most common format for supplement gift sets, holding multiple SKUs in a foam or paperboard insert. Single-hero supplement products — a premium probiotic jar, a collagen canister — suit a magnetic-closure rigid box at MOQ 200+ pieces with a 15–20 day production lead time."
+  answer: "A two-piece nested rigid box is the most common format for supplement gift sets, holding multiple SKUs in a foam or paperboard insert. Single-hero supplement products — a premium probiotic jar, a collagen canister — suit a magnetic-closure rigid box at MOQ 300+ pieces with a 15–20 day production lead time."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -56,7 +56,7 @@ Supplement and nutraceutical packaging occupies territory between two adjacent c
 
 ## What rigid box formats work best for supplement packaging?
 
-> A two-piece nested rigid box is the most common format for supplement gift sets, holding multiple SKUs in a foam or paperboard insert. Single-hero supplement products — a premium probiotic jar, a collagen canister — suit a magnetic-closure rigid box at MOQ 200+ pieces with a 15–20 day production lead time.
+> A two-piece nested rigid box is the most common format for supplement gift sets, holding multiple SKUs in a foam or paperboard insert. Single-hero supplement products — a premium probiotic jar, a collagen canister — suit a magnetic-closure rigid box at MOQ 300+ pieces with a 15–20 day production lead time.
 
 A two-piece nested set — a separate lid and base — is the correct starting point for multi-SKU supplement lines: a protein blend, a multivitamin sachet pack, and a collagen canister presented together as a wellness bundle. The lid lifts clear in one movement, revealing the full layout. The format is structurally simple, available in any depth, and easy to fill on a production line without specialised tooling.
 
@@ -96,12 +96,12 @@ Transit performance for supplement packaging: Huamei tests to high 50 °C and lo
 
 ## What are the MOQ and lead times for supplement packaging?
 
-Huamei's public MOQ floor is 200+ pieces across all structures, including [industry/cosmetic](/industry/cosmetic) and wellness box formats. Sample lead time is 7–10 days from a confirmed brief and approved artwork; production runs are 15–20 days.
+Huamei's public MOQ floor is 300+ pieces across all structures, including [industry/cosmetic](/industry/cosmetic) and wellness box formats. Sample lead time is 7–10 days from a confirmed brief and approved artwork; production runs are 15–20 days.
 
 For supplement brands planning a launch or a seasonal bundle, the timeline from brief submission to arrival at a US port (including ocean freight) is typically 35–45 days. The structure and finish decisions in this guide are the ones that affect whether the sample approved at day 10 matches the production run at day 30.
 
 "Huamei holds BSCI, CE, EQS, FSC, and SGS certifications on file — the documentation set required by most EU and US retail procurement audits for a Chinese packaging supplier."
 
-"Supplement packaging at Huamei starts from a 200-piece MOQ floor, with a 7–10 day sample window and a 15–20 day production run."
+"Supplement packaging at Huamei starts from a 300-piece MOQ floor, with a 7–10 day sample window and a 15–20 day production run."
 
 "More than 80% of energy across Huamei's four factories comes from solar generation — a supply-chain ESG claim relevant to supplement and wellness brands with published sustainability commitments."

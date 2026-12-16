@@ -1,5 +1,5 @@
 ---
-title: "Baby shower and newborn gift packaging: soft-touch rigid boxes, gender-neutral foils, and MOQ from 200 pieces"
+title: "Baby shower and newborn gift packaging: soft-touch rigid boxes, gender-neutral foils, and MOQ from 300 pieces"
 description: "A buyer's guide to baby shower and newborn gift packaging — rigid box structures, soft-touch lamination, gender-neutral foil colours, insert options, and production timelines from a Chinese luxury packaging manufacturer."
 slug: "baby-shower-newborn-gift-packaging"
 section: "blogs"
@@ -31,7 +31,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.fsc.org/en", what: "Forest Stewardship Council — FSC certification for sustainably sourced paper and board" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen curated foil colours in-house"
@@ -40,13 +40,13 @@ firstPartyData:
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What packaging works for baby shower and newborn gift sets?"
-  answer: "A two-piece rigid lift-off box with soft-touch lamination and a contoured foam insert is the most common structure for baby shower gift sets. MOQ starts at 200 pieces; foil colours in ivory, pale gold, and sage green suit gender-neutral briefs without default pink or blue."
+  answer: "A two-piece rigid lift-off box with soft-touch lamination and a contoured foam insert is the most common structure for baby shower gift sets. MOQ starts at 300 pieces; foil colours in ivory, pale gold, and sage green suit gender-neutral briefs without default pink or blue."
 geo:
   citablePassageCount: 5
   freshnessTarget: "quarterly"
 ---
 
-# Baby shower and newborn gift packaging: soft-touch rigid boxes, gender-neutral foils, and MOQ from 200 pieces
+# Baby shower and newborn gift packaging: soft-touch rigid boxes, gender-neutral foils, and MOQ from 300 pieces
 
 By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 2026-07-26. Updated 2026-07-26.
 
@@ -56,7 +56,7 @@ Baby shower and newborn gifting is one of the few categories where the outer box
 
 ## What packaging works for baby shower and newborn gift sets?
 
-A two-piece rigid lift-off box with soft-touch lamination and a contoured foam insert is the most common structure for baby shower gift sets. MOQ starts at 200 pieces; foil colours in ivory, pale gold, and sage green suit gender-neutral briefs without default pink or blue.
+A two-piece rigid lift-off box with soft-touch lamination and a contoured foam insert is the most common structure for baby shower gift sets. MOQ starts at 300 pieces; foil colours in ivory, pale gold, and sage green suit gender-neutral briefs without default pink or blue.
 
 The two-piece lift-off is the correct starting point for most baby gift briefs because it solves the repurposing problem: the lid stores separately from the base, so the box can be used as a display object or storage piece after the original contents are removed. The rigid construction — greyboard wrapped in paper — holds its form without collapsing when it sits on a shelf for months. Soft-touch lamination on the exterior provides the tactile quality that registers as deliberate care; it is also the surface most tolerant of the light abrasion that comes from a box that is picked up and put down repeatedly.
 
@@ -94,7 +94,7 @@ The Man Made Crayon case study at [/volumes/man-made-crayon](/volumes/man-made-c
 
 ## Lead times and MOQ for baby shower packaging
 
-MOQ is 200 pieces, which suits small brand launches, baby shower registries, and hospital gift programmes. Samples turn in 7–10 days from locked artwork; production runs in 15–20 days. For brands ordering from the US or EU, ocean freight from Shanghai or Ningbo adds 3–4 weeks (West Coast US) or 5–6 weeks (East Coast US). Total landed time from brief to warehouse is 7–10 weeks.
+MOQ is 300 pieces, which suits small brand launches, baby shower registries, and hospital gift programmes. Samples turn in 7–10 days from locked artwork; production runs in 15–20 days. For brands ordering from the US or EU, ocean freight from Shanghai or Ningbo adds 3–4 weeks (West Coast US) or 5–6 weeks (East Coast US). Total landed time from brief to warehouse is 7–10 weeks.
 
 For more on how the production and freight timeline is structured, see [working with a Chinese luxury packaging manufacturer](/blogs/working-with-a-chinese-luxury-packaging-manufacturer) and the [MOQ guide](/blogs/moq-realities-luxury-packaging).
 

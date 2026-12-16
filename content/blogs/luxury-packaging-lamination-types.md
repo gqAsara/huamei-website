@@ -32,7 +32,7 @@ externalCitations:
 firstPartyData:
   - "Eighty papers on file for wrap application"
   - "Four factories in Henan, Zhejiang, Sichuan, Guizhou. Founded 1992."
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - ">80% of Huamei factory energy from solar generation"
@@ -102,4 +102,4 @@ Anti-scratch matte is also the default specification for packaging destined for 
 
 The specification line for lamination on a rigid box brief should state: film type (matte / gloss / soft-touch / anti-scratch matte), base material (OPP or PET), thickness in microns if a specific performance level is required, and whether spot UV is to be applied over the laminate. "Matte laminate, soft-touch, OPP, 25 μm" is a complete and unambiguous specification.
 
-Lamination does not affect the MOQ or lead time at Huamei — all four types are available within the standard 7–10 day sample and 15–20 day production window at 200+ pieces. The surface is applied to eighty wrap papers on file, including coated art, textured naturals, and specialty papers.
+Lamination does not affect the MOQ or lead time at Huamei — all four types are available within the standard 7–10 day sample and 15–20 day production window at 300+ pieces. The surface is applied to eighty wrap papers on file, including coated art, textured naturals, and specialty papers.

@@ -36,7 +36,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
 firstPartyData:
   - "Seventeen foil colours in-house, including red and gold metallics"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Ninety-nine structures on file"
@@ -95,7 +95,7 @@ The [hot-foil stamping guide](/blogs/hot-foil-stamping-for-luxury-packaging) cov
 
 Chinese New Year is the highest-volume packaging window in the Chinese calendar. Factory order books fill from July onward for the following January. The practical consequence for MOQ and lead time:
 
-- MOQ of 200 pieces holds year-round and does not change for CNY. Small and mid-size brands can place CNY orders at the same floor as other seasons.
+- MOQ of 300 pieces holds year-round and does not change for CNY. Small and mid-size brands can place CNY orders at the same floor as other seasons.
 - Production lead times of 15–20 days also hold, but the queue lengthens in September and October. A brief arriving in October competes with the volume orders placed in July and August. If October is the brief deadline, confirming the order as early as possible in the month matters.
 - Sample lead time of 7–10 days does not change for CNY — samples are a separate production line — but artwork approval rounds add wall-clock time regardless of queue. Briefing early means revision rounds happen in a lower-pressure period.
 

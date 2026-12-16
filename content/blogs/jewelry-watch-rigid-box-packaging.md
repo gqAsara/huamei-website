@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody certification for paper and board" }
 firstPartyData:
   - "Ninety-nine structures on file, seventeen foils, eighty papers"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Insert types include EVA foam, moulded pulp, cut-flute card, and satin pillow"
@@ -60,7 +60,7 @@ The jewelry box is the brand's second skin. A ring arrives in packaging that has
 
 > The four main rigid box structures for jewelry packaging are the lift-off lid (two separate pieces — lid and base), the hinged book-style (lid attached by a cloth-covered spine), the magnetic closure (lid and base held closed by concealed neodymium magnets, pull-force 6–50 g), and the drawer box (inner tray that pulls out of a rigid outer sleeve). Each suits different price tiers and presentation contexts.
 
-The [lift-off lid](/craft/rigid) is the classic jewelry box structure. The lid and base are separate pieces, joined only by the customer's hand at the moment of opening. At 2.0–3.0 mm greyboard, the lid sits on the base with the weight of a hardcover book. The lift requires no mechanism — it is a purely tactile action, and the reveal is immediate. The lift-off lid is the most economical of the four structures to produce and suits MOQ 200+ in a 15–20 day production run.
+The [lift-off lid](/craft/rigid) is the classic jewelry box structure. The lid and base are separate pieces, joined only by the customer's hand at the moment of opening. At 2.0–3.0 mm greyboard, the lid sits on the base with the weight of a hardcover book. The lift requires no mechanism — it is a purely tactile action, and the reveal is immediate. The lift-off lid is the most economical of the four structures to produce and suits MOQ 300+ in a 15–20 day production run.
 
 The hinged book-style adds a cloth-covered spine that holds lid and base permanently connected. The spine is the seam — book-cloth (Iris, Wibalin, or a branded fabric) wraps the hinge and creates visual continuity between lid and base. Hinge tension is calibrated at Huamei to the greyboard weight and cloth thickness: too loose, and the lid falls open during display; too tight, and it resists the customer's hand on unboxing. For the structural detail, see [interior lining materials for rigid boxes](/blogs/interior-lining-luxury-rigid-boxes).
 
@@ -100,6 +100,6 @@ Huamei holds BSCI, CE, EQS, FSC, and SGS certifications across four factories. F
 
 A complete jewelry box brief states: structure type (lift-off / book-style / magnetic / drawer), greyboard weight (2.0 mm standard; 2.5–3.0 mm for heavier pieces), external dimensions in millimetres, wrap paper type and colour reference, insert type and fabric, surface treatments (foil colour from seventeen on file, emboss die reference), and certification requirements (FSC, BSCI).
 
-Huamei's sample cycle runs 7–10 days from artwork lock: a physical sample box arrives with the specified wrap paper, insert, and foil mark, so the brand can test piece fit, insert tension, and lid resistance before committing to a production run. Production of 200+ pieces follows at 15–20 days from sample sign-off.
+Huamei's sample cycle runs 7–10 days from artwork lock: a physical sample box arrives with the specified wrap paper, insert, and foil mark, so the brand can test piece fit, insert tension, and lid resistance before committing to a production run. Production of 300+ pieces follows at 15–20 days from sample sign-off.
 
 Begin a jewelry or watch packaging brief at [/begin](/begin).

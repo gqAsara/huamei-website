@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard required by many EU brand procurement teams" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard for paper sourcing" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Transit testing: high 50°C, low -30°C, 24-hour vibration, drop, compression"
@@ -41,7 +41,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What rigid box formats work best for skincare gift sets?"
-  answer: "Skincare gift sets most commonly use a two-piece nested rigid box with a foam or paperboard interior insert for each SKU, or a magnetic-closure rigid box for single hero products. The two-piece nested format suits multi-SKU sets at MOQ 200+ pieces; magnetic closures work best for single-product premium gifting at the same floor."
+  answer: "Skincare gift sets most commonly use a two-piece nested rigid box with a foam or paperboard interior insert for each SKU, or a magnetic-closure rigid box for single hero products. The two-piece nested format suits multi-SKU sets at MOQ 300+ pieces; magnetic closures work best for single-product premium gifting at the same floor."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -57,7 +57,7 @@ Skincare packaging sits at the intersection of two requirements that do not alwa
 
 ## What rigid box formats work best for skincare gift sets?
 
-> Skincare gift sets most commonly use a two-piece nested rigid box with a foam or paperboard interior insert for each SKU, or a magnetic-closure rigid box for single hero products. The two-piece nested format suits multi-SKU sets at MOQ 200+ pieces; magnetic closures work best for single-product premium gifting at the same floor.
+> Skincare gift sets most commonly use a two-piece nested rigid box with a foam or paperboard interior insert for each SKU, or a magnetic-closure rigid box for single hero products. The two-piece nested format suits multi-SKU sets at MOQ 300+ pieces; magnetic closures work best for single-product premium gifting at the same floor.
 
 A two-piece nested set — a separate lid and base that fit together by friction — is the default format for multi-SKU skincare sets: a serum, a moisturiser, and a cleanser in a coordinated presentation box. The lid lifts clear, revealing the full layout of products in a single moment. The format is structurally simple, easy to fill on-line, and available in any depth configuration without the complexity of a hinge mechanism.
 
@@ -101,7 +101,7 @@ For brands that need to present factory audit documentation to retail buyers, Hu
 
 ## What is the MOQ and lead time for skincare rigid boxes?
 
-Skincare rigid box orders start at MOQ 200+ pieces — the public floor across all rigid formats at Huamei. Sample lead time is 7–10 days from artwork and specification lock; production runs take 15–20 days from press start.
+Skincare rigid box orders start at MOQ 300+ pieces — the public floor across all rigid formats at Huamei. Sample lead time is 7–10 days from artwork and specification lock; production runs take 15–20 days from press start.
 
 The sample cycle covers the outer box, insert, and closure in the specified materials. Insert fit is confirmed against the actual product — not a dimension reference — before production is released. This is particularly important for foam inserts where a 2 mm variation in bottle diameter changes the clearance from a secure 3 mm hold to a loose 5 mm gap.
 

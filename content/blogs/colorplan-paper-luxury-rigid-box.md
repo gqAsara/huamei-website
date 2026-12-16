@@ -35,7 +35,7 @@ firstPartyData:
   - "Eighty wrapping papers on file, spanning domestic and internationally sourced specialty stocks"
   - "Hot-foil registration held to ±0.1 mm"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
 featuredSnippetTarget:
@@ -100,4 +100,4 @@ The choice between them is made at the sample stage. A physical wrapped and foil
 
 - GF Smith — manufacturer and merchant of Colorplan, https://www.gfsmith.com/
 - FSC Chain-of-Custody standard, https://fsc.org/en
-- Huamei production facts: 80 papers on file, 17 foils, hot-foil registration ±0.1 mm, MOQ 200+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: 80 papers on file, 17 foils, hot-foil registration ±0.1 mm, MOQ 300+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

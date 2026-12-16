@@ -1,6 +1,6 @@
 ---
 title: "Perfume bottle gift box manufacturer: structures, finishes, and MOQ for fragrance brands"
-description: "How fragrance brands source custom rigid box packaging for perfume bottles — format selection, insert specification, surface decoration, MOQ from 200 pieces, and what BSCI and FSC certifications mean for US and EU buyers."
+description: "How fragrance brands source custom rigid box packaging for perfume bottles — format selection, insert specification, surface decoration, MOQ from 300 pieces, and what BSCI and FSC certifications mean for US and EU buyers."
 slug: "perfume-bottle-gift-box-manufacturer"
 section: "blogs"
 primaryKeyword: "perfume bottle gift box manufacturer"
@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody certification for sustainable paper sourcing" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative, the social audit standard used by EU and US procurement teams" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -42,7 +42,7 @@ firstPartyData:
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, empty-box compression"
 featuredSnippetTarget:
   question: "What should fragrance brands look for in a perfume bottle gift box manufacturer?"
-  answer: "A perfume bottle gift box manufacturer should offer rigid box structures in 2.0–3.0 mm greyboard with foam or paper-pulp inserts sized to the bottle, hot-foil and emboss decorating capability, FSC-certified substrate, and a minimum order of 200 pieces with samples in 7–10 days."
+  answer: "A perfume bottle gift box manufacturer should offer rigid box structures in 2.0–3.0 mm greyboard with foam or paper-pulp inserts sized to the bottle, hot-foil and emboss decorating capability, FSC-certified substrate, and a minimum order of 300 pieces with samples in 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "evergreen"
@@ -58,7 +58,7 @@ Selecting a perfume bottle gift box manufacturer involves more than comparing pr
 
 ## What should fragrance brands look for in a perfume bottle gift box manufacturer?
 
-A perfume bottle gift box manufacturer should offer rigid box structures in 2.0–3.0 mm greyboard with foam or paper-pulp inserts sized to the bottle, hot-foil and emboss decorating capability, FSC-certified substrate, and a minimum order of 200 pieces with samples in 7–10 days.
+A perfume bottle gift box manufacturer should offer rigid box structures in 2.0–3.0 mm greyboard with foam or paper-pulp inserts sized to the bottle, hot-foil and emboss decorating capability, FSC-certified substrate, and a minimum order of 300 pieces with samples in 7–10 days.
 
 Fragrance packaging has two hard constraints that separate general rigid box suppliers from those who serve the category well. First, the insert must hold the bottle without movement — glass bottles damage each other and surface-treated boxes in transit if insert geometry is loose. Second, the surface decoration of a perfume gift box is the fragrance brand's first sensory signal, which means colour fidelity across production runs matters as much as structural quality. See [rigid box manufacturing](/craft/rigid) for a breakdown of greyboard grades, lining options, and assembly tolerances.
 
@@ -68,7 +68,7 @@ Lift-off lid two-piece rigid boxes are the most common format for single-bottle 
 
 Insert materials vary by bottle geometry. EVA foam cut to a paper liner is standard for round-base bottles; paper-pulp moulded inserts are gaining share in European markets where [FSC](https://fsc.org/en) chain-of-custody is a sourcing requirement. The [Lavender Orchid case study](/volumes/lavender-orchid) demonstrates a magnetic-flap rigid box with orchid foil motif produced for a cosmetic client, showing the typical relationship between closure format and outer decoration.
 
-"Huamei's public MOQ floor is 200 pieces — a fragrance brand can commission a 200-piece sampling run in 2.0 mm greyboard with a custom foam insert and hot-foil lid decoration, with samples in 7–10 days."
+Huamei’s minimum production order is 300 pieces. For a fragrance box in 2.0 mm greyboard with a custom foam insert and hot-foil lid decoration, ask for a sample and confirm its cost and timing separately.
 
 ## What surface treatments suit fragrance gift box packaging?
 
@@ -80,7 +80,7 @@ Spot-UV can be applied over matte lamination to create gloss-against-matte contr
 
 ## What MOQ and lead times should fragrance brands plan for?
 
-Huamei's public MOQ floor is 200 pieces, with samples produced in 7–10 days and production runs completed in 15–20 days. For fragrance launch calendars, the 15–20 day production window sits between artwork sign-off and goods-ready date — the 7–10 day sample round should happen four to six weeks before production starts to allow time for any insert geometry or colour adjustments.
+Huamei's public MOQ floor is 300 pieces, with samples produced in 7–10 days and production runs completed in 15–20 days. For fragrance launch calendars, the 15–20 day production window sits between artwork sign-off and goods-ready date — the 7–10 day sample round should happen four to six weeks before production starts to allow time for any insert geometry or colour adjustments.
 
 "A fragrance brand briefing a 500-piece sampling run can expect first samples in 7–10 business days and production-ready goods in 15–20 days from artwork approval."
 

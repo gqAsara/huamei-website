@@ -34,7 +34,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — FSC chain-of-custody certification for paper and board substrates" }
   - { url: "https://www.iso.org/standard/62085.html", what: "ISO 14001:2015 — Environmental management systems standard referenced by BSCI and SGS audits" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, empty-box compression"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"

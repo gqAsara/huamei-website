@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody certification covering tissue paper supply chains" }
   - { url: "https://www.pantone.com/color-systems/pantone-matching-system", what: "Pantone Matching System — the industry standard for colour specification in print and packaging" }
 firstPartyData:
-  - "Huamei MOQ: 200+ pieces including tissue paper inserts"
+  - "Huamei MOQ: 300+ pieces including tissue paper inserts"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Heidelberg and KBA offset presses on site for colour-accurate tissue printing"
   - "FSC certification covers paper stock including tissue grades"
@@ -95,7 +95,7 @@ The most effective tissue applications are contextual to the product. For a skin
 
 ## What is the MOQ for custom printed tissue paper?
 
-Huamei's programmes include tissue paper as part of the complete packaging brief — the tissue specification is set at the same stage as the outer box structure and decoration. For tissue supplied as part of a full packaging programme, the MOQ aligns with the box MOQ: 200+ pieces.
+Huamei's programmes include tissue paper as part of the complete packaging brief — the tissue specification is set at the same stage as the outer box structure and decoration. For tissue supplied as part of a full packaging programme, the MOQ aligns with the box MOQ: 300+ pieces.
 
 Tissue-only runs — without an accompanying rigid box order — require a minimum of 500 sheets for screen printing and 2,000 sheets for flexographic printing due to plate and setup costs. Lead times for tissue within a programme follow the production schedule: sample tissue is returned within the 7–10 day sample window; production tissue ships with the box order at the 15–20 day production lead time.
 

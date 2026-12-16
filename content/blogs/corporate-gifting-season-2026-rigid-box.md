@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://www.ppai.org/", what: "PPAI (Promotional Products Association International) — US trade association for branded merchandise and corporate gifting, publisher of annual corporate gift market data" }
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 — quality management standard applied to consistent production of branded corporate gift packaging across large runs" }
 firstPartyData:
-  - "MOQ 200+ pieces; sample lead time 7–10 days; production 15–20 days"
+  - "MOQ 300+ pieces; sample lead time 7–10 days; production 15–20 days"
   - "Sea freight from Henan to US East Coast: approximately 30–35 days transit; US West Coast: 25–28 days"
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou; 3,000+ employees"
   - "Foil palette: seventeen curated colours; Heidelberg and KBA offset presses"
@@ -48,7 +48,7 @@ By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 22 July 2026. Upd
 
 Sonia Sun has produced corporate and institutional gift packaging at Huamei's four factories — Henan, Zhejiang, Sichuan, and Guizhou — since 1992. The full custom rigid box manufacturing guide is at [custom luxury rigid box manufacturing — what it actually means](/blogs/custom-luxury-rigid-box-manufacturing).
 
-The corporate gifting calendar runs later than most procurement calendars acknowledge. A Q4 gifting programme — boxes landing on clients' desks in October, November, and December 2026 — requires factory briefing in July and August. At MOQ 200 pieces with a 15–20 day production run and 25–35 days of sea freight to US or EU ports, a September production start misses October delivery for North American destinations. The window is now.
+The corporate gifting calendar runs later than most procurement calendars acknowledge. A Q4 gifting programme — boxes landing on clients' desks in October, November, and December 2026 — requires factory briefing in July and August. At MOQ 300 pieces with a 15–20 day production run and 25–35 days of sea freight to US or EU ports, a September production start misses October delivery for North American destinations. The window is now.
 
 This guide covers the rigid box structures that work best for B2B corporate gifting, the production calendar from brief to delivery, and how to structure a tiered gift programme across multiple quantity brackets.
 

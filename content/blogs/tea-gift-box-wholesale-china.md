@@ -1,6 +1,6 @@
 ---
-title: "Tea gift boxes wholesale from China: structures, foil options, and how to order at 200+ MOQ"
-description: "How to source tea gift boxes wholesale from a Chinese manufacturer — covering structure formats, gold foil and soft-touch options, FSC and BSCI certifications, and the 200+ MOQ floor with 7–10 day samples."
+title: "Tea gift boxes wholesale from China: structures, foil options, and how to order at 300+ MOQ"
+description: "How to source tea gift boxes wholesale from a Chinese manufacturer — covering structure formats, gold foil and soft-touch options, FSC and BSCI certifications, and the 300+ MOQ floor with 7–10 day samples."
 slug: "tea-gift-box-wholesale-china"
 section: "blogs"
 primaryKeyword: "tea gift box wholesale china"
@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody certification for sustainable paper and board sourcing" }
   - { url: "https://www.amfori.org/en/solutions/social/about-bsci", what: "amfori BSCI — Business Social Compliance Initiative, social compliance audit required by EU and US retail buyers" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen foil colours on file, in-house"
@@ -41,13 +41,13 @@ firstPartyData:
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What is the MOQ for wholesale tea gift boxes from China?"
-  answer: "The public MOQ floor for wholesale tea gift boxes from Huamei is 200+ pieces. Samples are produced in 7–10 days from a confirmed brief; production runs are 15–20 days. A brand can trial a structure and finish at 200 pieces before committing to a larger seasonal volume."
+  answer: "The public MOQ floor for wholesale tea gift boxes from Huamei is 300+ pieces. Samples are produced in 7–10 days from a confirmed brief; production runs are 15–20 days. A brand can trial a structure and finish at 300 pieces before committing to a larger seasonal volume."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
 ---
 
-# Tea gift boxes wholesale from China: structures, foil options, and how to order at 200+ MOQ
+# Tea gift boxes wholesale from China: structures, foil options, and how to order at 300+ MOQ
 
 By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 28 May 2026. Updated 28 May 2026.
 
@@ -57,9 +57,9 @@ Tea gift packaging occupies a distinct position in the gifting category. The pro
 
 ## What is the MOQ for wholesale tea gift boxes from China?
 
-> The public MOQ floor for wholesale tea gift boxes from Huamei is 200+ pieces. Samples are produced in 7–10 days from a confirmed brief; production runs are 15–20 days. A brand can trial a structure and finish at 200 pieces before committing to a larger seasonal volume.
+> The public MOQ floor for wholesale tea gift boxes from Huamei is 300+ pieces. Samples are produced in 7–10 days from a confirmed brief; production runs are 15–20 days. A brand can trial a structure and finish at 300 pieces before committing to a larger seasonal volume.
 
-For a tea brand ordering in wholesale quantities from China, the 200-piece MOQ floor means a seasonal trial — a new harvest box, a gift-season limited edition — is commercially viable before the volume justifies the capital commitment of a large production run. The sampling cycle at 7–10 days is fast enough that a tea brand with a six-week lead time before a gift season can still commission a structural sample, approve it, and run 500 pieces before the season opens.
+For a tea brand ordering in wholesale quantities from China, the 300-piece MOQ floor means a seasonal trial — a new harvest box, a gift-season limited edition — is commercially viable before the volume justifies the capital commitment of a large production run. The sampling cycle at 7–10 days is fast enough that a tea brand with a six-week lead time before a gift season can still commission a structural sample, approve it, and run 500 pieces before the season opens.
 
 Wholesale quantities for tea gift boxes typically run 500–2,000 pieces per production slot. At that volume, the per-unit cost of a rigid box construction — sleeve-and-tray, magnetic-closure, book-style — is well within the economics of a mid-tier to premium tea brand. The cost driver in luxury tea packaging is not the board or the foil; it is the hand assembly. Every box that combines a foil-stamped lid panel with a lined interior and a foam insert for a canister or sachet set requires hand finishing. That is the step that separates a factory with capacity from one without.
 

@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -120,7 +120,7 @@ The landed cost model for a packaging import from China has four components:
 3. **Import duty and fees.** Apply the combined MFN + Section 301 rate to the dutiable value (typically CIF value for US imports). Add customs brokerage fee ($75–$200 per entry) and ISF filing fee ($25–$50 for US imports).
 4. **Inland freight.** Delivery from destination port to warehouse.
 
-A realistic landed cost for a 2.0 mm rigid box with soft-touch laminate and hot-foil, sourced at 200-piece MOQ, will be a multiple of the EXW unit cost — the additional layers of freight, duty, and handling typically add 25–45% to the factory price for US destination, less for EU depending on the applicable duty rate.
+A realistic landed cost for a 2.0 mm rigid box with soft-touch laminate and hot-foil, sourced at 300-piece MOQ, will be a multiple of the EXW unit cost — the additional layers of freight, duty, and handling typically add 25–45% to the factory price for US destination, less for EU depending on the applicable duty rate.
 
 The [packaging supplier evaluation guide](/blogs/packaging-supplier-guide) covers the five capability signals to assess before placing a first order, including how to interpret a factory's certification portfolio and what transit-grade testing documentation looks like.
 

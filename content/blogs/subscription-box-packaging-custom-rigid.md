@@ -29,14 +29,14 @@ internalLinks:
 externalCitations:
   - { url: "https://www.ista.org/", what: "ISTA — International Safe Transit Association, 3A e-commerce parcel protocol" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production runs"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss across closure types and board weights"
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
   - "3,000+ employees; 22,000 m² of paper and ink across four press floors"
 featuredSnippetTarget:
   question: "What makes a rigid box suitable for subscription packaging programs?"
-  answer: "A rigid box suits subscription packaging when it holds a repeatable magnetic closure at 6–50 g pull-force, passes ISTA 3A e-commerce transit tests, and can be produced in a consistent structural format — same paper, foil lot, and insert specification — across monthly or quarterly runs starting at 200 pieces."
+  answer: "A rigid box suits subscription packaging when it holds a repeatable magnetic closure at 6–50 g pull-force, passes ISTA 3A e-commerce transit tests, and can be produced in a consistent structural format — same paper, foil lot, and insert specification — across monthly or quarterly runs starting at 300 pieces."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -52,7 +52,7 @@ Sonia Sun has run Huamei's press floors since founding the company in Zhengzhou 
 
 ## What makes a rigid box suitable for subscription packaging programs?
 
-> A rigid box suits subscription packaging when it holds a repeatable magnetic closure at 6–50 g pull-force, passes ISTA 3A e-commerce transit tests, and can be produced in a consistent structural format — same paper, foil lot, and insert specification — across monthly or quarterly runs starting at 200 pieces.
+> A rigid box suits subscription packaging when it holds a repeatable magnetic closure at 6–50 g pull-force, passes ISTA 3A e-commerce transit tests, and can be produced in a consistent structural format — same paper, foil lot, and insert specification — across monthly or quarterly runs starting at 300 pieces.
 
 A subscription packaging program has three requirements that a one-off gift box does not: closure durability across repeated use, transit performance per individual parcel, and production consistency across multiple consecutive runs. Each can be designed in at the brief stage; none can be fixed easily after the first production run ships.
 
@@ -78,7 +78,7 @@ Most US-bound subscription programmes specify a corrugated poly-bag or outer sle
 
 ## Production cadence and MOQ for subscription programmes
 
-For a monthly subscription programme, the production cadence is a run per dispatch cycle. At 200–1,000 pieces per run, the practical approach is a standing production slot on the press calendar: the same paper, the same foil, the same die set, reserved for the same brief every 30 days. Huamei's 15–20 day production window fits comfortably inside a monthly dispatch cycle for programmes that ship on a fixed date.
+For a monthly subscription programme, the production cadence is a run per dispatch cycle. At 300–1,000 pieces per run, the practical approach is a standing production slot on the press calendar: the same paper, the same foil, the same die set, reserved for the same brief every 30 days. Huamei's 15–20 day production window fits comfortably inside a monthly dispatch cycle for programmes that ship on a fixed date.
 
 [Man Made Crayon](/volumes/man-made-crayon), a US DTC gifting brand, produces rigid construction across repeat runs using a locked structural brief that holds the same kraft-paper-wrapped puzzle-book-style construction across consecutive orders. [Glees Grove](/volumes/glees-grove), a wellness DTC client, runs a floral folding-carton structure on a similarly locked repeat brief. Both represent the principle a subscription programme applies: a brief that does not need to be reopened every cycle because it was specified correctly at the outset.
 

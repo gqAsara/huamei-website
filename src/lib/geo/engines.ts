@@ -70,7 +70,6 @@ function extractUrls(text: string): string[] {
   return out;
 }
 
-/* eslint-disable @typescript-eslint/no-explicit-any */
 async function probeViaOpenRouter(
   engine: Engine,
   displayModel: string,
@@ -91,11 +90,18 @@ async function probeViaOpenRouter(
       model: openrouter(routerModel),
       system: SYSTEM_PROMPT,
       prompt,
-    } as any);
-    const text = (result as any).text ?? "";
-    const sourceUrls = ((result as any).sources ?? [])
-      .map((s: { url?: string }) => s.url)
-      .filter((u: string | undefined): u is string => Boolean(u));
+      // Bound each request rather than reserving the provider's full context.
+      maxOutputTokens: 1024,
+      maxRetries: 0,
+      abortSignal: AbortSignal.timeout(120_000),
+    });
+    const text = result.text.trim();
+    if (!text || result.finishReason !== "stop") {
+      throw new Error(`${text ? "Incomplete" : "Empty"} response (${result.finishReason})`);
+    }
+    const sourceUrls = result.sources.flatMap((s) =>
+      s.sourceType === "url" ? [s.url] : [],
+    );
     const citedUrls = Array.from(new Set([...sourceUrls, ...extractUrls(text)]));
     return { engine, model: displayModel, text, citedUrls };
   } catch (err) {
@@ -104,11 +110,10 @@ async function probeViaOpenRouter(
       model: displayModel,
       text: "",
       citedUrls: [],
-      error: err instanceof Error ? err.message : String(err),
+      error: (err instanceof Error ? err.message : String(err)) || "Probe failed",
     };
   }
 }
-/* eslint-enable @typescript-eslint/no-explicit-any */
 
 async function probeClaude(prompt: string): Promise<ProbeResult> {
   return probeViaOpenRouter("claude", CLAUDE_MODEL, OPENROUTER_CLAUDE, prompt);

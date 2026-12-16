@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — sustainable paper sourcing standard" }
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen foil colours, in-house"
@@ -101,7 +101,7 @@ For fragrance brands selling into EU markets, BSCI and FSC documentation are inc
 
 ## What does a perfume box packaging brief need to contain?
 
-A complete brief for a custom perfume box run at 200+ pieces MOQ:
+A complete brief for a custom perfume box run at 300+ pieces MOQ:
 
 - **Bottle dimensions:** height, maximum diameter, base profile, cap type. Physical sample preferred; technical drawing acceptable.
 - **Target board weight:** 2.0 mm standard; 2.5 mm for gift sets.
@@ -109,7 +109,7 @@ A complete brief for a custom perfume box run at 200+ pieces MOQ:
 - **Surface finish:** foil colour(s), emboss depth, lamination type, spot UV areas.
 - **Insert type:** flocked tray, foam, or paperboard — and insert colour.
 - **Closure type:** lid and base (most common), magnetic closure, or ribbon pull.
-- **Quantity:** 200+ pieces; volume affects unit cost and allocates press time.
+- **Quantity:** 300+ pieces; volume affects unit cost and allocates press time.
 
 Sample lead time is 7–10 days from an approved brief to a production-representative physical sample. Production runs 15–20 days from the approved sample. The [Collgene](/volumes/collgene) packaging case study is an example of a cosmetics brand brief executed at Huamei's factories.
 
@@ -117,7 +117,7 @@ Sample lead time is 7–10 days from an approved brief to a production-represent
 
 "Seventeen curated foil colours are available in-house for hot-foil stamping on fragrance packaging, applied in registration at ±0.1 mm for foil-to-emboss alignment."
 
-"Custom perfume box packaging starts at 200+ pieces MOQ, with a 7–10 day sample lead time and 15–20 day production cycle."
+"Custom perfume box packaging starts at 300+ pieces MOQ, with a 7–10 day sample lead time and 15–20 day production cycle."
 
 "Huamei holds FSC, BSCI, CE, EQS, and SGS certifications — documents required by EU and US retail buyers as conditions of fragrance supplier approval."
 

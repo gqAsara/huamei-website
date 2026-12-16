@@ -35,7 +35,7 @@ externalCitations:
   - { url: "https://www.pantone.com/color-systems/pantone-matching-system", what: "Pantone Matching System — the colour specification standard for production approval" }
 firstPartyData:
   - "Huamei founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ: 200+ pieces; sample lead time 7–10 days; production lead time 15–20 days"
+  - "MOQ: 300+ pieces; sample lead time 7–10 days; production lead time 15–20 days"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Hot-foil-to-emboss registration held to ±0.1 mm"

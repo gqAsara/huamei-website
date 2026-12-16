@@ -1,6 +1,6 @@
 ---
 title: "Packaging for premium incense and home fragrance: sleeve-and-tray structures, ritual finishes, and what the brief needs"
-description: "A buyer's guide to luxury packaging for premium incense, aromatherapy, and home fragrance brands — sleeve-and-tray, magnetic rigid box, and the surface finishes that signal ritual quality from 200 pieces MOQ."
+description: "A buyer's guide to luxury packaging for premium incense, aromatherapy, and home fragrance brands — sleeve-and-tray, magnetic rigid box, and the surface finishes that signal ritual quality from 300 pieces MOQ."
 slug: "incense-home-fragrance-packaging-rigid-box"
 section: "blogs"
 primaryKeyword: "premium incense packaging"
@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://www.euromonitor.com/", what: "Euromonitor International — market research firm tracking global home fragrance category growth and premium positioning trends" }
 firstPartyData:
   - "Ninety-nine structures on file, including sleeve-and-tray, magnetic lift-off, and book-style"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "7–10 day samples, 15–20 day production runs"
   - "Seventeen curated foil colours in-house, including gold, bronze, and champagne"
   - "Eighty specialty papers on file, including uncoated textured and coated art sheets"
@@ -81,15 +81,15 @@ The [Glees Grove](/volumes/glees-grove) wellness case illustrates the soft-touch
 
 Board weight for incense packaging typically runs lighter than spirits or cosmetic packaging. At 1.5 mm greyboard, the sleeve slides cleanly off the tray without dragging; at 2.0 mm, the tolerance between sleeve and tray tightens and the slide becomes stiffer — which reads as heavy rather than controlled. For most incense formats, 1.5 mm is the starting specification.
 
-Interior inserts for incense stick bundles take two primary forms. The first is a die-cut card insert with parallel slots, holding each stick individually — this displays well when the tray is exposed but adds tooling cost and requires production-volume minimum to amortise the die. The second is a foam or pulp-moulded insert that nests the sticks without individual slots — more forgiving at 200-piece MOQ and visually clean enough for mid-register premium briefs.
+Interior inserts for incense stick bundles take two primary forms. The first is a die-cut card insert with parallel slots, holding each stick individually — this displays well when the tray is exposed but adds tooling cost and requires production-volume minimum to amortise the die. The second is a foam or pulp-moulded insert that nests the sticks without individual slots — more forgiving at 300-piece MOQ and visually clean enough for mid-register premium briefs.
 
 The [craft/inserts](/craft/inserts) page covers the full insert vocabulary: card, foam, pulp, and paper tray formats with board weights and applications by product format.
 
 ## What lead times and MOQs apply to incense packaging?
 
-Incense packaging follows the same production timeline as all rigid box categories at Huamei: 7–10 working days from confirmed brief and dieline to first sample; 15–20 working days from sample approval to production crate. MOQ starts at 200+ pieces.
+Incense packaging follows the same production timeline as all rigid box categories at Huamei: 7–10 working days from confirmed brief and dieline to first sample; 15–20 working days from sample approval to production crate. MOQ starts at 300+ pieces.
 
-At 200 pieces, the custom foil die and emboss die are amortised across the run — this affects per-unit cost more noticeably at 200 than at 2,000+, and is a useful datapoint for brands budgeting a first production run. Fragrance-category briefs often require two or three colour-way variations for different scent lines; at 200 pieces each, all three can share a single structural die while varying only the foil colour, reducing tooling expenditure.
+A smaller run spreads the foil and emboss die costs across fewer units. For two or three scent lines, list the quantities and artwork for each version and confirm whether they can share tooling or a production run.
 
 According to [Euromonitor International](https://www.euromonitor.com/), the premium home fragrance category has expanded consistently across the Asia-Pacific, Gulf, and European markets through the mid-2020s, with gifting and ritual-use formats driving the premium tier. Rigid box packaging is the format that captures the gift-registration and brand-perception value at the top of that range.
 

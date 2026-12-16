@@ -1,6 +1,6 @@
 ---
 title: "Luxury rigid box packaging for K-beauty brands: structures, finishes, and what Korean cosmetic buyers spec"
-description: "How luxury rigid box packaging meets Korean beauty brand aesthetics — soft-touch matte, pastel foils, drawer and magnetic structures — with MOQ from 200 pieces and samples in 7–10 days."
+description: "How luxury rigid box packaging meets Korean beauty brand aesthetics — soft-touch matte, pastel foils, drawer and magnetic structures — with MOQ from 300 pieces and samples in 7–10 days."
 slug: "korean-beauty-packaging-rigid-box"
 section: "blogs"
 primaryKeyword: "luxury packaging for K-beauty brands"
@@ -35,13 +35,13 @@ externalCitations:
 firstPartyData:
   - "Seventeen curated foil colours in-house, including champagne, rose-gold, and silver-cool metallics"
   - "Eighty specialty papers on file including coated art and textured sheets"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "7–10 day samples, 15–20 day production runs"
   - "BSCI, CE, EQS, FSC, SGS certifications on file"
   - "Hot-foil registration held to ±0.1 mm"
 featuredSnippetTarget:
   question: "What packaging structures work best for Korean beauty (K-beauty) products?"
-  answer: "K-beauty luxury packaging typically uses magnetic-flap rigid boxes and pull-drawer boxes in 1.5–2.0 mm greyboard, wrapped in coated art or textured paper with soft-touch matte lamination, foil stamp, and emboss in champagne or pastel colourways. MOQ from 200 pieces, samples in 7–10 days."
+  answer: "K-beauty luxury packaging typically uses magnetic-flap rigid boxes and pull-drawer boxes in 1.5–2.0 mm greyboard, wrapped in coated art or textured paper with soft-touch matte lamination, foil stamp, and emboss in champagne or pastel colourways. MOQ from 300 pieces, samples in 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -57,7 +57,7 @@ Korean beauty brands carry packaging expectations that differ in register from W
 
 ## What packaging structures work best for Korean beauty (K-beauty) products?
 
-> K-beauty luxury packaging typically uses magnetic-flap rigid boxes and pull-drawer boxes in 1.5–2.0 mm greyboard, wrapped in coated art or textured paper with soft-touch matte lamination, foil stamp, and emboss in champagne or pastel colourways. MOQ from 200 pieces, samples in 7–10 days.
+> K-beauty luxury packaging typically uses magnetic-flap rigid boxes and pull-drawer boxes in 1.5–2.0 mm greyboard, wrapped in coated art or textured paper with soft-touch matte lamination, foil stamp, and emboss in champagne or pastel colourways. MOQ from 300 pieces, samples in 7–10 days.
 
 The two structures that dominate K-beauty luxury briefs are the magnetic lift-off and the pull-drawer. The magnetic lift-off opens with a single thumb against a soft pull-force of 12–22 grams at 2,800 Gauss — the lower half of [our 6–50 g magnetic closure range](/craft/magnetic). The pull-drawer slides horizontally, which suits skincare sets where the product layout reads as a still life: three serums in a row, an eye-cream beside the serum concentrate.
 
@@ -87,7 +87,7 @@ K-beauty packaging at Huamei runs 7–10 working days to first sample and 15–2
 
 Revision cycles add time. K-beauty brand teams typically request two to three finish iterations on the sample: foil colour adjustment, soft-touch texture weight, drawer slide-resistance. Each round adds 5–7 working days. Build 40–45 working days into a conservative launch plan for a first-time brief.
 
-MOQ starts at 200+ pieces — the public floor across all rigid box categories. At that quantity, hand-assembly is the cost driver for true luxury packaging, and the material economics do not change significantly below 500 pieces. For initial product launches where sell-through is uncertain, the 200-piece floor allows a genuine market test without overcommitting to inventory.
+MOQ starts at 300+ pieces — the public floor across all rigid box categories. At that quantity, hand-assembly is the cost driver for true luxury packaging, and the material economics do not change significantly below 500 pieces. For initial product launches where sell-through is uncertain, the 300-piece floor allows a genuine market test without overcommitting to inventory.
 
 Huamei holds [BSCI](https://www.amfori.org/en/initiatives/amfori-bsci), CE, EQS, [FSC](https://fsc.org/), and [SGS](https://www.sgs.com/) certifications — standard references for K-beauty brand procurement teams conducting supplier audits. The BSCI certification in particular addresses social compliance and working conditions, which is a common audit requirement from Korean cosmetic conglomerates briefing an international supply base.
 

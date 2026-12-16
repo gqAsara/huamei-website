@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — definitive source for FOB, CIF, DDP trade term definitions" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days from approved artwork"
   - "Production lead time: 15–20 days"
   - "Certifications: BSCI, CE, EQS, FSC, SGS — documentation available on request"
@@ -86,7 +86,7 @@ Unit cost in rigid box production is driven by fixed setup time amortised across
 
 A quotation that only shows a single price at the minimum quantity is not giving you full information. Ask for a tiered price table showing at least two or three quantity breaks above the minimum. The reduction from the minimum quantity to the next break up gives you a real sense of the cost structure and helps you decide whether it is worth increasing the order quantity.
 
-Huamei's MOQ public floor is 200+ pieces. The [rigid box structure library](/craft/rigid) covers ninety-nine configurations; complex structures with high tooling investment are often priced with a recommended minimum quantity above the floor MOQ to make the tooling cost reasonable per unit.
+Huamei's MOQ public floor is 300+ pieces. The [rigid box structure library](/craft/rigid) covers ninety-nine configurations; complex structures with high tooling investment are often priced with a recommended minimum quantity above the floor MOQ to make the tooling cost reasonable per unit.
 
 ## What trade terms appear in a rigid box quotation and what do they mean?
 

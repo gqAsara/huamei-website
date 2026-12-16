@@ -1,6 +1,6 @@
 ---
 title: "Custom mailer boxes: structures, print specs, and MOQ guide for DTC brands"
-description: "How custom mailer boxes are built for luxury DTC brands — greyboard weight, closure types, offset print specs, foil options, and how to order at 200+ MOQ with 7–10 day samples."
+description: "How custom mailer boxes are built for luxury DTC brands — greyboard weight, closure types, offset print specs, foil options, and how to order at 300+ MOQ with 7–10 day samples."
 slug: "custom-mailer-boxes"
 section: "blogs"
 primaryKeyword: "custom mailer boxes"
@@ -29,7 +29,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.ista.org/", what: "ISTA — International Safe Transit Association, the body that defines packaging performance standards for distribution environments" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Greyboard core: 1.5–3.0 mm"
@@ -39,7 +39,7 @@ firstPartyData:
   - ">80% solar energy at Huamei factories"
 featuredSnippetTarget:
   question: "What are custom mailer boxes?"
-  answer: "Custom mailer boxes are branded shipping cartons designed to protect a product in transit while delivering a premium unboxing experience. Built from greyboard (1.5–3.0 mm) and offset-printed paper wraps, they are finished with lamination, hot-foil, or emboss. Minimum order is typically 200+ pieces, with sample lead times of 7–10 days."
+  answer: "Custom mailer boxes are branded shipping cartons designed to protect a product in transit while delivering a premium unboxing experience. Built from greyboard (1.5–3.0 mm) and offset-printed paper wraps, they are finished with lamination, hot-foil, or emboss. Huamei’s minimum order is 300 pieces, with sample lead times of 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -55,7 +55,7 @@ A commodity shipping carton delivers a product. A custom mailer box delivers a b
 
 ## What are custom mailer boxes?
 
-> Custom mailer boxes are branded shipping cartons designed to protect a product in transit while delivering a premium unboxing experience. Built from greyboard (1.5–3.0 mm) and offset-printed paper wraps, they are finished with lamination, hot-foil, or emboss. Minimum order is typically 200+ pieces, with sample lead times of 7–10 days.
+> Custom mailer boxes are branded shipping cartons designed to protect a product in transit while delivering a premium unboxing experience. Built from greyboard (1.5–3.0 mm) and offset-printed paper wraps, they are finished with lamination, hot-foil, or emboss. Huamei’s minimum order is 300 pieces, with sample lead times of 7–10 days.
 
 The defining characteristic of a custom mailer box is that it carries two loads simultaneously: the physical protection load (impact, vibration, compression in transit) and the brand presentation load (print quality, surface finish, opening experience). A standard corrugated mailer handles the first load only. A rigid mailer box — built on greyboard, wrapped in quality-grade printed paper, closed with a magnetic or tuck-end mechanism — handles both.
 
@@ -71,7 +71,7 @@ Custom mailer boxes are built on one of three structural platforms, each suited 
 
 **Book-style clamshell mailer.** A hinged rigid box that opens horizontally, presenting the product in a tray. The exterior surface carries the brand identity; the interior can be lined with fabric, foam insert, or a custom tray. This structure is suited to heavier products and high-value gifting where the box doubles as a display case.
 
-"Huamei's custom mailer boxes are built on greyboard between 1.5 mm and 3.0 mm, wrapped in 120–350 gsm printed paper, and finished with soft-touch lamination, hot-foil, or emboss. The MOQ floor is 200+ pieces, with samples in 7–10 days."
+"Huamei's custom mailer boxes are built on greyboard between 1.5 mm and 3.0 mm, wrapped in 120–350 gsm printed paper, and finished with soft-touch lamination, hot-foil, or emboss. The MOQ floor is 300+ pieces, with samples in 7–10 days."
 
 ## What print and finish options are available on custom mailer boxes?
 
@@ -88,7 +88,7 @@ Man Made Crayon, a DTC gifting client in Huamei's portfolio, uses a book-style m
 
 ## How long does it take to produce custom mailer boxes?
 
-Lead times for custom mailer boxes at Huamei follow the standard production schedule: 7–10 days for a physical sample, 15–20 days for a production run at 200+ pieces. The sample stage is where structure, print colour, and closure tension are confirmed against spec — adjustments are made before the production run begins.
+Lead times for custom mailer boxes at Huamei follow the standard production schedule: 7–10 days for a physical sample, 15–20 days for a production run at 300+ pieces. The sample stage is where structure, print colour, and closure tension are confirmed against spec — adjustments are made before the production run begins.
 
 The [ISTA](https://www.ista.org/) framework for distribution packaging classifies test procedures by transport mode and product fragility. Huamei's transit-grade testing — temperature range high 50°C / low −30°C, 24-hour vibration simulation, drop test, aging test — maps to ISTA protocols for e-commerce and parcel shipment scenarios. For DTC mailers that ship by parcel carrier across climate zones, this testing confirms the closure holds and the surface finish survives the journey.
 
@@ -107,5 +107,5 @@ Huamei factories run on more than 80% green energy, primarily solar, across all 
 ## Sources
 
 - ISTA — International Safe Transit Association, https://www.ista.org/
-- Huamei first-party data: MOQ 200+, lead times 7–10 day sample / 15–20 day production, pull-force 6–50 g at 2,800 Gauss, four factories, founded 1992
+- Huamei first-party data: MOQ 300+, lead times 7–10 day sample / 15–20 day production, pull-force 6–50 g at 2,800 Gauss, four factories, founded 1992
 - Huamei international-positioning document, confirmed 2026-05-13 (solar energy share, transit test thresholds, certification list)

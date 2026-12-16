@@ -35,7 +35,7 @@ firstPartyData:
   - "Hot-foil registration held to ±0.1 mm"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
 featuredSnippetTarget:
   question: "What is paper grain direction and why does it matter for rigid box wrapping?"
   answer: "Paper grain direction is the orientation of paper fibres, set during manufacture when wet pulp runs through rollers in one direction — called machine direction (MD). For rigid box wrapping, grain should run parallel to the box's longest score line. Grain perpendicular to a score line cracks at corners, shows a lighter fibre edge, and weakens adhesion — the most common source of visible wrapping defects on luxury rigid boxes."
@@ -98,4 +98,4 @@ The [emboss](/craft/emboss) performance on a correctly grain-aligned paper is sh
 
 - TAPPI — Technical Association of the Pulp and Paper Industry, machine direction / cross direction standards, https://www.tappi.org/
 - GF Smith — Colorplan grain direction specification sheets, https://www.gfsmith.com/
-- Huamei production facts: 80 papers on file, 17 foils, hot-foil registration ±0.1 mm, MOQ 200+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: 80 papers on file, 17 foils, hot-foil registration ±0.1 mm, MOQ 300+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

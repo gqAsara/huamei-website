@@ -1,6 +1,6 @@
 ---
 title: "Custom printed gift boxes: offset, foil, and emboss specs for brand packaging"
-description: "How custom printed gift boxes are specified for brand packaging — print methods, substrate choices, finishing options, quality control thresholds, and what to put in a production brief for a 200+ MOQ run."
+description: "How custom printed gift boxes are specified for brand packaging — print methods, substrate choices, finishing options, quality control thresholds, and what to put in a production brief for a 300+ MOQ run."
 slug: "custom-printed-gift-boxes"
 section: "blogs"
 primaryKeyword: "custom printed gift boxes"
@@ -34,14 +34,14 @@ firstPartyData:
   - "Foil palette: seventeen curated colours, in-house"
   - "Hot-foil registration: ±0.1 mm"
   - "Hot-foil temperature: 120–160°C; dwell 0.4–0.8 s"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Four factories: Henan, Zhejiang, Sichuan, Guizhou. Founded 1992."
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
 featuredSnippetTarget:
   question: "What are custom printed gift boxes?"
-  answer: "Custom printed gift boxes are rigid or folding presentation boxes with brand-specific offset printing, foil stamping, emboss, or spot-UV applied to the exterior wrap. At Huamei, they are produced on Heidelberg and KBA offset presses with foil registration held to ±0.1 mm. MOQ is 200+ pieces; sample lead time is 7–10 days."
+  answer: "Custom printed gift boxes are rigid or folding presentation boxes with brand-specific offset printing, foil stamping, emboss, or spot-UV applied to the exterior wrap. At Huamei, they are produced on Heidelberg and KBA offset presses with foil registration held to ±0.1 mm. MOQ is 300+ pieces; sample lead time is 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -57,7 +57,7 @@ A gift box carries brand information twice: in the structure, which communicates
 
 ## What are custom printed gift boxes?
 
-> Custom printed gift boxes are rigid or folding presentation boxes with brand-specific offset printing, foil stamping, emboss, or spot-UV applied to the exterior wrap. At Huamei, they are produced on Heidelberg and KBA offset presses with foil registration held to ±0.1 mm. MOQ is 200+ pieces; sample lead time is 7–10 days.
+> Custom printed gift boxes are rigid or folding presentation boxes with brand-specific offset printing, foil stamping, emboss, or spot-UV applied to the exterior wrap. At Huamei, they are produced on Heidelberg and KBA offset presses with foil registration held to ±0.1 mm. MOQ is 300+ pieces; sample lead time is 7–10 days.
 
 The word "printed" in this context means more than ink on a surface. A custom printed gift box starts with a flat wrap — a sheet of 120–350 gsm paper, printed before it is laminated and adhered to a greyboard core. Every decoration layer (offset colour, foil, emboss, UV) is applied in a fixed production sequence, and the registration between layers is what determines whether the finished box looks intentional or approximate.
 
@@ -67,7 +67,7 @@ The [craft/offset printing](/craft/offset) page covers the full colour print pro
 
 Offset lithography is the primary print method for gift boxes at Huamei. Offset runs on [Heidelberg](https://www.heidelberg.com/) and [KBA](https://www.kba.com/en/) presses with colour profiles built to [FOGRA](https://www.fogra.org/en/) standards — the German print-technology research institute whose profiles are the industry standard for consistent colour reproduction. FOGRA-profiled offset print on a gift box wrap delivers the same Pantone match across a 10,000-unit run that it delivered on the proof stage sample.
 
-The alternative to offset is digital print, which is faster and has no minimum order. Digital is used for sample stages, short runs, and variable-data applications. Production runs at 200+ pieces almost always shift to offset for better colour density, surface finish quality, and per-unit economics.
+Digital printing can be useful for samples and variable artwork. Huamei’s minimum production order is 300 pieces. Ask the supplier to compare digital and offset printing for the same paper, finish and quantity.
 
 For the outer wrap, the substrate choice directly affects print output:
 
@@ -91,7 +91,7 @@ Surface finishes on a custom printed gift box are applied after the base offset 
 
 ## How is print quality maintained across a production run?
 
-Print consistency across a gift box run of 200–50,000 units depends on two variables: press calibration and substrate consistency. At Huamei, offset presses are calibrated per-run against FOGRA density targets. The first 50 sheets off the press go through a quality check before the run proceeds; colour targets are measured with a spectrophotometer against the approved proof.
+Print consistency across a gift box run of 300–50,000 units depends on two variables: press calibration and substrate consistency. At Huamei, offset presses are calibrated per-run against FOGRA density targets. The first 50 sheets off the press go through a quality check before the run proceeds; colour targets are measured with a spectrophotometer against the approved proof.
 
 Foil consistency is managed through press temperature and dwell-time control. A foil applied at 120°C reads differently than one applied at 160°C on the same paper; both are in range, but they are not identical. The approved sample — built during the 7–10 day sample lead time — locks the temperature and dwell-time setting that the production run replicates.
 
@@ -103,7 +103,7 @@ The minimum information needed to start a custom printed gift box brief: box dim
 
 The 7–10 day sample stage produces a physical sample built to the approved specification. At the sample review, print colour, foil placement, emboss depth, and closure mechanism are checked against the brief. Changes at this stage are normal; the production run begins only after sample approval.
 
-"Huamei produces custom printed gift boxes at MOQ 200+ pieces, with sample lead time 7–10 days and production 15–20 days from sample approval."
+"Huamei produces custom printed gift boxes at MOQ 300+ pieces, with sample lead time 7–10 days and production 15–20 days from sample approval."
 
 Huamei holds [FSC](https://fsc.org/en), BSCI, CE, EQS, and SGS certifications. For brands that source on ESG criteria, FSC chain-of-custody documentation covering the paper substrate is available with the production run.
 
@@ -112,4 +112,4 @@ Huamei holds [FSC](https://fsc.org/en), BSCI, CE, EQS, and SGS certifications. F
 ## Sources
 
 - FOGRA — Forschungsgesellschaft Druck e.V., https://www.fogra.org/en/
-- Huamei first-party data: press equipment (Heidelberg, KBA), foil temperature and dwell, registration spec (±0.1 mm), foil palette (seventeen colours), MOQ 200+, lead times, four factories, founded 1992
+- Huamei first-party data: press equipment (Heidelberg, KBA), foil temperature and dwell, registration spec (±0.1 mm), foil palette (seventeen colours), MOQ 300+, lead times, four factories, founded 1992

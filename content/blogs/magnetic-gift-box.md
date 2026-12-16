@@ -34,14 +34,14 @@ externalCitations:
 firstPartyData:
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Ninety-nine structures on file across four factories"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Greyboard: 1.5–3.0 mm; 2.0 mm cosmetic standard"
   - "Hot-foil registration: ±0.1 mm"
   - "Four factories: Henan, Zhejiang, Sichuan, Guizhou. Founded 1992."
 featuredSnippetTarget:
   question: "What is a magnetic gift box?"
-  answer: "A magnetic gift box is a rigid box closed by embedded neodymium magnets rather than a mechanical latch or tuck flap. Pull-force ranges from 6 to 50 grams at 2,800 Gauss, depending on closure type and greyboard weight. Minimum order is 200 pieces; samples are ready in 7–10 days."
+  answer: "A magnetic gift box is a rigid box closed by embedded neodymium magnets rather than a mechanical latch or tuck flap. Pull-force ranges from 6 to 50 grams at 2,800 Gauss, depending on closure type and greyboard weight. Minimum order is 300 pieces; samples are ready in 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -57,7 +57,7 @@ A magnetic gift box is built around a single physical principle: two neodymium m
 
 ## What is a magnetic gift box?
 
-> A magnetic gift box is a rigid box closed by embedded neodymium magnets rather than a mechanical latch or tuck flap. Pull-force ranges from 6 to 50 grams at 2,800 Gauss, depending on closure type and greyboard weight. Minimum order is 200 pieces; samples are ready in 7–10 days.
+> A magnetic gift box is a rigid box closed by embedded neodymium magnets rather than a mechanical latch or tuck flap. Pull-force ranges from 6 to 50 grams at 2,800 Gauss, depending on closure type and greyboard weight. Minimum order is 300 pieces; samples are ready in 7–10 days.
 
 The magnetic closure was adopted by luxury retail because it solved a specific problem: a mechanical hinge or tuck flap requires a distinct motion — lift, push, unfold — that interrupts the unboxing experience. A magnetic closure removes that interruption. The lid lifts and the box opens as a single continuous action. The pull-force is the only physical feedback in that action. Set it correctly and the closure reinforces the product inside; set it too low and the box opens without intention; too high and the opening becomes a task. For the structural detail, see [magnetic closure pull-force, explained](/blogs/magnetic-pull-force-explained).
 
@@ -89,7 +89,7 @@ A complete brief for a magnetic gift box specifies structure type, greyboard wei
 
 **Destination market.** A box shipping to North America or Northern Europe should be tested against transit standards: high 50°C, low −30°C, and 24-hour vibration simulation.
 
-Huamei's MOQ public floor is 200+ pieces. Sample lead time is 7–10 days; production runs 15–20 days from sample approval.
+Huamei's MOQ public floor is 300+ pieces. Sample lead time is 7–10 days; production runs 15–20 days from sample approval.
 
 ## How spirits and cosmetic applications differ
 
@@ -109,7 +109,7 @@ Send a brief to [/begin](/begin) specifying structure, board weight, pull-force 
 
 ## Sources
 
-- Huamei first-party data: pull-force 6–50 g at 2,800 Gauss; ninety-nine structures on file; MOQ 200+ pieces; sample 7–10 days; production 15–20 days (confirmed 2026-05-04)
+- Huamei first-party data: pull-force 6–50 g at 2,800 Gauss; ninety-nine structures on file; sample 7–10 days; production 15–20 days (confirmed 2026-05-04)
 - ISO 9001:2015 — https://www.iso.org/iso-9001-quality-management.html
 - amfori BSCI — https://www.amfori.org/en/tools-and-services/amfori-bsci
 - Huamei four-factory footprint: Henan, Zhejiang, Sichuan, Guizhou; founded 1992

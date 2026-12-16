@@ -1,6 +1,6 @@
 ---
 title: "What is a rigid box: greyboard construction, wall thickness, and ordering guide"
-description: "A rigid box is a non-collapsible packaging structure built on a greyboard core. This guide covers board weights (1.5–3.0 mm), wrap materials, decoration options, MOQ of 200+ pieces, and 7–10 day sample turnaround."
+description: "A rigid box is a non-collapsible packaging structure built on a greyboard core. This guide covers board weights (1.5–3.0 mm), wrap materials, decoration options, MOQ of 300+ pieces, and 7–10 day sample turnaround."
 slug: "rigid-box-what-it-is"
 section: "blogs"
 primaryKeyword: "rigid box"
@@ -33,7 +33,7 @@ externalCitations:
 firstPartyData:
   - "Ninety-nine structures on file"
   - "Greyboard wall range: 1.5–3.0 mm"
-  - "MOQ: 200+ pieces"
+  - "MOQ: 300+ pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Founded 1992, four factories across Henan, Zhejiang, Sichuan, Guizhou"
@@ -110,7 +110,7 @@ A rigid box can carry most surface decoration techniques used in commercial prin
 
 ## What are the MOQ and lead times for a rigid box?
 
-Huamei's public MOQ floor is 200 pieces. Samples are available in 7–10 days from confirmed brief and approved 3D dieline. Production runs complete in 15–20 days. Both timelines run from the day artwork is signed off, not from the day the brief is submitted.
+Huamei's public MOQ floor is 300 pieces. Samples are available in 7–10 days from confirmed brief and approved 3D dieline. Production runs complete in 15–20 days. Both timelines run from the day artwork is signed off, not from the day the brief is submitted.
 
 For reference: the ninety-nine rigid box structures on file at Huamei can be sampled directly from existing tooling. A structure not already on file adds a dieline development step — typically 2–3 days — before sampling begins.
 

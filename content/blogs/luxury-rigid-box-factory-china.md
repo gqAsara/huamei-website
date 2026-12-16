@@ -34,7 +34,7 @@ firstPartyData:
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
   - "22,000 m² of paper and ink across four press floors"
   - "3,000+ employees"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Transit testing: high 50 °C / low -30 °C environmental, 24-hour vibration, drop, aging, empty-box compression"
   - "Certifications on file: BSCI, CE, EQS, FSC, SGS"
@@ -88,11 +88,11 @@ Huamei's on-file capability: ninety-nine structures, seventeen foil colours, eig
 
 ## What MOQ and lead time should a US or EU buyer expect?
 
-Huamei's public MOQ floor is 200+ pieces. Sample lead time is 7–10 days from a confirmed brief and approved artwork; production runs are 15–20 days. For a US or EU buyer, the timeline from brief submission to arrival at a domestic warehouse is typically 35–45 days, including ocean freight.
+Huamei's public MOQ floor is 300+ pieces. Sample lead time is 7–10 days from a confirmed brief and approved artwork; production runs are 15–20 days. For a US or EU buyer, the timeline from brief submission to arrival at a domestic warehouse is typically 35–45 days, including ocean freight.
 
 A factory that quotes a sample lead time shorter than 7 days is typically reusing a closest-available structure rather than producing to brief. A sample is not useful if it does not match the brief; a fast wrong sample costs more in resample cycles than a correct sample on the standard timeline.
 
-"A luxury rigid box factory in China operating at commercial capability should deliver samples in 7–10 days from a confirmed brief and production runs in 15–20 days — at a public MOQ floor of 200+ pieces."
+"A luxury rigid box factory in China operating at commercial capability should deliver samples in 7–10 days from a confirmed brief and production runs in 15–20 days — at a public MOQ floor of 300+ pieces."
 
 ## What ESG criteria apply to a Chinese packaging factory supplying US or EU brands?
 

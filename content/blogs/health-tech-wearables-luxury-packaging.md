@@ -35,7 +35,7 @@ firstPartyData:
   - "Transit-grade testing: high 50 °C / low -30 °C environmental, 24-hour transit vibration simulation, drop testing, aging, empty-box compression"
   - "BSCI, CE, EQS, FSC, SGS certifications on file"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Over 80% of Huamei's factory energy comes from solar generation"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
@@ -58,7 +58,7 @@ Health tech and wearables have become the fastest-growing category in premium co
 
 Luxury health tech and wearables brands use custom rigid paper boxes — typically a magnetic closure or two-piece set format — with precision EVA foam inserts cut to the device profile, matte or soft-touch lamination, and hot-foil or spot-UV surface decoration. Transit-grade testing (vibration, drop, temperature extremes) verifies the packaging survives international freight without the device shifting or the box deforming.
 
-The [rigid box](/craft/rigid) is the primary structure for this category at the premium tier because it holds its form under compression — a wearable device in a rigid box can be shipped in secondary transit packaging without the primary box collapsing around the insert. A folding carton, by contrast, has less structural resistance to stacking pressure; the insert shifts, and the device moves. At 200+ MOQ, the rigid box programme is accessible to brands at the DTC scale, not just mass retail.
+The [rigid box](/craft/rigid) is the primary structure for this category at the premium tier because it holds its form under compression — a wearable device in a rigid box can be shipped in secondary transit packaging without the primary box collapsing around the insert. A folding carton, by contrast, has less structural resistance to stacking pressure; the insert shifts, and the device moves. At 300+ MOQ, the rigid box programme is accessible to brands at the DTC scale, not just mass retail.
 
 "A luxury rigid paper box with a precision EVA foam insert is the standard structure for premium wearable device packaging — the rigid construction holds its form under shipping compression, keeping the device in position from factory to the consumer's hands."
 
@@ -110,4 +110,4 @@ Over 80% of Huamei's factory energy comes from solar generation — a supply cha
 
 - Consumer Technology Association (CTA) — wearables market data and US consumer electronics sales, https://www.cta.tech/
 - SGS — international testing and certification, https://www.sgs.com/
-- Huamei production facts: transit testing (50 °C / -30 °C, 24-hr vibration, drop, aging, compression), certifications (BSCI, CE, EQS, FSC, SGS), >80% solar energy, MOQ 200+, sample 7–10 days, production 15–20 days, 17 foils, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: transit testing (50 °C / -30 °C, 24-hr vibration, drop, aging, compression), certifications (BSCI, CE, EQS, FSC, SGS), >80% solar energy, MOQ 300+, sample 7–10 days, production 15–20 days, 17 foils, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

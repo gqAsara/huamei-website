@@ -32,7 +32,7 @@ firstPartyData:
   - "Greyboard range: 1.5–3.0 mm for telescope constructions"
   - "Standard lid depth ratio: 30–50% of total box height for partial-depth telescope"
   - "Full-cover telescope lid overlap: typically 20–35 mm for friction closure"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
@@ -96,10 +96,10 @@ The telescope lid presents a large, uninterrupted surface on all four sides — 
 
 "Full-cover telescope boxes present a continuous, hardware-free exterior surface on all four lid faces — the optimal format for emboss, blind deboss, or large-area hot-foil designs."
 
-"Huamei builds telescope rigid boxes in 1.5–3.0 mm greyboard at a 200-piece MOQ, with 7–10 day samples and 15–20 day production from factories in Henan, Zhejiang, Sichuan, and Guizhou."
+"Huamei builds telescope rigid boxes in 1.5–3.0 mm greyboard at a 300-piece MOQ, with 7–10 day samples and 15–20 day production from factories in Henan, Zhejiang, Sichuan, and Guizhou."
 
 "Ribbon-pull extraction on a full-depth telescope box opens the clearance tolerance to 1.5–2.0 mm, reducing jamming risk during humid sea-freight transit."
 
 "Telescope construction is the standard format for spirits outer packaging in the premium baijiu category — the outer box presents the seasonal artwork while the bottle inside carries the permanent brand mark."
 
-Telescope boxes from Huamei ship from a 200-piece MOQ, with 7–10 day samples and 15–20 day production runs. Begin a brief at [/begin](/begin).
+Telescope boxes from Huamei ship from a 300-piece MOQ, with 7–10 day samples and 15–20 day production runs. Begin a brief at [/begin](/begin).

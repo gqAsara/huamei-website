@@ -36,7 +36,7 @@ firstPartyData:
   - ">80% of Huamei factory energy from solar generation"
   - "Transit testing: high 50 °C, low −30 °C, 24-hour vibration, drop, empty-box compression"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
 featuredSnippetTarget:
   question: "How does the EU PPWR affect luxury rigid boxes imported from China?"
   answer: "The EU Packaging and Packaging Waste Regulation (PPWR, 2024) requires all packaging placed on EU markets to be recyclable by 2030 and prohibits excessive empty space in transport packaging. For luxury rigid boxes — paper, board, and greyboard construction — the recyclability requirement is achievable when materials are correctly specified: no bonded plastics or multi-layer laminates that contaminate the paper recycling stream. Brands must also register with each EU member state's EPR scheme and carry accurate recyclability labeling."

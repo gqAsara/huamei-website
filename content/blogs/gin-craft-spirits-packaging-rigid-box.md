@@ -1,6 +1,6 @@
 ---
 title: "Custom rigid box packaging for gin and craft spirits: structure, finish, and export specification"
-description: "A production guide for gin and craft spirits brands commissioning custom rigid box packaging from China — structures for single and double bottles, finish for retail and export, MOQ from 200 pieces, and lead times from 7 days sample."
+description: "A production guide for gin and craft spirits brands commissioning custom rigid box packaging from China — structures for single and double bottles, finish for retail and export, MOQ from 300 pieces, and lead times from 7 days sample."
 slug: "gin-craft-spirits-packaging-rigid-box"
 section: "blogs"
 primaryKeyword: "gin packaging rigid box"
@@ -31,7 +31,7 @@ internalLinks:
 externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — the international commercial terms that govern risk and cost transfer for export shipments, including FOB and CIF" }
 firstPartyData:
-  - "Huamei's MOQ public floor is 200 pieces, with samples in 7–10 days and production runs in 15–20 days."
+  - "Huamei's MOQ public floor is 300 pieces, with samples in 7–10 days and production runs in 15–20 days."
   - "Huamei has built spirits packaging across baijiu, whisky, and gifting categories using magnetic closure, clamshell, and book-style structures."
   - "Huamei holds BSCI, CE, EQS, FSC, and SGS certifications — the audit requirements most EU and US spirits buyers request at the sourcing stage."
 featuredSnippetTarget:
@@ -86,6 +86,6 @@ Sourcing from China means the box ships on [ICC Incoterms](https://iccwbo.org/bu
 
 Huamei holds [BSCI](https://www.bsci-intl.org/), CE, EQS, [FSC](https://fsc.org/), and [SGS](https://www.sgs.com/) certifications. For gin brands selling into the EU or UK, FSC certification on the paper and board is the most frequently requested audit item; BSCI covers the social compliance audit that many supermarket and off-licence buyers require from their suppliers. Both are on file and provided in the supplier documentation package.
 
-MOQ is 200 pieces. For a limited-edition or small-batch craft gin launch — typical quantities of 500–2,000 bottles — this MOQ floor fits comfortably without forcing overproduction.
+MOQ is 300 pieces. For a limited-edition or small-batch craft gin launch — typical quantities of 500–2,000 bottles — this MOQ floor fits comfortably without forcing overproduction.
 
 For a broader look at the spirits packaging category and what Huamei builds across baijiu, whisky, and premium gifting, see [/industry/spirits](/industry/spirits). For the full rigid box specification approach, [/craft/rigid](/craft/rigid) covers construction, board weight, and exterior paper selection.

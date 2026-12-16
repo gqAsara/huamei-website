@@ -37,7 +37,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council sustainable paper sourcing" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
   - "Hot-foil registration tolerance: ±0.1 mm"
@@ -47,7 +47,7 @@ firstPartyData:
 firstPartyDataSource: "Discovery interview and international-positioning document, confirmed 2026-05-04 and 2026-05-13"
 featuredSnippetTarget:
   question: "What type of packaging is used for luxury cosmetics?"
-  answer: "Luxury cosmetic packaging is typically a rigid box — a greyboard core between 1.5 and 2.5 mm, wrapped in offset-printed paper and decorated with hot-foil stamping, emboss, or soft-touch lamination. Magnetic closures and lift-off lids are the most common formats. MOQ starts at 200 pieces; samples take 7–10 days."
+  answer: "Luxury cosmetic packaging is typically a rigid box — a greyboard core between 1.5 and 2.5 mm, wrapped in offset-printed paper and decorated with hot-foil stamping, emboss, or soft-touch lamination. Magnetic closures and lift-off lids are the most common formats. MOQ starts at 300 pieces; samples take 7–10 days."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -61,7 +61,7 @@ Cosmetic packaging occupies a specific position in the rigid box spectrum. The p
 
 ## What type of packaging is used for luxury cosmetics?
 
-> Luxury cosmetic packaging is typically a rigid box — a greyboard core between 1.5 and 2.5 mm, wrapped in offset-printed paper and decorated with hot-foil stamping, emboss, or soft-touch lamination. Magnetic closures and lift-off lids are the most common formats. MOQ starts at 200 pieces; samples take 7–10 days.
+> Luxury cosmetic packaging is typically a rigid box — a greyboard core between 1.5 and 2.5 mm, wrapped in offset-printed paper and decorated with hot-foil stamping, emboss, or soft-touch lamination. Magnetic closures and lift-off lids are the most common formats. MOQ starts at 300 pieces; samples take 7–10 days.
 
 The rigid box format is the default for luxury cosmetic packaging because it addresses the core problem of the category: a product with high perceived value needs packaging that holds its shape, communicates quality at first touch, and survives distribution. A folding carton achieves the first; it does not reliably achieve the second or third. A rigid box with a greyboard core between 1.5 and 2.5 mm keeps its shape permanently, presents a clean face under retail lighting, and absorbs distribution stress through the core rather than through the printed surface. Adjacent vertical-specific guidance lives in [briefing a custom cosmetic packaging box](/blogs/custom-cosmetic-packaging-box).
 
@@ -99,7 +99,7 @@ For beauty brands with sustainability commitments, Huamei factories run on more 
 
 ## MOQ and lead times for cosmetic packaging
 
-Huamei's MOQ floor for rigid cosmetic boxes is 200 pieces. This applies to magnetic-closure, lift-off, and drawer formats using in-file structures. For an indie beauty launch or a limited-edition seasonal SKU, 200 pieces is a viable production quantity that does not require the brand to hold excess inventory.
+Huamei's MOQ floor for rigid cosmetic boxes is 300 pieces. This applies to magnetic-closure, lift-off, and drawer formats using in-file structures. For an indie beauty launch or a limited-edition seasonal SKU, 300 pieces is a viable production quantity that does not require the brand to hold excess inventory.
 
 Sample turnaround is 7–10 days from artwork lock — once the die-line, colour references, and foil specifications are confirmed. Production runs complete in 15–20 days from press start. The full timeline from brief submission to finished goods at the brand's warehouse — including the sample round, one revision, and ocean freight — is typically eight to ten weeks.
 

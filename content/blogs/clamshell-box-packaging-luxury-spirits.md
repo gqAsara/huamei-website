@@ -31,7 +31,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -94,7 +94,7 @@ For gifting occasions where the act of presentation is part of the ceremony — 
 
 Clamshell samples follow the standard 7–10 day timeline with one additional fabrication step: hinge tension calibration. The hinge must be set during the sample run so the box holds open at 180° and closes flush under the magnet pull-force. Calibration adds one day to the sample production sequence and is validated on three sample units before the full sample set ships.
 
-Production runs complete in 15–20 days from sample sign-off at MOQ 200+. Clamshell hand-assembly — bonding the hinge strip, pressing the closure magnets, applying the interior lining to both halves — is the rate-limiting step. At 200-piece volumes, hand-assembly sits within the standard 15–20 day window; at 500+ pieces, one day is typically added to the production estimate to maintain quality at the hinge bond and closure alignment.
+Production runs complete in 15–20 days from sample sign-off at MOQ 300+. Clamshell hand-assembly — bonding the hinge strip, pressing the closure magnets, applying the interior lining to both halves — is the rate-limiting step. At 200-piece volumes, hand-assembly sits within the standard 15–20 day window; at 500+ pieces, one day is typically added to the production estimate to maintain quality at the hinge bond and closure alignment.
 
 [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) quality management covers the full production process across all four Huamei factories. Clamshell packaging is tested to Huamei's transit-grade protocol before production sign-off: 50 °C high-temperature, -30 °C low-temperature, 24-hour vibration simulation, and four-orientation drop testing.
 

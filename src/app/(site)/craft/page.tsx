@@ -1,3 +1,4 @@
+import { MINIMUM_ORDER_QUANTITY } from "@/lib/order-terms";
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/lib/schema/JsonLd";
@@ -8,7 +9,7 @@ import "./craft.css";
 export const metadata = {
   title: "Luxury packaging craft — 99 structures, 17 foils, 80 papers",
   description:
-    "Custom luxury packaging capabilities: rigid box construction, magnetic closures, hot-foil stamping, embossing, soft-touch laminate, spot UV. 99+ structures, 17 in-house foils, 80 papers on file. MOQ 200+.",
+    `Custom luxury packaging capabilities: rigid box construction, magnetic closures, hot-foil stamping, embossing, soft-touch laminate, spot UV. 99+ structures, 17 in-house foils, 80 papers on file. MOQ ${MINIMUM_ORDER_QUANTITY} pieces.`,
   alternates: { canonical: "/craft" },
 };
 

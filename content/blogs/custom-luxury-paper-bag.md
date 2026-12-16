@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council on certified paper sourcing" }
   - { url: "https://www.bsigroup.com/en-GB/standards/benefits-of-using-standards/becoming-carbon-neutral/bsci/", what: "BSCI — Business Social Compliance Initiative supply-chain audit standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces for custom paper bag production"
+  - "Huamei minimum order: 300 pieces for custom paper bag production"
   - "Lead times: 7–10 day samples, 15–20 day production runs"
   - "Eighty papers on file including kraft, coated, and textured stocks for carrier bag production"
   - "Huamei holds BSCI, FSC, and SGS certifications across the four-factory footprint"
@@ -91,7 +91,7 @@ Hot-foil stamping on paper carriers follows the same process as on rigid boxes �
 
 ## MOQ and lead times for paper bags
 
-Custom paper carrier bags at Huamei follow the same production floor as rigid boxes: 200+ pieces for a custom run, with 7–10 day sample turnaround and 15–20 day production from sample sign-off. Huamei holds [BSCI](https://www.bsigroup.com/en-GB/standards/benefits-of-using-standards/becoming-carbon-neutral/bsci/), FSC, and SGS certifications, which satisfies the supply-chain audit requirements of most international retail procurement programmes.
+Custom paper carrier bags at Huamei follow the same production floor as rigid boxes: 300+ pieces for a custom run, with 7–10 day sample turnaround and 15–20 day production from sample sign-off. Huamei holds [BSCI](https://www.bsigroup.com/en-GB/standards/benefits-of-using-standards/becoming-carbon-neutral/bsci/), FSC, and SGS certifications, which satisfies the supply-chain audit requirements of most international retail procurement programmes.
 
 [Start a brief →](/begin)
 
@@ -100,4 +100,4 @@ Custom paper carrier bags at Huamei follow the same production floor as rigid bo
 - FSC — Forest Stewardship Council, certified paper sourcing, https://fsc.org/en
 - BSCI — Business Social Compliance Initiative, supply-chain audit standard
 - Huamei eighty-paper on-file palette; four factories in Henan, Zhejiang, Sichuan, Guizhou; founded 1992
-- Huamei production discovery, locked 2026-05-04: MOQ 200+; lead times 7–10 day samples, 15–20 day production; BSCI/FSC/SGS certifications
+- Huamei production discovery, locked 2026-05-04: lead times 7–10 day samples, 15–20 day production; BSCI/FSC/SGS certifications

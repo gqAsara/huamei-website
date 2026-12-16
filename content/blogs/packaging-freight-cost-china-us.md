@@ -34,7 +34,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — framework for freight cost and risk allocation in international packaging trade" }
   - { url: "https://www.freightos.com/freight-resources/freight-index/", what: "Freightos Baltic Index — benchmark for container freight rate tracking on major China–US trade lanes, updated weekly" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Transit-grade testing: high 50°C / low -30°C, 24-hour vibration, drop, aging, empty-box compression"

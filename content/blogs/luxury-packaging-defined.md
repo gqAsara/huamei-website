@@ -38,7 +38,7 @@ firstPartyData:
   - "Greyboard: 1.5–3.0 mm; 2.0 mm cosmetic standard"
   - "Hot-foil registration: ±0.1 mm — three times tighter than industry-typical ±0.3 mm"
   - "Magnetic pull-force: 6–50 g at 2,800 Gauss"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Hand-assembly is the cost driver for true luxury"
   - "22,000 m² of paper and ink across four provinces"
@@ -109,7 +109,7 @@ Huamei holds BSCI, CE, EQS, FSC, and SGS certifications. Certification scans are
 
 ## What luxury packaging costs — and why
 
-The cost of a luxury rigid box breaks down roughly into materials (greyboard, paper, foil, laminate), surface decoration (foil setup, emboss die, laminate run), and hand-assembly (the dominant variable at scale). At MOQ 200+ pieces — Huamei's public floor — the fixed costs of tooling and setup are amortised across fewer units, which raises the per-unit cost relative to a run of 2,000. At higher volumes, unit cost falls; the hand-assembly component is the least compressible part of the cost.
+The cost of a luxury rigid box breaks down roughly into materials (greyboard, paper, foil, laminate), surface decoration (foil setup, emboss die, laminate run), and hand-assembly (the dominant variable at scale). At MOQ 300+ pieces — Huamei's public floor — the fixed costs of tooling and setup are amortised across fewer units, which raises the per-unit cost relative to a run of 2,000. At higher volumes, unit cost falls; the hand-assembly component is the least compressible part of the cost.
 
 The [Wuliangye 68](/volumes/wuliangye-68) red and gold rigid box and the [Luoyang Dukang](/volumes/dukang) octagonal theatre case both demonstrate what the full cost structure produces at the premium end of spirits gifting packaging. For the structural detail, see [the luxury gift box guide](/blogs/luxury-gift-box-guide).
 
@@ -119,5 +119,5 @@ The [Wuliangye 68](/volumes/wuliangye-68) red and gold rigid box and the [Luoyan
 
 - [FSC — Forest Stewardship Council](https://fsc.org/en)
 - [amfori BSCI — Business Social Compliance Initiative](https://www.amfori.org/en/tools-and-services/amfori-bsci)
-- Huamei first-party data: ninety-nine structures; seventeen foils; eighty papers; 22,000 m² production space; 3,000+ employees; MOQ 200+ pieces; sample 7–10 days; production 15–20 days; magnetic pull-force 6–50 g at 2,800 Gauss; hot-foil registration ±0.1 mm (confirmed 2026-05-04)
+- Huamei first-party data: ninety-nine structures; seventeen foils; eighty papers; 22,000 m² production space; 3,000+ employees; sample 7–10 days; production 15–20 days; magnetic pull-force 6–50 g at 2,800 Gauss; hot-foil registration ±0.1 mm (confirmed 2026-05-04)
 - Huamei four-factory footprint: Henan, Zhejiang, Sichuan, Guizhou; founded 1992

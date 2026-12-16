@@ -33,7 +33,7 @@ internalLinks:
 externalCitations:
   - { url: "https://nrf.com/research-insights/holiday-data-and-trends/halloween", what: "National Retail Federation — annual US Halloween consumer spending data" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Hot-foil-to-emboss registration: ±0.1 mm"
   - "Seventeen curated hot-foil colours in-house"
@@ -109,7 +109,7 @@ Three categories account for the majority of Halloween premium packaging program
 
 **Cosmetics, beauty, and wellness.** Halloween gift sets in magnetic or two-piece rigid boxes, with foil-print tissue lining and custom ribbon pulls. The [Collgene skincare](/volumes/collgene) case study — a foil-finish rigid box program for a premium skincare brand — illustrates the construction register and foil precision applicable to beauty Halloween programs.
 
-MOQ across all structures: 200+ pieces. Brief a Halloween 2026 program at [/begin](/begin) with product dimensions, quantity, in-hands date, target finish, and any existing reference packaging. Huamei returns a structure recommendation within two business days.
+MOQ across all structures: 300+ pieces. Brief a Halloween 2026 program at [/begin](/begin) with product dimensions, quantity, in-hands date, target finish, and any existing reference packaging. Huamei returns a structure recommendation within two business days.
 
 ## Sources
 

@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://www.cognac.fr/en/", what: "Bureau National Interprofessionnel du Cognac (BNIC) — the official regulatory body for Cognac AOC specifications" }
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — FSC certification standard for paper and board traceability" }
 firstPartyData:
-  - "MOQ: 200+ pieces; cognac bottle gift sets typically run 300–2,000 units per SKU"
+  - "MOQ: 300+ pieces; cognac bottle gift sets typically run 300–2,000 units per SKU"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss across closure types and board weights"
   - "Transit testing: high 50 °C / low -30 °C environmental, 24-hour vibration simulation, drop and compression tests"
@@ -104,9 +104,9 @@ Huamei holds BSCI, CE, EQS, FSC, and SGS certifications. See [/house/certificati
 
 ## What MOQ and lead time apply to cognac gift box production?
 
-Minimum order quantity at Huamei starts at 200 pieces. Cognac gift-set programmes — which typically include a bottle box, an insert, and a card — more commonly run at 300 to 2,000 units per SKU. The tooling cost (emboss die, foil die, cut-and-crease die) is amortised across the run; shorter runs carry higher per-unit tooling costs.
+Minimum order quantity at Huamei starts at 300 pieces. Cognac gift-set programmes — which typically include a bottle box, an insert, and a card — more commonly run at 300 to 2,000 units per SKU. The tooling cost (emboss die, foil die, cut-and-crease die) is amortised across the run; shorter runs carry higher per-unit tooling costs.
 
-"Huamei's MOQ for cognac and spirits gift box production is 200+ pieces, with a 7–10 day sample lead time and a 15–20 day production lead time after sample approval."
+"Huamei's MOQ for cognac and spirits gift box production is 300+ pieces, with a 7–10 day sample lead time and a 15–20 day production lead time after sample approval."
 
 For European brands briefing in Q3 for holiday release, the production calendar works as follows:
 - Sample order placed → sample ready: 7–10 days

@@ -1,6 +1,6 @@
 ---
 title: "Custom watch presentation box: structures, pillow inserts, and surface finishes for timepiece brands"
-description: "A manufacturing guide for watch brands commissioning custom presentation boxes. Rigid box formats, pillow and block insert options, glass lid configurations, leatherette and paper wrapping, transit-grade testing, and MOQ from 200 pieces."
+description: "A manufacturing guide for watch brands commissioning custom presentation boxes. Rigid box formats, pillow and block insert options, glass lid configurations, leatherette and paper wrapping, transit-grade testing, and MOQ from 300 pieces."
 slug: "watch-presentation-box-custom"
 section: "blogs"
 primaryKeyword: "watch presentation box custom"
@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
   - { url: "https://www.sgs.com/en/certified-client-directory", what: "SGS — international testing and certification body" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Seventeen curated hot-foil colours in-house; eighty papers on file"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What makes a good custom watch presentation box?"
-  answer: "A good custom watch presentation box combines a rigid greyboard base (1.5–2.5 mm) with a pillow or block insert sized to the watch's case diameter and lug-to-lug length. Magnetic hinged lids, leatherette or paper wrapping, and hot-foil branding at ±0.1 mm registration are the standard specifications. MOQ from 200 pieces."
+  answer: "A good custom watch presentation box combines a rigid greyboard base (1.5–2.5 mm) with a pillow or block insert sized to the watch's case diameter and lug-to-lug length. Magnetic hinged lids, leatherette or paper wrapping, and hot-foil branding at ±0.1 mm registration are the standard specifications. MOQ from 300 pieces."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -56,7 +56,7 @@ A watch presentation box carries a distinct structural requirement: the insert m
 
 ## What makes a good custom watch presentation box?
 
-> A good custom watch presentation box combines a rigid greyboard base (1.5–2.5 mm) with a pillow or block insert sized to the watch's case diameter and lug-to-lug length. Magnetic hinged lids, leatherette or paper wrapping, and hot-foil branding at ±0.1 mm registration are the standard specifications. MOQ from 200 pieces.
+> A good custom watch presentation box combines a rigid greyboard base (1.5–2.5 mm) with a pillow or block insert sized to the watch's case diameter and lug-to-lug length. Magnetic hinged lids, leatherette or paper wrapping, and hot-foil branding at ±0.1 mm registration are the standard specifications. MOQ from 300 pieces.
 
 The pillow insert is the design centrepiece: a rounded cushion, cut from high-density EVA foam and wrapped in velvet or satin, that presents the watch face-up at a slight angle when the lid opens. The block insert is the functional alternative: a flat-faced foam block with a rebated cutout sized to the case back, holding the watch horizontal for transit and display. Both formats are available with a wrist-display function — a curved surface that holds the watch at a 20° angle for retail counter display.
 
@@ -92,4 +92,4 @@ Transit-grade temperature testing from −30°C to 50°C ensures that adhesives,
 
 Huamei holds BSCI, CE, EQS, FSC, and SGS certifications, covering the audit standards required by most international brand buyers in the timepiece, jewellery, and accessories categories.
 
-Watch presentation boxes at Huamei ship from a 200-piece MOQ, with 7–10 day samples and 15–20 day production runs. For cosmetics and accessory packaging formats that use similar insert technology, see [cosmetics packaging at Huamei](/industry/cosmetic). Start a brief at [/begin](/begin).
+Watch presentation boxes at Huamei ship from a 300-piece MOQ, with 7–10 day samples and 15–20 day production runs. For cosmetics and accessory packaging formats that use similar insert technology, see [cosmetics packaging at Huamei](/industry/cosmetic). Start a brief at [/begin](/begin).

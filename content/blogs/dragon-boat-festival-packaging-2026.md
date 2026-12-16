@@ -32,7 +32,7 @@ externalCitations:
 firstPartyData:
   - "Production lead time: 15–20 days"
   - "Sample lead time: 7–10 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Seventeen curated hot-foil colours in-house"
   - "Hot-foil registration held to ±0.1 mm"
@@ -60,7 +60,7 @@ Dragon Boat Festival (端午节, Duanwu Jie) falls on the fifth day of the fifth
 
 With a 15–20 day production cycle at Huamei and three to seven days for domestic China logistics, the last safe production start for Duanwu 2026 (11 June) was mid-May — which is now past. Brands planning for Duanwu 2027 should lock artwork by mid-April 2027 and start production by early May. The 7–10 day sample cycle should run in March 2027 to allow two rounds of sample approval before production begins. Orders that miss the April lock date will need to accept expedited formats with reduced structure and finish options.
 
-Brands that have not yet ordered for 2026 can still commission a Duanwu-themed box for post-festival corporate gifting or a late-June delivery window, where the festival association remains appropriate through to the end of June. MOQ is 200+ pieces; compressed timelines are possible with artwork submitted in final form.
+Brands that have not yet ordered for 2026 can still commission a Duanwu-themed box for post-festival corporate gifting or a late-June delivery window, where the festival association remains appropriate through to the end of June. MOQ is 300+ pieces; compressed timelines are possible with artwork submitted in final form.
 
 ## What rigid box formats are used for Dragon Boat Festival gift packaging?
 
@@ -88,7 +88,7 @@ A Duanwu gift brief has three elements not always present in a standard rigid bo
 
 **Outer carton specification.** Festival gift sets are often shipped directly to corporate recipients without a secondary outer. The rigid gift box must survive courier handling through the full ISTA-equivalent protocol: 24-hour transit vibration simulation, drop testing, and empty-box compression. Huamei tests all export-grade packaging to high 50 °C / low -30 °C environmental exposure, which also models summer domestic logistics conditions.
 
-**Certification requirements.** For food-adjacent packaging (zongzi sets, tea), [FSC](https://fsc.org/en)-certified greyboard and wrap paper are required by most major retail buyers. FSC chain-of-custody is available at Huamei's standard MOQ of 200+ pieces. BSCI, CE, EQS, and SGS certifications are also on file for international buyers with supply-chain audit requirements.
+**Certification requirements.** For food-adjacent packaging (zongzi sets, tea), [FSC](https://fsc.org/en)-certified greyboard and wrap paper are required by most major retail buyers. FSC chain-of-custody is available at Huamei's standard MOQ of 300+ pieces. BSCI, CE, EQS, and SGS certifications are also on file for international buyers with supply-chain audit requirements.
 
 "Huamei has produced Dragon Boat Festival gift packaging since 1992, covering zongzi sets, baijiu gifting, and tea gift formats across orders for brands in Henan, Zhejiang, Sichuan, and Guizhou."
 
@@ -98,4 +98,4 @@ A Duanwu gift brief has three elements not always present in a standard rigid bo
 
 "Huamei holds seventeen curated hot-foil colours in-house, including warm gold, antique gold, and bronzed gold — the standard foil palette for the green-and-gold Duanwu visual register."
 
-Contact at [/begin](/begin) to start a Duanwu 2027 brief. Sample production runs 7–10 days from artwork lock; production follows at 200+ pieces minimum in 15–20 days. For the seasonal calendar context, see [Mid-Autumn Festival mooncake packaging](/blogs/mid-autumn-festival-packaging-mooncake).
+Contact at [/begin](/begin) to start a Duanwu 2027 brief. Sample production runs 7–10 days from artwork lock; production follows at 300+ pieces minimum in 15–20 days. For the seasonal calendar context, see [Mid-Autumn Festival mooncake packaging](/blogs/mid-autumn-festival-packaging-mooncake).

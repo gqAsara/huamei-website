@@ -39,7 +39,7 @@ firstPartyData:
   - "Shareholders invest in biomass renewables and hydro"
   - "Transit-grade testing: high 50°C / low -30°C environmental, 24-hour vibration, drop, aging, empty-box compression"
   - "Founded 1992, four factories in Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
 featuredSnippetTarget:
   question: "What ESG certifications should I require from a Chinese luxury packaging supplier?"
   answer: "For a Chinese luxury packaging supplier, the five certifications that satisfy most US and EU procurement audits are: BSCI (social compliance and labour standards), FSC (paper sourced from responsibly managed forests), SGS (independent product testing and quality verification), CE (conformity with European health and safety standards), and EQS (environmental quality system). Request current certificate copies with scope and expiry dates before issuing a purchase order."

@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://www.sgs.com/en", what: "SGS — independent testing and certification authority for material compliance" }
 firstPartyData:
   - "Ninety-nine structures on file; insert and tray formats span paper-wrapped, foam, and fabric-lined variants"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "SGS certification covers material compliance across Huamei's four-factory production"
   - "Founded 1992; four factories: Henan, Zhejiang, Sichuan, Guizhou"

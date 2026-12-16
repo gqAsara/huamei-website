@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — defines cost and risk transfer in international packaging shipments" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody certification for sustainable paper sourcing" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -75,7 +75,7 @@ Book-style rigid boxes with magnetic spine and satin lining are the most common 
 
 The [Wuliangye Premium Brew case study](/volumes/wuliangye-clamshell) shows a glass-lined clamshell produced for a spirits limited edition run, illustrating the precision of glass-to-rigid-box insert geometry at scale. For cosmetic limited editions — a branded skincare set or fragrance duo — a lift-off lid tray with full-bleed foil on the lid top is the standard, as it maximises the display surface for the zodiac motif.
 
-"A spirits limited edition in a magnetic-closure book-style rigid box with multi-layer gold foil zodiac motif can be produced at Huamei from 200 pieces, with samples in 7–10 days and production completed in 15–20 days."
+"A spirits limited edition in a magnetic-closure book-style rigid box with multi-layer gold foil zodiac motif can be produced at Huamei from 300 pieces, with samples in 7–10 days and production completed in 15–20 days."
 
 ## How should brands time Lunar New Year limited edition production?
 

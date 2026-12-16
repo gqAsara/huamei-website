@@ -97,4 +97,4 @@ Buyers commissioning export luxury packaging should specify: the target transit 
 
 For Huamei production runs with documented transit qualification requirements, the testing programme is confirmed at the sample brief stage and the results are included in the production documentation. [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) quality management documentation supports each qualification.
 
-Brief a programme with specific transit requirements at [/begin](/begin). Huamei returns a sample schedule and confirms the testing programme within two working days. Production runs from 200+ pieces; samples in 7–10 days.
+Brief a programme with specific transit requirements at [/begin](/begin). Huamei returns a sample schedule and confirms the testing programme within two working days. Production runs from 300+ pieces; samples in 7–10 days.

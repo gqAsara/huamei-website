@@ -92,7 +92,7 @@ For a standard rigid box lid panel (approximately 300 × 200 mm):
 - Each additional die at the same panel size adds a proportional cost
 - Die lead time: typically included within the 7–10 day sample lead time for standard-complexity designs
 
-The die cost makes two-color foil viable at runs of 300 pieces and above, where the per-unit die amortisation becomes negligible. For quantities below 200 pieces — Huamei's MOQ floor — multi-color foil is better simulated by a single die that combines both colour zones through a contrast trick: matte and gloss foil tones from the same metallic family, applied in a single pass using a split-zone die.
+The die cost makes two-color foil viable at runs of 300 pieces and above, where the per-unit die amortisation becomes negligible. For quantities below 300 pieces — Huamei's MOQ floor — multi-color foil is better simulated by a single die that combines both colour zones through a contrast trick: matte and gloss foil tones from the same metallic family, applied in a single pass using a split-zone die.
 
 ## When does multi-color foil outperform four-color print?
 

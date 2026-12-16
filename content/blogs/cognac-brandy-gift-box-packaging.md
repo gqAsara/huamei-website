@@ -1,6 +1,6 @@
 ---
 title: "Cognac and brandy gift box packaging: bottle formats, structure options, and surface treatment"
-description: "Custom gift box packaging for cognac and brandy: single-bottle and multi-piece rigid formats, hot-foil on dark grounds, MOQ 200+. FSC and BSCI certified."
+description: "Custom gift box packaging for cognac and brandy: single-bottle and multi-piece rigid formats, hot-foil on dark grounds, MOQ 300+. FSC and BSCI certified."
 slug: "cognac-brandy-gift-box-packaging"
 section: "blogs"
 primaryKeyword: "cognac gift box packaging"
@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; chain-of-custody certification available for paper and board in cognac gift packaging targeting European retail" }
 firstPartyData:
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Seventeen curated hot-foil colours in-house"
   - "Hot-foil registration held to ±0.1 mm"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -90,11 +90,11 @@ A die-cut card cradle — two or three card panels die-cut and interlocked to cr
 
 For cognac gift packaging targeting European retail under current sustainability audit expectations, the card cradle is the most defensible choice — it contributes to the overall recyclability of the pack. For gifting sets where the interior contains multiple items at different heights, an EVA insert is more practical because it can be specified per compartment.
 
-The [Wuliangye case study](/volumes/wuliangye-68) demonstrates a tall-format spirits box with registered foil decoration and a structural card interior at a production MOQ consistent with a 200-piece floor — the reference for programmes where the bottle geometry and foil specification are close to the cognac category.
+The [Wuliangye case study](/volumes/wuliangye-68) demonstrates a tall-format spirits box with registered foil decoration and a structural card interior at a production MOQ consistent with a 300-piece floor — the reference for programmes where the bottle geometry and foil specification are close to the cognac category.
 
 ## Timelines, MOQ, and certifications for EU-bound programmes
 
-Cognac gift box production at Huamei runs to the same schedule as all rigid construction: samples in 7–10 days from a locked artwork file, production in 15–20 days. MOQ is 200+ pieces. Huamei holds BSCI, [FSC](/house/certifications), SGS, CE, and EQS — the certification profile required for European retail channel procurement audits. All tall-format bottle boxes ship FOB from Huamei's Henan press floor unless a specific factory allocation is requested. The inquiry to landed-cost quote runs 1–2 business days from a brief naming the bottle dimensions, SKU count, and target ship date.
+Cognac gift box production at Huamei runs to the same schedule as all rigid construction: samples in 7–10 days from a locked artwork file, production in 15–20 days. MOQ is 300+ pieces. Huamei holds BSCI, [FSC](/house/certifications), SGS, CE, and EQS — the certification profile required for European retail channel procurement audits. All tall-format bottle boxes ship FOB from Huamei's Henan press floor unless a specific factory allocation is requested. The inquiry to landed-cost quote runs 1–2 business days from a brief naming the bottle dimensions, SKU count, and target ship date.
 
 See [/industry/spirits](/industry/spirits) for the full spirits packaging programme overview.
 
@@ -104,4 +104,4 @@ See [/industry/spirits](/industry/spirits) for the full spirits packaging progra
 
 - BNIC — Bureau National Interprofessionnel du Cognac, https://www.bnic.fr/en/
 - FSC Chain-of-Custody standard, https://fsc.org/en
-- Huamei production facts: 99 structures, 17 foils, 4 factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992, MOQ 200+, sample 7–10 days, production 15–20 days, magnetic pull-force 6–50 g at 2,800 Gauss, hot-foil registration ±0.1 mm, certifications BSCI/CE/EQS/FSC/SGS
+- Huamei production facts: 99 structures, 17 foils, 4 factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992, MOQ 300+, sample 7–10 days, production 15–20 days, magnetic pull-force 6–50 g at 2,800 Gauss, hot-foil registration ±0.1 mm, certifications BSCI/CE/EQS/FSC/SGS

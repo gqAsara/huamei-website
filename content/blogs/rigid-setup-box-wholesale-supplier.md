@@ -1,6 +1,6 @@
 ---
 title: "Rigid setup box wholesale supplier: how to evaluate, certify, and commission at scale"
-description: "A wholesale buyer's guide to evaluating rigid setup box suppliers — greyboard construction, international certifications (BSCI, FSC, SGS), transit-grade testing, and what to expect at 200+ MOQ from a Chinese manufacturer."
+description: "A wholesale buyer's guide to evaluating rigid setup box suppliers — greyboard construction, international certifications (BSCI, FSC, SGS), transit-grade testing, and what to expect when ordering 300 pieces from Huamei."
 slug: "rigid-setup-box-wholesale-supplier"
 section: "blogs"
 primaryKeyword: "rigid setup box wholesale supplier"
@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
   - { url: "https://www.sgs.com/en", what: "SGS — international testing, inspection, and certification" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -61,7 +61,7 @@ For brands moving from small-batch sampling to wholesale volume, the supplier ev
 
 A rigid setup box is a permanently constructed structure: a greyboard core (typically 1.5–3.0 mm) wrapped in paper, foil, or fabric, with a separate lid and base. Unlike folding cartons, which ship flat and are assembled at the brand, rigid setup boxes arrive complete. This construction gives them the weight, tactile quality, and re-use potential that justify the higher per-unit cost in luxury categories.
 
-Wholesale means minimum order quantities from 200 pieces per SKU upward, with production in batches sized for distribution-centre intake rather than DTC sampling. At that volume, the variables that matter most are dimensional consistency (so the lid fits the base across all 5,000 units, not just the first hundred), surface finish stability (so the soft-touch lamination does not show roller marks at the tail end of the print run), and documentation (so the batch arrives with an FSC transaction certificate and BSCI audit reference ready for the procurement portal).
+Wholesale production runs are sized for distribution-centre intake. Huamei’s minimum order is 300 pieces. At that volume, the variables that matter most are dimensional consistency (so the lid fits the base across all 5,000 units, not just the first hundred), surface finish stability (so the soft-touch lamination does not show roller marks at the tail end of the print run), and documentation (so the batch arrives with an FSC transaction certificate and BSCI audit reference ready for the procurement portal).
 
 ## What certifications should a rigid setup box wholesale supplier hold?
 
@@ -91,7 +91,7 @@ Wholesale sampling at a rigid setup box factory runs in two stages: a physical p
 
 At Huamei, physical samples run 7–10 days from a confirmed brief. This covers the board-cutting, greyboard wrap, and assembly of 3–5 sample units for dimensional sign-off. Decorated samples run as part of the same window if the artwork files are supplied with the brief; if artwork is supplied after the blank is approved, add 5–7 days for the print and lamination stages.
 
-Production lead time from approved sample to completed batch is 15–20 days at 200+ pieces. For wholesale volumes above 10,000 units, the production timeline extends by 5–10 days depending on print complexity. MOQ is 200+ pieces per SKU; there is no upper volume ceiling — Huamei's 22,000 m² of production capacity across four provinces handles concurrent runs across categories.
+Production lead time from approved sample to completed batch is 15–20 days at 300+ pieces. For wholesale volumes above 10,000 units, the production timeline extends by 5–10 days depending on print complexity. MOQ is 300 pieces. Confirm the quantity for each design — Huamei's 22,000 m² of production capacity across four provinces handles concurrent runs across categories.
 
 ## How does ESG factor into wholesale supplier selection?
 
@@ -103,4 +103,4 @@ Huamei's factories run on more than 80% green energy, primarily solar, across th
 
 The combination of BSCI social compliance, FSC material chain-of-custody, SGS quality certification, and >80% solar energy addresses the majority of supplier questionnaire items from major US and EU wholesale buyers in cosmetic, gifting, and spirits categories.
 
-For a worked example of wholesale rigid box production for a cosmetic brand, see the [Collgene case study](/volumes/collgene). To start a wholesale brief, use [/begin](/begin). MOQ is 200+ pieces; sample lead time is 7–10 days.
+For a worked example of wholesale rigid box production for a cosmetic brand, see the [Collgene case study](/volumes/collgene). To start a wholesale brief, use [/begin](/begin). MOQ is 300+ pieces; sample lead time is 7–10 days.

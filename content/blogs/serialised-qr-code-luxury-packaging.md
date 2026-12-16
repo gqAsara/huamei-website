@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://www.iso.org/standard/62021.html", what: "ISO/IEC 18004:2015 — QR code specification standard, defines module size, error correction levels, and quiet zone requirements" }
 firstPartyData:
   - "Huamei holds digital print capability for variable data runs alongside standard offset production"
-  - "MOQ 200+ pieces; sample lead time 7–10 days; production 15–20 days"
+  - "MOQ 300+ pieces; sample lead time 7–10 days; production 15–20 days"
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
   - "BSCI, CE, EQS, FSC, SGS certifications on file"
 featuredSnippetTarget:

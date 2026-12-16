@@ -33,7 +33,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.crt.org.mx/", what: "Consejo Regulador del Tequila — the regulatory body that governs tequila appellation and production" }
 firstPartyData:
-  - "MOQ floor 200+ pieces"
+  - "MOQ floor 300+ pieces"
   - "Sample turnaround 7–10 days; production 15–20 days"
   - "Greyboard range: 1.5–3.0 mm; 2.0 mm is cosmetic industry standard"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -102,7 +102,7 @@ That number assumes the brief is complete on arrival: outer dimensions, bottle p
 
 "A tequila or mezcal gift box run from approved brief to sealed crate takes 7–10 days for a sample and 15–20 days for production — roughly 4–5 weeks from green light to shipping crate."
 
-The minimum order is 200 pieces. For limited-edition agave releases — single-batch mezcals, vintage añejo sets, brand-anniversary editions — 200 pieces is a commercially viable run without excess inventory risk.
+Huamei’s minimum order is 300 pieces. For a limited-edition agave release, compare the number of bottles available with the number of boxes you need, including reserves.
 
 We test all spirits export packaging for international freight: high 50 °C / low −30 °C temperature extremes (simulating container transit and cold-chain storage), 24-hour transit vibration, drop, and empty-box compression. A tequila gift set heading from our Henan factory to a US retailer travels roughly 12,000 km by sea and 1,000 km by road; the box has to arrive in the same condition it left.
 

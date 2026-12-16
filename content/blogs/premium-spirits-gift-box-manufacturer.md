@@ -1,6 +1,6 @@
 ---
 title: "Premium spirits gift box manufacturer: what to evaluate, how to brief, what Huamei delivers"
-description: "A buyer's guide for spirits brands sourcing a premium gift box manufacturer — construction quality signals, foil and emboss specs for spirits packaging, the Huamei client roster, and how to brief a production run at MOQ 200+."
+description: "A buyer's guide for spirits brands sourcing a premium gift box manufacturer — construction quality signals, foil and emboss specs for spirits packaging, the Huamei client roster, and how to brief a production run at MOQ 300+."
 slug: "premium-spirits-gift-box-manufacturer"
 section: "blogs"
 primaryKeyword: "premium spirits gift box manufacturer"
@@ -35,7 +35,7 @@ firstPartyData:
   - "Magnetic pull-force: 20–50 g at 2,800 Gauss for spirits presentation"
   - "Foil palette: seventeen curated colours, in-house"
   - "Hot-foil registration: ±0.1 mm"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Transit testing: high 50°C / low −30°C, 24-hour vibration, drop, aging"
@@ -44,7 +44,7 @@ firstPartyData:
   - "Four factories: Henan, Zhejiang, Sichuan, Guizhou. Founded 1992."
 featuredSnippetTarget:
   question: "What should a premium spirits gift box manufacturer deliver?"
-  answer: "A premium spirits gift box manufacturer should deliver rigid boxes built on 2.5–3.0 mm greyboard, with hot-foil registration held to ±0.1 mm, magnetic closures calibrated to 20–50 g pull-force, and transit testing at high 50°C / low −30°C. Lead time should be 7–10 days for samples and 15–20 days for production at 200+ MOQ."
+  answer: "A premium spirits gift box manufacturer should deliver rigid boxes built on 2.5–3.0 mm greyboard, with hot-foil registration held to ±0.1 mm, magnetic closures calibrated to 20–50 g pull-force, and transit testing at high 50°C / low −30°C. Lead time should be 7–10 days for samples and 15–20 days for production at 300+ MOQ."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -60,7 +60,7 @@ A spirits gift box carries a harder set of requirements than most luxury packagi
 
 ## What should a premium spirits gift box manufacturer deliver?
 
-> A premium spirits gift box manufacturer should deliver rigid boxes built on 2.5–3.0 mm greyboard, with hot-foil registration held to ±0.1 mm, magnetic closures calibrated to 20–50 g pull-force, and transit testing at high 50°C / low −30°C. Lead time should be 7–10 days for samples and 15–20 days for production at 200+ MOQ.
+> A premium spirits gift box manufacturer should deliver rigid boxes built on 2.5–3.0 mm greyboard, with hot-foil registration held to ±0.1 mm, magnetic closures calibrated to 20–50 g pull-force, and transit testing at high 50°C / low −30°C. Lead time should be 7–10 days for samples and 15–20 days for production at 300+ MOQ.
 
 These four requirements — board weight, foil registration, closure pull-force, and transit testing — are the minimum quality floor for a spirits gift box that performs at retail and in transit. A manufacturer that cannot confirm all four is not operating at the premium tier. The board weight matters because spirits bottles are dense: a 2.0 mm greyboard structure that works for a 150 g cosmetic set will deform under a 1,000 g glass bottle after 15 days in transit. The registration matters because the spirits category is visually exacting — misaligned foil on a premium baijiu box is visible at two metres and disqualifying at retail.
 
@@ -105,7 +105,7 @@ A spirits gift box brief requires: bottle dimensions (height, maximum diameter, 
 
 The bottle dimensions drive every other specification: the interior box dimensions are set from the bottle footprint plus the insert clearance, the greyboard weight is set from the bottle weight, and the magnetic pull-force is set from the closure panel area at that board weight. A brief that provides accurate bottle dimensions and a Pantone reference for the exterior print produces a sample that requires minimal revision.
 
-"Huamei produces custom spirits gift boxes at MOQ 200+ pieces, with sample lead time 7–10 days and production 15–20 days."
+"Huamei produces custom spirits gift boxes at MOQ 300+ pieces, with sample lead time 7–10 days and production 15–20 days."
 
 Transit testing for spirits export packaging at Huamei covers high 50°C / low −30°C temperature range, 24-hour vibration simulation (covering ocean and overland freight), drop test, aging test, and empty-box compression. Spirits gift boxes destined for export markets are built and tested to the same protocol as Huamei's full export programme. Certifications on file: BSCI, CE, EQS, [FSC](https://fsc.org/en), SGS. Huamei factories run on more than 80% green energy, primarily solar, across four provinces. For spirits brands with EU or US ESG disclosure requirements, these figures are available in supplier documentation.
 
@@ -114,5 +114,5 @@ Transit testing for spirits export packaging at Huamei covers high 50°C / low �
 ## Sources
 
 - IWSR Drinks Market Analysis — https://www.iwsr.com/
-- Huamei first-party data: spirits client roster, greyboard range (2.5–3.0 mm spirits), pull-force range (6–50 g at 2,800 Gauss), foil registration (±0.1 mm), MOQ 200+, lead times, transit test thresholds, four factories, founded 1992
+- Huamei first-party data: spirits client roster, greyboard range (2.5–3.0 mm spirits), pull-force range (6–50 g at 2,800 Gauss), foil registration (±0.1 mm), MOQ 300+, lead times, transit test thresholds, four factories, founded 1992
 - Huamei international-positioning document, confirmed 2026-05-13 (solar share, transit tests, certifications)

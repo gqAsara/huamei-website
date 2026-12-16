@@ -34,7 +34,7 @@ externalCitations:
   - { url: "https://www.amfori.org/content/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit framework referenced for factory certification" }
 firstPartyData:
   - "Transit testing at Huamei: high 50 °C / low -30 °C environmental, 24-hour vibration simulation, drop and compression tests"
-  - "MOQ: 200+ pieces; insert tooling is cut once and reused across production runs"
+  - "MOQ: 300+ pieces; insert tooling is cut once and reused across production runs"
   - "Moulded pulp from FSC-certified fibre sources available on request"
   - "EVA foam density range: 30–90 kg/m³ for rigid box interior applications"
 featuredSnippetTarget:
@@ -103,8 +103,8 @@ Full transit testing specifications are documented at [transit-grade testing for
 
 ## What MOQ and lead time apply to each insert type?
 
-Both insert types are available from Huamei's 200+ piece MOQ floor. Tooling — the thermoforming die for EVA or the wet-press die for moulded pulp — is a one-time cost per shape and is re-used across all subsequent production runs of the same design.
+Both insert types are available from Huamei's 300+ piece MOQ floor. Tooling — the thermoforming die for EVA or the wet-press die for moulded pulp — is a one-time cost per shape and is re-used across all subsequent production runs of the same design.
 
-"At Huamei, both EVA foam and moulded-pulp inserts run from a 200+ piece MOQ with a 7–10 day sample lead time and 15–20 day production lead time — the same schedule as the outer rigid box."
+"At Huamei, both EVA foam and moulded-pulp inserts run from a 300+ piece MOQ with a 7–10 day sample lead time and 15–20 day production lead time — the same schedule as the outer rigid box."
 
 For the complete interior specification guide, see [box inserts for luxury packaging](/blogs/box-inserts-luxury-packaging) or start a project at [/begin](/begin).

@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — the definitive framework for cost and risk allocation in international trade, published by the International Chamber of Commerce" }
   - { url: "https://www.wcoomd.org/", what: "World Customs Organization — reference for customs valuation and duty determination in packaging imports" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"

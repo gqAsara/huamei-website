@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard for paper sourcing" }
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
@@ -60,7 +60,7 @@ Tea packaging occupies an unusual position in luxury packaging: the product insi
 
 > The three most common structures for premium tea gift boxes are: the sleeve-and-tray (a sliding tray inside a printed sleeve, suited to sachets and single-serve packets), the drawer box (a hand-pulled interior within a rigid outer shell, suited to loose-leaf tins or pouch sets), and the magnetic-flap rigid box (a hinged lid secured by embedded magnets, suited to collector tins and multi-SKU gift sets).
 
-Each structure has a different cost profile. At Huamei's 200-piece MOQ floor, the sleeve-and-tray is the most accessible entry point: no magnets, no additional die for a recessed lid, low tooling cost. The drawer box steps up in cost because the ribbon pull and the slide mechanism require more hand-assembly time per unit — hand-assembly is the primary cost driver in true luxury packaging, not materials. The magnetic-flap rigid box adds the cost of embedded neodymium magnets (pull-force calibrated between 6 and 50 grams at 2,800 Gauss, depending on lid weight and usage frequency) and the deeper structural work of a full-wrap [rigid box](/craft/rigid) construction.
+Each structure has a different cost profile. At Huamei's 300-piece MOQ floor, the sleeve-and-tray is the most accessible entry point: no magnets, no additional die for a recessed lid, low tooling cost. The drawer box steps up in cost because the ribbon pull and the slide mechanism require more hand-assembly time per unit — hand-assembly is the primary cost driver in true luxury packaging, not materials. The magnetic-flap rigid box adds the cost of embedded neodymium magnets (pull-force calibrated between 6 and 50 grams at 2,800 Gauss, depending on lid weight and usage frequency) and the deeper structural work of a full-wrap [rigid box](/craft/rigid) construction.
 
 ## How does surface decoration work on tea packaging?
 

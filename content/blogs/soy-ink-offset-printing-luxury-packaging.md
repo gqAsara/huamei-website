@@ -36,7 +36,7 @@ firstPartyData:
   - "Soy-blend inks on file for select runs"
   - ">80% of Huamei factory energy from solar generation"
   - "Certifications on file: BSCI, CE, EQS, FSC, SGS"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"

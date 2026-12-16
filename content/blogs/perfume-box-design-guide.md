@@ -32,7 +32,7 @@ externalCitations:
 firstPartyData:
   - "Ninety-nine structures on file at Huamei across four factories"
   - "Seventeen curated foil colours in-house, applied across fragrance and cosmetic packaging briefs"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production runs"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
 featuredSnippetTarget:
@@ -93,7 +93,7 @@ The insert is the interior structure that holds the bottle in position when the 
 
 ## Starting a perfume box brief
 
-The minimum information that allows a structural drawing to proceed: exterior dimensions or bottle dimensions (height × diameter × shoulder width), closure type (lid-and-base or magnetic), paper finish preference, and order quantity. A brief with a reference bottle and a clear surface finish direction can typically move from structural drawing to sample within the 7–10 day sample window, then to production in 15–20 days from sample approval. Huamei's public MOQ floor is 200 pieces.
+The minimum information that allows a structural drawing to proceed: exterior dimensions or bottle dimensions (height × diameter × shoulder width), closure type (lid-and-base or magnetic), paper finish preference, and order quantity. A brief with a reference bottle and a clear surface finish direction can typically move from structural drawing to sample within the 7–10 day sample window, then to production in 15–20 days from sample approval. Huamei's public MOQ floor is 300 pieces.
 
 [Start a brief →](/begin)
 
