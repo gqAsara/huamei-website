@@ -15,7 +15,7 @@ function revision(files){
  return hash.digest('hex').slice(0,12);
 }
 const navyRevision=revision(Array.from({length:5},(_,n)=>['','-sm'].map(size=>`collection/navy-${n}${size}.webp`)).flat());
-const cssRevision=revision(['collection.css']),jsRevision=revision(['collection.js']);
+const cssRevision=revision(['collection.css']),jsRevision=revision(['collection.js']),studioRevision=revision(['studio.js']);
 const context = createContext({window:{navyRevision},location:{origin:''},URLSearchParams});
 for (const file of ['licensed-catalog.js','collection.js','studio.js']) {
   runInContext(read(file), context, {filename:file});
@@ -35,6 +35,7 @@ function shell(template,body){
   let page=template
    .replace(/\n  <link rel="preload" as="image" href="\/catalogue\/collection\/navy-0\.webp[^>]*>/g,'')
    .replace(/href="\/catalogue\/collection\.css[^"]*"/,`href="/catalogue/collection.css?v=${cssRevision}"`)
+   .replace(/src="\/catalogue\/studio\.js[^"]*"/,`src="/catalogue/studio.js?v=${studioRevision}"`)
    .replace(/<script defer src="\/catalogue\/collection\.js[^>]*>/,`<script defer src="/catalogue/collection.js?v=${jsRevision}" data-navy-revision="${navyRevision}">`);
   page=replaceSection(page,/(<nav class="desktop-nav"[^>]*>)[\s\S]*?(<\/nav>)/,nav);
   page=replaceSection(page,/(<nav id="mobile-nav"[^>]*>)[\s\S]*?(<\/nav>)/,nav);

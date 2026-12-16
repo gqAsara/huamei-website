@@ -15,6 +15,12 @@ const nextConfig: NextConfig = {
     return [
       // Enforce no trailing slash on every URL.
       { source: "/:path+/", destination: "/:path+", permanent: true },
+      // Older film links and cached players should follow the current release.
+      { source: "/video/huamei-v5/:file", destination: "/video/huamei-v6/:file", permanent: false },
+      { source: "/video/huamei-film-en.mp4", destination: "/video/huamei-v6/film-en.mp4", permanent: false },
+      { source: "/video/huamei-film-cover.jpg", destination: "/video/huamei-v6/cover.jpg", permanent: false },
+      { source: "/video/huamei-film-en.vtt", destination: "/video/huamei-v6/film-en.vtt", permanent: false },
+      { source: "/video/huamei-film-zh.vtt", destination: "/video/huamei-v6/film-zh.vtt", permanent: false },
       // Historical article aliases. Keep each reference's own gallery and query string.
       { source: "/volumes/deepure", destination: "/volumes/heritage-tea", permanent: true },
       { source: "/volumes/hetao-wang", destination: "/volumes/hetaowang", permanent: true },

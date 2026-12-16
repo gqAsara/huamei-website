@@ -96,8 +96,8 @@ let disposeFilm;
 function setupFilm(){
  const video=main.querySelector('#film');
  const link=main.querySelector('.film-link');
- const playlist='/video/huamei-v5/film.m3u8';
- const fallback='/video/huamei-film-en.mp4';
+ const playlist='/video/huamei-v6/film.m3u8';
+ const fallback='/video/huamei-v6/film-en.mp4';
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const automatic=!reduced&&!navigator.connection?.saveData;
  let player,preload,visibility;
@@ -217,10 +217,10 @@ function homeGallery(){
 function home(){
  return `${studioCollection.opening(slideIndex)}
  <section class="wrap block"><div class="visit-feature">
-   <video id="film" controls muted playsinline loop preload="none" width="1920" height="1080" poster="/video/huamei-film-cover.jpg" aria-label="Huamei company film">
-    <track kind="captions" srclang="en" label="English" src="/video/huamei-film-en.vtt">
-    <track kind="subtitles" srclang="zh" label="中文" src="/video/huamei-film-zh.vtt">
-    <a href="/video/huamei-film-en.mp4">Watch the Huamei film</a>
+   <video id="film" controls muted playsinline loop preload="none" width="1920" height="1080" poster="/video/huamei-v6/cover.jpg" aria-label="Huamei company film">
+    <track kind="captions" srclang="en" label="English" src="/video/huamei-v6/film-en.vtt">
+    <track kind="subtitles" srclang="zh-Hans" label="中文" src="/video/huamei-v6/film-zh.vtt">
+    <a href="/video/huamei-v6/film-en.mp4">Watch the Huamei film</a>
    </video>
    <div><span class="kicker tint">At Huamei</span><h2>Meet the people behind your pack.</h2><p>From the sample room to the press floor, see where Huamei develops and produces paper packaging.</p><a class="under" href="#factory">Visit the factory →</a></div>
   </div></section>
