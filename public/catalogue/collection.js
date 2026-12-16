@@ -190,7 +190,7 @@ const studioCollection = (() => {
    <h1>Custom paper<br><em>packaging.</em></h1>
    <p>We design and make boxes, paper bags and inserts for retail, gifting and delivery. Start with a product or a sample you like.</p>
    <div class="actions"><a class="btn primary" href="#quote?source=hero">Request a quote ${arrow}</a>${link('Explore packaging →','#packaging')}
-    <a class="film-link" href="#film" aria-label="Watch the Huamei film, 1 minute 36 seconds"><span class="film-play" aria-hidden="true"></span>Watch the film <time datetime="PT1M36S">01:36</time></a>
+    <a class="film-link" href="#film" aria-label="Watch the Huamei film, 1 minute 38 seconds"><span class="film-play" aria-hidden="true"></span>Watch the film <time datetime="PT1M38S">01:38</time></a>
    </div></div><figure class="hero-feature" id="feature" aria-live="polite">${slide(index)}</figure></section></div>
    <section class="wrap hm-section" id="hm-selection">
     ${sectionTitle('Packaging formats','Three gift box styles.',link('Compare all formats →','#packaging'))}
@@ -228,7 +228,7 @@ const studioCollection = (() => {
    </article>
    <article data-channel="company">
     <div class="hm-channel"><h2><a href="/company-updates">Company updates</a></h2>${link('All updates →','/company-updates')}</div>
-    <span class="hm-film-duration">Company film &nbsp; · &nbsp; 01:36</span>
+    <span class="hm-film-duration">Company film &nbsp; · &nbsp; 01:38</span>
     <h3><a href="#film">A visit to the Huamei factory</a></h3>
     <p>Follow a pack from the sample room to the press floor and meet the people who make it.</p>
     ${link('Watch the film →','#film')}

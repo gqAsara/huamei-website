@@ -42,10 +42,10 @@ export default async function CompanyUpdatesPage() {
       ))}
       <section className="company-film">
         <CatalogueLink href="/#film" aria-label="Watch the Huamei company film">
-          <Image unoptimized loading={updates.length ? "lazy" : "eager"} src="/video/huamei-film-cover.jpg" width={1280} height={720} alt="Huamei factory" />
+          <Image unoptimized loading={updates.length ? "lazy" : "eager"} src="/video/huamei-v6/cover.jpg" width={1920} height={1080} alt="Huamei factory" />
         </CatalogueLink>
         <div>
-          <span>Company film · 01:36</span>
+          <span>Company film · 01:38</span>
           <h2>Inside Huamei</h2>
           <p>From the sample room to the press floor, see where Huamei develops and produces paper packaging.</p>
           <CatalogueLink className="buyer-action" href="/#film">Watch the film →</CatalogueLink>
