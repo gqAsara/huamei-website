@@ -53,9 +53,9 @@ const studioCollection = (() => {
   mint: ['Mint and blush mailer','mailer','fashion','Two-colour board','offset',
    'Wide wings tuck inside the pink walls as the mint lid closes. The folded front edge gives the lid a continuous strip of colour.',
    'Folded product size, filled weight and inside colour','Load the mailer, close the wings and check for rubbing along the coloured folds.','Lid crease','Folded corner'],
-  navy: ['Navy presentation sleeve','carton','lifestyle','Die cut & deboss','deboss',
-   'A curved cut lifts away from the sleeve to reveal a metallic layer. A recessed mark sits low on the textured stock.',
-   'Contents, opening direction and artwork position','Check the cut for tearing and the recessed mark for legibility under side light.','Recessed mark','Cutaway detail'],
+  navy: ['Navy presentation sleeve','carton','lifestyle','Die cut & blind deboss','deboss',
+   'A curved flap lifts to reveal a pen nib against a gold panel. Debossed lines trace the barrel on the navy paper.',
+   'Contents, opening direction and artwork position','Lift the flap and check the cut edge for tears. Under side light, check that the barrel lines meet the nib.','Paper grain and scored lines','Debossed pen barrel'],
   chalet: ['House-shaped gift drawers','drawer','food','Divided drawers & pulls','hot-foil',
    'A pitched roof sits above several pull-out trays. The smaller compartments can hold individually wrapped sweets or gifts of different sizes.',
    'Wrapped piece sizes, total count and preferred assortment','Fill each drawer with the intended wrapped pieces and slide it past the tray above.','Decorative roof panel','Drawer knob and thumb cut'],
@@ -153,10 +153,14 @@ const studioCollection = (() => {
  };
  const byFormat={rigid:'tide',collapsible:'fold',drawer:'olive',carton:'botanical',bag:'ribbon',mailer:'marble',inserts:'cell'};
  const byIndustry={beauty:'clay',jewellery:'olive',fashion:'forest',drinks:'cradle',food:'linen',lifestyle:'winter'};
- const path=(id,n=0,small=false)=>`/catalogue/collection/${id}-${n}${small?'-sm':''}.webp`;
+ const navyRevision=typeof document==='undefined'?window.navyRevision:document.currentScript?.dataset.navyRevision;
+ const path=(id,n=0,small=false)=>`/catalogue/collection/${id}-${n}${small?'-sm':''}.webp${id==='navy'&&navyRevision?'?v='+navyRevision:''}`;
+ const responsive=(id,n=0)=>({
+  src:path(id,n),srcset:`${path(id,n,true)} ${n?440:660}w, ${path(id,n)} 1254w`,sizes:'(max-width: 760px) 100vw, 54vw'
+ });
  function photo(id,n=0,large=false,priority=false){
-  const a=items[id];
-  return `<img alt="${h(a.name+' · '+a.views[n])}" width="1254" height="1254" src="${path(id,n,!large)}" ${large?`srcset="${path(id,n,true)} ${n?440:660}w, ${path(id,n)} 1254w" sizes="(max-width: 760px) 100vw, 54vw"`:''} ${priority?'fetchpriority="high"':'loading="lazy"'} decoding="async">`;
+  const a=items[id],source=responsive(id,n);
+  return `<img alt="${h(a.name+' · '+a.views[n])}" width="1254" height="1254" src="${large?source.src:path(id,n,true)}" ${large?`srcset="${source.srcset}" sizes="${source.sizes}"`:''} ${priority?'fetchpriority="high"':'loading="lazy"'} decoding="async">`;
  }
  const eyebrow=t=>`<span class="hm-label">${t}</span>`;
  const arrow='<span aria-hidden="true">↗</span>';
@@ -176,9 +180,9 @@ const studioCollection = (() => {
  const formatNotes={rigid:'Lift-off lids and wrapped board',drawer:'Sliding trays and ribbon pulls',collapsible:'Flat storage, rigid walls',carton:'Printed panels and locking flaps',bag:'Paper, gussets and handles',mailer:'Board strength and transit fit',inserts:'Recesses shaped to the product'};
  const formatList=()=>Object.entries(byFormat).map(([f,id])=>tile(id,formats[f].name,formatNotes[f],'#packaging/'+f)).join('');
  const industryList=()=>Object.entries(byIndustry).map(([s,id])=>tile(id,industries[s].name,industries[s].options.join(' · '),'#industry/'+s)).join('');
- function application(id,title,alt){
-  const r=byId.get(id);
-  return `<a href="${h(refUrl(r))}" class="hm-tile"><div>${img(r.photo,alt)}</div><h3>${h(title)} ${arrow}</h3><p>Industry reference · ${h(r.author)}</p></a>`
+ function formatExample(id,copy,alt){
+  const r=byId.get(photoEdit.formats[id]);
+  return `<a class="pack-tile" href="#packaging/${id}"><div>${img(r.photo,alt||r.title)}</div><h3>${h(formats[id].name)}${arrow}</h3><p>${h(copy)}</p></a>`
  }
  function opening(index){
   return `<div class="wrap"><section class="hero">
@@ -189,11 +193,11 @@ const studioCollection = (() => {
     <a class="film-link" href="#film" aria-label="Watch the Huamei film, 1 minute 36 seconds"><span class="film-play" aria-hidden="true"></span>Watch the film <time datetime="PT1M36S">01:36</time></a>
    </div></div><figure class="hero-feature" id="feature" aria-live="polite">${slide(index)}</figure></section></div>
    <section class="wrap hm-section" id="hm-selection">
-    ${sectionTitle('Packaging in use','From counter to doorstep.',link('Explore our work →','/work'))}
-    <div class="hm-grid hm-three">
-     ${application('px-6969967','At the counter','A shop assistant passing a kraft paper bag to a customer')}
-     ${tile('amber','A fitted fragrance box','Huamei · Paper-wrapped rigid box',null,2)}
-     ${application('px-6958425','Opening a mailer','Hands opening a corrugated mailer with a glass bottle in paper cushioning')}
+    ${sectionTitle('Packaging formats','Three gift box styles.',link('Compare all formats →','#packaging'))}
+    <div class="pack-tiles">
+     ${formatExample('rigid','A fitted tray keeps the jars apart.','An open gift box with four jars in a fitted tray and a gold ribbon')}
+     ${formatExample('collapsible','Flat for storage, with a hinged lid.','Sage green folding gift boxes with a matching paper bag')}
+     ${formatExample('drawer','A sliding tray for jewellery and small gifts.','Pink jewellery drawer box with a red sleeve')}
     </div>
    </section>`
  }
@@ -265,7 +269,7 @@ const studioCollection = (() => {
    <div class="hm-formats">${Object.entries(byFormat).map(([f,id])=>`<a href="#packaging/${f}">${photo(id)}<span>${formats[f].name}</span>${arrow}</a>`).join('')}<a class="hm-extra" href="#finishes">Materials & finishes ${arrow}</a></div>
    </section>
    <section class="hm-finishes"><div class="wrap hm-section">${sectionTitle('Materials & finishes','A closer look.',link('All materials & finishes →','#finishes'))}
-   <div class="hm-grid hm-three">${tile('navy','Blind deboss','A recessed mark on navy stock','/work/navy',3)}${tile('gilt','Foil stamping','A repeating pattern across the corner','/work/gilt',4)}${tile('citrus','Inside print','Illustration on the inner lid','/work/citrus',3)}</div></div></section>
+   <div class="hm-grid hm-three">${tile('navy','Blind deboss','The outline of a pen pressed into navy paper','/work/navy',4)}${tile('gilt','Foil stamping','A repeating pattern across the corner','/work/gilt',4)}${tile('citrus','Inside print','Illustration on the inner lid','/work/citrus',3)}</div></div></section>
    <section class="wrap hm-section" id="hm-markets">${sectionTitle('Industries','What are you packing?')}
    <div class="hm-markets">${Object.entries(byIndustry).map(([s,id])=>`<a href="#industry/${s}">${industries[s].name} ${arrow}</a>`).join('')}</div></section>
    <section class="wrap hm-section hm-process"><a href="#factory">${img(own('print-inspection'),'Huamei technicians checking a paper sheet on the sample cutting table')}</a><div>${eyebrow('Sampling & production')}<h2>Start with a sample.</h2>
@@ -379,7 +383,7 @@ const studioCollection = (() => {
  }
  const finishes=[
   ['hot-foil','Hot foil stamping','nocturne',3,'Check fine lines and gaps with a foil strike on the chosen wrap.'],
-  ['deboss','Blind debossing','navy',3,'Review impression depth under side light and inspect the reverse of the sheet.'],
+  ['deboss','Blind debossing','navy',4,'Review impression depth under side light and inspect the reverse of the sheet.'],
   ['offset','Inside printing','citrus',3,'Proof the artwork on the open panel and check clearance along the hinge.'],
   ['wraps','Wrapped board','amber',4,'Check turn-ins, paper grain and how the corners meet.'],
   ['','Honeycomb paper','cell',4,'Check crush resistance and the fit around the product with a packed sample.'],
@@ -403,5 +407,5 @@ const studioCollection = (() => {
   return page('Our factory','Huamei has made paper packaging in China since 1992. Follow the work from a structural sample to a packed carton.',
    `<div class="hm-grid factory-pictures">${rows.map(([id,title,body,href,action])=>`<div><a href="${href}" class="hm-tile"><div>${img(own(id),title)}</div><h3>${title}</h3><p>${body}</p></a>${link(action+' →',href)}</div>`).join('')}</div>${articleLinks()}`);
  }
- return {drawingData,opening,foldout,afterFilm,loadInformation,slide,count:slides.length,gallery,collection,items,group,list,drawings,finishPage,factory,bind,ask,askDrawing};
+ return {drawingData,opening,foldout,afterFilm,loadInformation,slide,count:slides.length,gallery,collection,items,group,list,drawings,finishPage,factory,bind,ask,askDrawing,responsive};
 })();
