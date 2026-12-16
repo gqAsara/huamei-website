@@ -20,6 +20,78 @@
 
 .pack-tile img[src$="/px-7319110.jpg"] { object-position: 25% center; }
 
+/* Keep the brand mark clear by placing playback controls below it. */
+.film-cover {
+  display: block;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--ink);
+  color: var(--sheet);
+}
+.film-cover img { width: 100%; height: auto; }
+.film-caption {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10% 5% 4%;
+  background: linear-gradient(transparent, #101310ad);
+  font-size: 14px;
+  font-weight: 600;
+}
+.film-play {
+  display: grid;
+  place-items: center;
+  width: clamp(36px, 3.2vw, 46px);
+  aspect-ratio: 1;
+  border: 1px solid #faf8f3b3;
+  border-radius: 50%;
+  transition: background-color .2s, color .2s;
+}
+.film-play::before {
+  content: "";
+  margin-left: 3px;
+  border-left: 10px solid;
+  border-block: 6px solid transparent;
+}
+.film-cover:is(:hover, :focus-visible) .film-play { color: var(--ink); background: var(--sheet); }
+.film-caption time, .film-link time { font: 12px/1 monospace; letter-spacing: .06em; }
+.film-caption time { margin-left: auto; }
+.hero .actions { max-width: 470px; row-gap: 16px; }
+.film-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.film-link .film-play { width: 28px; border-color: var(--accent); color: var(--accent); }
+.film-link .film-play::before { border-left-width: 7px; border-block-width: 4px; margin-left: 2px; }
+.film-link time { color: var(--muted); }
+.film-link:is(:hover, :focus-visible) .film-play { color: var(--sheet); background: var(--accent); }
+@media (max-width: 380px), (min-width: 761px) and (max-width: 910px) {
+  .film-link time { display: none; }
+}
+
+html:has(.film-view[open]) { overflow: hidden; }
+.film-view {
+  width: min(1160px, 94vw, calc((100dvh - 76px) * 16 / 9));
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--sheet);
+}
+.film-view::backdrop { background: #100f0df2; }
+.film-view video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: black; }
+.film-bar { display: flex; align-items: center; justify-content: space-between; font-size: 13px; }
+.film-bar button { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 2px 0 12px; }
+.film-bar button:focus-visible { outline-color: currentColor; outline-offset: -2px; }
+.film-bar button span { font-size: 26px; font-weight: 300; }
+
 /* Carry the portrait's studio backdrop to the frame edges so the lid and ribbon fit. */
 .pack-tile > div:has(> img[src$="/px-10924502.jpg"]) {
   position: relative;
