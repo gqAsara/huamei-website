@@ -1,13 +1,22 @@
 // Render the public, crawlable versions of the buyer pages with the browser's own
 // templates. Run from the repo root after changing the catalogue or navigation.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { createContext, runInContext } from 'node:vm';
 import { join } from 'node:path';
 
 const folder = 'public/catalogue';
 const read = name => readFileSync(join(folder,name),'utf8');
 const save = (name,body) => writeFileSync(join(folder,name),body);
-const context = createContext({window:{},location:{origin:''},URLSearchParams});
+// Retain the public filenames while invalidating stale copies after photo edits.
+function revision(files){
+ const hash=createHash('sha256');
+ for(const file of files)hash.update(readFileSync(join(folder,file)));
+ return hash.digest('hex').slice(0,12);
+}
+const navyRevision=revision(Array.from({length:5},(_,n)=>['','-sm'].map(size=>`collection/navy-${n}${size}.webp`)).flat());
+const cssRevision=revision(['collection.css']),jsRevision=revision(['collection.js']);
+const context = createContext({window:{navyRevision},location:{origin:''},URLSearchParams});
 for (const file of ['licensed-catalog.js','collection.js','studio.js']) {
   runInContext(read(file), context, {filename:file});
 }
@@ -16,9 +25,18 @@ const {studioCollection:gallery,home,homeNavigation,homeFooter,library,h}=runInC
 );
 const replaceSection = (html,pattern,content) =>
   html.replace(pattern,(_,before,after)=>before+content+after);
+const navy=gallery.responsive('navy');
+function preloadNavy(html){
+ return html.replace(/<meta property="og:image" content="[^"]+">/,
+  `<meta property="og:image" content="https://huamei.io${navy.src}">\n  <link rel="preload" as="image" href="${navy.src}" imagesrcset="${navy.srcset}" imagesizes="${navy.sizes}" fetchpriority="high">`);
+}
 function shell(template,body){
   const nav = homeNavigation();
-  let page=replaceSection(template,/(<nav class="desktop-nav"[^>]*>)[\s\S]*?(<\/nav>)/,nav);
+  let page=template
+   .replace(/\n  <link rel="preload" as="image" href="\/catalogue\/collection\/navy-0\.webp[^>]*>/g,'')
+   .replace(/href="\/catalogue\/collection\.css[^"]*"/,`href="/catalogue/collection.css?v=${cssRevision}"`)
+   .replace(/<script defer src="\/catalogue\/collection\.js[^>]*>/,`<script defer src="/catalogue/collection.js?v=${jsRevision}" data-navy-revision="${navyRevision}">`);
+  page=replaceSection(page,/(<nav class="desktop-nav"[^>]*>)[\s\S]*?(<\/nav>)/,nav);
   page=replaceSection(page,/(<nav id="mobile-nav"[^>]*>)[\s\S]*?(<\/nav>)/,nav);
   page=replaceSection(page,/(<footer>)[\s\S]*?(<\/footer>)/,homeFooter());
   // Preserve a separate non-JS route for sending a brief.
@@ -28,7 +46,10 @@ const entries = {
  'index.html': home(), 'industries.html':gallery.list(true),
  'packaging.html':gallery.list(false), 'library.html':library(new URLSearchParams())
 };
-for(const [file,body] of Object.entries(entries))save(file,shell(read(file),body));
+for(const [file,body] of Object.entries(entries)){
+ const html=shell(read(file),body);
+ save(file,file==='index.html'?preloadNavy(html):html);
+}
 const template = read('index.html').replace(' media="not all"','');
 const paths=[];
 mkdirSync(join(folder,'pages'),{recursive:true});
@@ -38,7 +59,7 @@ function render(path,title,description,body,cover){
  const alternates = ['en','zh-Hans','x-default'].map(lang =>
   `<link rel="alternate" hreflang="${lang}" href="${canonical}">`).join('\n  ');
  const heading = title+' | Huamei Packaging';
- const image = 'https://huamei.io/catalogue/'+cover;
+ const image = path==='/work/navy'?'https://huamei.io'+navy.src:'https://huamei.io/catalogue/'+cover;
  let page=shell(template,body)
   .replace(/<title>[^<]+<\/title>/,'<title>'+h(heading)+'</title>')
   .replace(/<link rel="canonical" href="[^"]+">/,`<link rel="canonical" href="${canonical}">\n  ${alternates}`)
@@ -48,6 +69,7 @@ function render(path,title,description,body,cover){
   .replace(/<script type="application\/ld\+json">.*?<\/script>/,()=>
    '<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@type':'WebPage',
    name:title,description,url:canonical,image,publisher:{'@id':'https://huamei.io/#org'}})+'</script>');
+ if(path==='/work/navy')page=preloadNavy(page);
  save('pages/'+path.slice(1).replace('/','-')+'.html',page.replace(/^[ \t]+$/gm,''));
  paths.push(path);
 }

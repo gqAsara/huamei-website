@@ -147,9 +147,7 @@
 .hero .arrows button{width:36px;height:38px}
 .hero .actions .primary{background:var(--brand)}
 .hero .actions .primary:hover{background:#60231e}
-#hm-selection .hm-tile>div,.hm-finishes .hm-tile>div{aspect-ratio:1.43}
-#hm-selection [href="/work/amber"] img{object-position:50% 58%}
-#hm-selection .hm-tile p{font-size:13px}
+.hm-finishes .hm-tile>div{aspect-ratio:1.43}
 .hm-finishes{background:#f1ede5;border-block:1px solid var(--line)}
 .hm-process img{width:100%;height:100%;object-fit:cover;object-position:14% 54%}
 .hm-process>a{position:relative}
@@ -188,7 +186,9 @@
  .hero .arrows button{width:32px}
  .hero .actions{gap:12px 18px;margin-top:21px}
  .hero .actions .primary{padding-inline:15px;gap:12px}
- #hm-selection .hm-tile p{font-size:12px}
+ #hm-selection .pack-tile:first-child{grid-column:1/-1}
+ #hm-selection .pack-tile p{font-size:13px}
+ #hm-selection .pack-tile h3{font-size:21px}
  .hm-stories{grid-template-columns:1fr;gap:30px}
  .hm-stories img{aspect-ratio:1.48}
  .hm-stories figcaption{padding-top:13px}

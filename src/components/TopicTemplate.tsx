@@ -1,4 +1,5 @@
 import Image from "next/image";
+import debossPhoto from "../../public/catalogue/collection/navy-4.webp";
 import { CatalogueLink } from "@/components/CatalogueLink";
 import { quoteForPage } from "@/lib/catalogue-quote";
 import { quoteTerms } from "@/lib/quote-terms";
@@ -19,7 +20,7 @@ function renderProse(line: string) {
 // Only use studies with visible evidence of the material, format or finish.
 const work: Record<string, [string, number, string]> = {
   "hot-foil": ["nocturne", 3, "Metallic linework on a fragrance sleeve"],
-  deboss: ["navy", 3, "Recessed mark on a navy sleeve"],
+  deboss: ["navy", 4, "Debossed pen barrel on textured navy paper below a gold panel"],
   offset: ["botanical", 3, "Botanical illustration on a serum carton"],
   wraps: ["amber", 3, "Wrapped corner on a fragrance box"],
   rigid: ["tide", 0, "Lift-off perfume box with a fitted insert"],
@@ -65,7 +66,7 @@ export function TopicTemplate({ topic }: { topic: Topic }) {
         </div>
         {study && (
           <CatalogueLink className="tp-study" href={`/#work/${study[0]}`}>
-            <Image unoptimized src={`/catalogue/collection/${study[0]}-${study[1]}.webp`} alt={study[2]} width={1254} height={1254} loading="eager" />
+            <Image unoptimized src={topic.slug === "deboss" ? debossPhoto : `/catalogue/collection/${study[0]}-${study[1]}.webp`} alt={study[2]} width={1254} height={1254} loading="eager" />
             <span>View packaging details ↗</span>
           </CatalogueLink>
         )}
