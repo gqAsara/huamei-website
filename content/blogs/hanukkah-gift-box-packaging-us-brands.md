@@ -33,7 +33,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.bsci-intl.org/", what: "BSCI — Business Social Compliance Initiative, the social-audit framework required by many US and EU importers" }
 firstPartyData:
-  - "MOQ floor 200+ pieces"
+  - "MOQ floor 300+ pieces"
   - "Sample turnaround 7–10 days; production 15–20 days"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
   - "Transit testing: 50 °C high / -30 °C low, 24-hour vibration, drop, aging, compression"

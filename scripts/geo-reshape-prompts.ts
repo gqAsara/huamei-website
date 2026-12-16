@@ -70,7 +70,7 @@ const TO_ADD: NewPrompt[] = [
     stage: "comparison",
     intent: "commercial",
     priority: 2,
-    notes: "Indie + low MOQ is exactly Huamei's positioning (200+ floor)",
+    notes: "Huamei’s minimum production order is 300 pieces. Confirm any design split.",
   },
   {
     slug: "luxury-packaging-manufacturer-henan-province",

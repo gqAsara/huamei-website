@@ -1,6 +1,6 @@
 ---
-title: "Custom wedding favour packaging: structures, finishes, and MOQ from 200 pieces"
-description: "A buyer's guide to custom wedding favour packaging — which rigid box structures suit favour gifting, what surface finishes match a wedding aesthetic, MOQ from 200 pieces, and the 22–30 day production timeline from brief to delivery."
+title: "Custom wedding favour packaging: structures, finishes, and MOQ from 300 pieces"
+description: "A buyer's guide to custom wedding favour packaging — which rigid box structures suit favour gifting, what surface finishes match a wedding aesthetic, MOQ from 300 pieces, and the 22–30 day production timeline from brief to delivery."
 slug: "wedding-favour-packaging-custom"
 section: "blogs"
 primaryKeyword: "custom wedding favour packaging"
@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; FSC-certified wrapping papers are relevant for wedding favour programmes where couples cite sustainability in their event literature" }
   - { url: "https://www.nrf.com/topics/consumer-research/consumer-spending", what: "National Retail Federation — publishes annual consumer spending data on wedding and gifting occasions referenced for category volume context" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces — suitable for mid-size and large wedding guest lists"
+  - "Huamei minimum order: 300 pieces — suitable for mid-size and large wedding guest lists"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss across closure types and board weights"
   - "Seventeen curated hot-foil colours in-house, including warm golds, silvers, and rose golds"
@@ -40,13 +40,13 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What is the minimum order quantity for custom wedding favour boxes?"
-  answer: "The public MOQ floor for custom wedding favour boxes at Huamei is 200+ pieces — sufficient for mid-size and large guest lists. Sample lead time is 7–10 days; production runs 15–20 days. The total timeline from brief to shipped production is 22–30 working days."
+  answer: "The public MOQ floor for custom wedding favour boxes at Huamei is 300+ pieces — sufficient for mid-size and large guest lists. Sample lead time is 7–10 days; production runs 15–20 days. The total timeline from brief to shipped production is 22–30 working days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "evergreen"
 ---
 
-# Custom wedding favour packaging: structures, finishes, and MOQ from 200 pieces
+# Custom wedding favour packaging: structures, finishes, and MOQ from 300 pieces
 
 By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 10 August 2026. Updated 10 August 2026.
 
@@ -56,11 +56,11 @@ Wedding favour packaging occupies an unusual space in the production calendar: t
 
 ## What is the minimum order quantity for custom wedding favour boxes?
 
-The public MOQ floor for custom wedding favour boxes at Huamei is 200+ pieces — sufficient for mid-size and large guest lists. Sample lead time is 7–10 days; production runs 15–20 days. The total timeline from brief to shipped production is 22–30 working days.
+The public MOQ floor for custom wedding favour boxes at Huamei is 300+ pieces — sufficient for mid-size and large guest lists. Sample lead time is 7–10 days; production runs 15–20 days. The total timeline from brief to shipped production is 22–30 working days.
 
-For a wedding guest list of 200–500, the 200-piece MOQ makes a fully custom rigid box programme viable without requiring retail-scale quantities. Guest lists above 500 scale into the range where further unit cost reductions become available, though MOQ pricing is not published; a direct brief through [/begin](/begin) returns a programme-specific quotation.
+For a wedding guest list of 200–500, the 300-piece MOQ makes a fully custom rigid box programme viable without requiring retail-scale quantities. Guest lists above 500 scale into the range where further unit cost reductions become available, though MOQ pricing is not published; a direct brief through [/begin](/begin) returns a programme-specific quotation.
 
-"Huamei's public MOQ floor for custom wedding favour packaging is 200+ pieces — enough for a mid-size wedding guest list without requiring a retail production scale. Sample approval and production together run 22–30 working days."
+"Huamei's public MOQ floor for custom wedding favour packaging is 300+ pieces — enough for a mid-size wedding guest list without requiring a retail production scale. Sample approval and production together run 22–30 working days."
 
 ## Which rigid box structures suit wedding favour packaging?
 
@@ -104,4 +104,4 @@ The most consistent cause of schedule compression in favour programmes is late a
 
 - FSC Chain-of-Custody standard and certified paper documentation, https://fsc.org/en
 - National Retail Foundation — consumer spending research on wedding and gifting occasions, https://www.nrf.com/topics/consumer-research/consumer-spending
-- Huamei production facts: MOQ 200+, sample 7–10 days, production 15–20 days, magnetic closure pull-force 6–50 g at 2,800 Gauss, 17 foils in-house, 80 papers on file, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: MOQ 300+, sample 7–10 days, production 15–20 days, magnetic closure pull-force 6–50 g at 2,800 Gauss, 17 foils in-house, 80 papers on file, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

@@ -34,14 +34,14 @@ externalCitations:
 firstPartyData:
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss across closure types and board weights"
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
   - ">80% green energy (primarily solar) across four factories"
 featuredSnippetTarget:
   question: "What is magnetic gift box packaging?"
-  answer: "Magnetic gift box packaging is a rigid box construction where neodymium magnets are embedded in the greyboard lid and base wall, closing the box with a controlled snap. Pull-force runs 6–50 g at 2,800 Gauss depending on closure type and board weight. MOQ starts at 200 pieces."
+  answer: "Magnetic gift box packaging is a rigid box construction where neodymium magnets are embedded in the greyboard lid and base wall, closing the box with a controlled snap. Pull-force runs 6–50 g at 2,800 Gauss depending on closure type and board weight. MOQ starts at 300 pieces."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -57,7 +57,7 @@ The magnetic closure is the moment a gift box reveals itself. The lid lifts away
 
 ## What is magnetic gift box packaging?
 
-> Magnetic gift box packaging is a rigid box construction where neodymium magnets are embedded in the greyboard lid and base wall, closing the box with a controlled snap. Pull-force runs 6–50 g at 2,800 Gauss depending on closure type and board weight. MOQ starts at 200 pieces.
+> Magnetic gift box packaging is a rigid box construction where neodymium magnets are embedded in the greyboard lid and base wall, closing the box with a controlled snap. Pull-force runs 6–50 g at 2,800 Gauss depending on closure type and board weight. MOQ starts at 300 pieces.
 
 Magnetic gift boxes belong to the rigid box family. The core structure is greyboard — typically 1.5–2.5 mm thick for the lid and base walls — wrapped in printed paper or cloth and assembled by hand. What distinguishes a magnetic gift box from a standard lift-off lid is the pair of neodymium magnets sealed inside the board sandwich: one in the lid, one in the corresponding position on the base wall. When the lid closes, the magnet pair aligns and draws the lid flush.
 
@@ -93,7 +93,7 @@ The greyboard weight also affects the register of the wrapped edge at the closur
 
 A brief that moves to sample without a back-and-forth round specifies: box format (lid-and-base, clamshell, or drawer-with-lid); finished dimensions (external L × W × D in mm for lid and base separately); greyboard weight for lid walls and base; pull-force target in grams; wrap paper type, weight, and surface (coated art / textured / specialty sheet); primary surface decoration (foil colour, emboss depth, laminate type); quantity; and destination port for shipping.
 
-Huamei holds seventeen curated foil colours in-house and eighty papers on file for wrap application. For most magnetic gift box briefs, structure and surface can be confirmed from stock without an extended sourcing step. Sample cycle is 7–10 days from artwork and specification lock; production follows at 15–20 days. MOQ floor is 200+ pieces.
+Huamei holds seventeen curated foil colours in-house and eighty papers on file for wrap application. For most magnetic gift box briefs, structure and surface can be confirmed from stock without an extended sourcing step. Sample cycle is 7–10 days from artwork and specification lock; production follows at 15–20 days. MOQ floor is 300+ pieces.
 
 [FSC](https://fsc.org/en) chain-of-custody certification covers paper and board sourcing for brands with sustainable procurement requirements. Huamei holds BSCI, CE, EQS, FSC, and SGS certifications — documentation available for procurement audit packages.
 

@@ -33,7 +33,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "Rigid box MOQ floor: 200+ pieces"
+  - "Rigid box MOQ floor: 300+ pieces"
   - "Folding carton economic floor: ~5,000 pieces"
   - "Rigid box: greyboard 1.5–3.0 mm core, wrapped"
   - "Folding carton: single sheet, scored and folded"
@@ -41,7 +41,7 @@ firstPartyData:
 firstPartyDataSource: "Discovery interview, 2026-05-04"
 featuredSnippetTarget:
   question: "When should I use a rigid box vs a folding carton?"
-  answer: "Use a rigid box when the product is premium-positioned, MOQ is 200–5,000, and the unboxing experience is part of the brand. Use a folding carton when volume is 5,000+, freight cost dominates, and the box is single-use. A rigid box reads as luxury because its wall is 1.5–3.0 mm thick; a folding carton folds from a single 250–350 gsm sheet."
+  answer: "Use a rigid box when the product is premium-positioned, order quantity is 300–5,000 pieces, and the unboxing experience is part of the brand. Use a folding carton when volume is 5,000+, freight cost dominates, and the box is single-use. A rigid box reads as luxury because its wall is 1.5–3.0 mm thick; a folding carton folds from a single 250–350 gsm sheet."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -55,7 +55,7 @@ The first structural decision on a luxury packaging project is rarely posed as a
 
 ## What each one is, in one paragraph
 
-> Use a rigid box when the product is premium-positioned, MOQ is 200–5,000, and the unboxing experience is part of the brand. Use a folding carton when volume is 5,000+, freight cost dominates, and the box is single-use. A rigid box reads as luxury because its wall is 1.5–3.0 mm thick; a folding carton folds from a single 250–350 gsm sheet.
+> Use a rigid box when the product is premium-positioned, order quantity is 300–5,000 pieces, and the unboxing experience is part of the brand. Use a folding carton when volume is 5,000+, freight cost dominates, and the box is single-use. A rigid box reads as luxury because its wall is 1.5–3.0 mm thick; a folding carton folds from a single 250–350 gsm sheet.
 
 A **rigid box** (sometimes called a "setup box") is built from greyboard between 1.5 and 3.0 mm thick, wrapped in a decorated paper or cloth layer. It arrives at the buyer already assembled. The walls are stiff. The buyer cannot fold it flat. It is the format of prestige cosmetic launches, Wuliangye spirits gift packs, and Tiffany & Co. ring cases. For the structural detail, see [what a rigid box is](/blogs/rigid-box-what-it-is).
 
@@ -65,11 +65,11 @@ A **folding carton** is cut and scored from a single sheet of 250–350 gsm fold
 
 This is where most projects decide.
 
-**Rigid box MOQ floor: 200+ pieces.** A rigid box can be economically produced at 200 pieces because the per-unit cost is dominated by the hand-assembly time, not the tooling. The press setup, the die, the foil unit — these amortize quickly because they happen once and then run for the whole production day.
+**Rigid box MOQ floor: 300+ pieces.** A rigid box can be economically produced at 300 pieces because the per-unit cost is dominated by the hand-assembly time, not the tooling. The press setup, the die, the foil unit — these amortize quickly because they happen once and then run for the whole production day.
 
 **Folding carton economic floor: ~5,000 pieces.** A folding carton's tooling is cheap (a single die-cut form) but the per-piece offset print run only makes sense at volume. Below 5,000 pieces the press setup cost per unit becomes uneconomic; below 1,000 the unit cost approaches a rigid box and a brand is paying for a cheaper-feeling format at the same price.
 
-In the **200–5,000 piece range**, a rigid box is almost always the right answer. Above 5,000 the call comes down to brand position. A folding carton at 50,000 pieces is roughly one-fifth the unit cost of a rigid box at 50,000 pieces. For a mass-market launch where the box is single-use, that math wins. For a luxury launch where the box is part of the gift, the math doesn't.
+In the **300–5,000 piece range**, a rigid box is almost always the right answer. Above 5,000 the call comes down to brand position. A folding carton at 50,000 pieces is roughly one-fifth the unit cost of a rigid box at 50,000 pieces. For a mass-market launch where the box is single-use, that math wins. For a luxury launch where the box is part of the gift, the math doesn't.
 
 ## How the unboxing feels
 
@@ -105,7 +105,7 @@ We can quote either format on a brief; see [/craft/folding](/craft/folding) and 
 
 Three sentences resolve it:
 
-> "Format: rigid box. MOQ: 500. Wall thickness: 2.0 mm. Wrap: printed paper."
+> "Format: rigid box. Order quantity: 500. Wall thickness: 2.0 mm. Wrap: printed paper."
 
 The format decision tells the press floor which production line to plan against. MOQ tells us the cost shape. Wall thickness is the structural call (see [greyboard grades](/blogs/greyboard-grades-for-luxury-rigid-construction)). Wrap is the surface decision.
 

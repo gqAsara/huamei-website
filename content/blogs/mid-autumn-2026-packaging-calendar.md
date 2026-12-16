@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 — quality management standard under which Huamei's first-article inspection and production sign-off are documented" }
 firstPartyData:
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Seventeen curated hot-foil colours in-house"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Ninety-nine structures on file across rigid, magnetic, drawer, book families"
@@ -113,6 +113,6 @@ Brands with FSC supply-chain documentation requirements should confirm FSC mater
 
 ## MOQ and where to begin
 
-The MOQ public floor for Mid-Autumn rigid box production is 200+ pieces — viable for premium limited-edition runs, CNY-parallel seasonal lines, and gifting programmes at boutique and mid-scale retail. Hand-assembly on a multi-tray mooncake set with interior insert structure sits closer to 700–1,000 pieces minimum.
+The MOQ public floor for Mid-Autumn rigid box production is 300+ pieces — viable for premium limited-edition runs, CNY-parallel seasonal lines, and gifting programmes at boutique and mid-scale retail. Hand-assembly on a multi-tray mooncake set with interior insert structure sits closer to 700–1,000 pieces minimum.
 
 Brief a Mid-Autumn 2026 programme at [/begin](/begin). Name the structure type (mooncake tray, magnetic, drawer), target quantity, foil preference, and in-hands date. Huamei returns a sample schedule and production commitment within two working days.

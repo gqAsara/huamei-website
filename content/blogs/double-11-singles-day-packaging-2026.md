@@ -30,7 +30,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.ista.org/", what: "ISTA — International Safe Transit Association e-commerce packaging protocols" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production runs"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Four factories: Henan, Zhejiang, Sichuan, Guizhou. Founded 1992."

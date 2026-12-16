@@ -34,7 +34,7 @@ externalCitations:
 firstPartyData:
   - "Sample lead time: 7–10 days (standard structures)"
   - "Production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
   - "22,000 m² press floor across four provinces"
 featuredSnippetTarget:
@@ -98,6 +98,6 @@ A first-order brand running a Christmas launch to US retail should plan the foll
 
 That calendar assumes a 10-week total window. The minimum reliable window — no revisions, standard structure, no new tooling — is 8 weeks. At 6 weeks, the only lever is air freight for the full production run, which adds significant cost per carton.
 
-For an MOQ of 200+ pieces on a repeat structure with a standing die, production can be confirmed the same week as sample sign-off. The tooling variable is the main determinant of whether the total window is 8 weeks or 12.
+For an MOQ of 300+ pieces on a repeat structure with a standing die, production can be confirmed the same week as sample sign-off. The tooling variable is the main determinant of whether the total window is 8 weeks or 12.
 
 To start a seasonal brief and receive a production calendar tied to your in-store date, visit [/begin](/begin). Include the target in-store date in the brief — the factory team in Henan will confirm whether the window is achievable with standard or air freight.

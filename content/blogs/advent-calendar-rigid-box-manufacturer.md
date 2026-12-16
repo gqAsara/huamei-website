@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Ninety-nine structures on file including rigid, book, and bespoke families"
   - "Seventeen curated hot-foil colours in-house; eighty papers on file"
@@ -42,7 +42,7 @@ firstPartyData:
   - ">80% green energy (primarily solar) across four factories"
 featuredSnippetTarget:
   question: "What makes a good advent calendar rigid box manufacturer?"
-  answer: "A good advent calendar rigid box manufacturer offers structural variants for 12 and 24-door formats, precision-cut tray inserts sized to your product, coordinated surface decoration across all window panels, FSC-certified board, and production lead times compatible with Q4 shipping. MOQ from 200 pieces."
+  answer: "A good advent calendar rigid box manufacturer offers structural variants for 12 and 24-door formats, precision-cut tray inserts sized to your product, coordinated surface decoration across all window panels, FSC-certified board, and production lead times compatible with Q4 shipping. MOQ from 300 pieces."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -58,7 +58,7 @@ Advent calendar rigid boxes sell on a single shelf window: October through Decem
 
 ## What makes a good advent calendar rigid box manufacturer?
 
-> A good advent calendar rigid box manufacturer offers structural variants for 12 and 24-door formats, precision-cut tray inserts sized to your product, coordinated surface decoration across all window panels, FSC-certified board, and production lead times compatible with Q4 shipping. MOQ from 200 pieces.
+> A good advent calendar rigid box manufacturer offers structural variants for 12 and 24-door formats, precision-cut tray inserts sized to your product, coordinated surface decoration across all window panels, FSC-certified board, and production lead times compatible with Q4 shipping. MOQ from 300 pieces.
 
 The structural challenge of an advent calendar box is that it is essentially a multi-compartment rigid box with sequential access points. Each door or window opens to a separate compartment, and the compartments must be sized to their contents — a 5 ml fragrance vial requires a different cavity than a full-size lipstick. The manufacturer must be able to cut inserts to those specifications, not just supply a generic tray.
 
@@ -107,4 +107,4 @@ For Chinese New Year countdown calendar formats (a growing category for baijiu a
 
 Huamei holds BSCI, CE, EQS, FSC, and SGS certifications. The factories run on >80% green energy, primarily solar — a procurement signal for brands with ESG reporting requirements. Full certification documentation is available for retail buyer audit packs.
 
-MOQ for advent calendar rigid box formats starts at 200+ pieces. For a brief with confirmed structure, window count, product dimensions, and surface treatment, start at [/begin](/begin).
+MOQ for advent calendar rigid box formats starts at 300+ pieces. For a brief with confirmed structure, window count, product dimensions, and surface treatment, start at [/begin](/begin).

@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, the chain-of-custody standard for paper and board sourcing in packaging certified for sustainable forest management" }
   - { url: "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en", what: "European Commission — Packaging and Packaging Waste Regulation (PPWR); EU EPR requirements for packaging entering European markets" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
   - "Transit testing: high 50 °C / low -30 °C, 24-hour vibration, drop, aging, empty-box compression"
@@ -97,4 +97,4 @@ The sample process at Huamei confirms tray-to-shell clearance for each SKU varia
 
 "Over 80% of Huamei's factory energy comes from solar generation — cosmetic brands including refillable packaging in Scope 3 emissions reporting can count Huamei's solar share in the manufacturing-phase calculation."
 
-Brief a refillable cosmetic packaging programme at [/begin](/begin). Include the number of SKUs, outer shell format preference (magnetic closure or lift-off lid), tray material preference (paper pulp or thermoformed PET), product weight per SKU, and the target EU markets for EPR registration. Sample lead time is 7–10 days; production runs from 200 pieces per SKU variant.
+Brief a refillable cosmetic packaging programme at [/begin](/begin). Include the number of SKUs, outer shell format preference (magnetic closure or lift-off lid), tray material preference (paper pulp or thermoformed PET), product weight per SKU, and the target EU markets for EPR registration. Sample lead time is 7–10 days; production runs from 300 pieces. Confirm any split between variants.

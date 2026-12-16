@@ -37,7 +37,7 @@ externalCitations:
 firstPartyData:
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - ">80% green energy (primarily solar) across Huamei factories"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -45,7 +45,7 @@ firstPartyData:
 firstPartyDataSource: "Discovery interview and international-positioning document, confirmed 2026-05-04 and 2026-05-13"
 featuredSnippetTarget:
   question: "What does a packaging manufacturer do?"
-  answer: "A packaging manufacturer converts raw materials — greyboard, paper, foil, and closure hardware — into finished presentation boxes and cases. A luxury packaging manufacturer adds hand assembly, surface decoration (hot-foil, emboss, spot-UV), and structural engineering for a specific opening experience. MOQ starts at 200 pieces; samples take 7–10 days."
+  answer: "A packaging manufacturer converts raw materials — greyboard, paper, foil, and closure hardware — into finished presentation boxes and cases. A luxury packaging manufacturer adds hand assembly, surface decoration (hot-foil, emboss, spot-UV), and structural engineering for a specific opening experience. MOQ starts at 300 pieces; samples take 7–10 days."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -59,7 +59,7 @@ The word "packaging manufacturer" covers a wide production spectrum — from a c
 
 ## What does a packaging manufacturer do?
 
-> A packaging manufacturer converts raw materials — greyboard, paper, foil, and closure hardware — into finished presentation boxes and cases. A luxury packaging manufacturer adds hand assembly, surface decoration (hot-foil, emboss, spot-UV), and structural engineering for a specific opening experience. MOQ starts at 200 pieces; samples take 7–10 days.
+> A packaging manufacturer converts raw materials — greyboard, paper, foil, and closure hardware — into finished presentation boxes and cases. A luxury packaging manufacturer adds hand assembly, surface decoration (hot-foil, emboss, spot-UV), and structural engineering for a specific opening experience. MOQ starts at 300 pieces; samples take 7–10 days.
 
 The production chain at a rigid box manufacturer runs through four distinct stages: substrate sourcing (greyboard and wrap paper), press work (offset printing and surface decoration), structure forming (die-cutting, laminating, gluing), and hand assembly (wrapping, registering foil to emboss, corner closing, inspection). Mass folding-carton production skips the final stage — the box is self-erecting from a printed flat sheet. Rigid box manufacturing does not skip it: a hand-assembly room is structural, not optional. Sourcing and process notes for working at this distance are covered in [working with a Chinese luxury packaging manufacturer](/blogs/working-with-a-chinese-luxury-packaging-manufacturer).
 
@@ -91,7 +91,7 @@ Minimum order quantities and sample lead times are not just operational details 
 
 A folding-carton factory optimized for mass production typically quotes MOQ of 5,000 to 50,000 pieces; its economics depend on long press runs. A rigid box manufacturer working in the luxury segment sets MOQ between 200 and 2,000 pieces — the economics are driven by hand-assembly time, not press setup cost. A brand buying 200 pieces of a rigid box is paying for 200 individually hand-wrapped, inspected units.
 
-Huamei's public MOQ floor is 200 pieces. Sample turnaround is 7–10 days from artwork lock. Production runs complete in 15–20 days from press start. These figures apply to structures already on file; bespoke structures with new tooling add a prototype round before the sample clock starts.
+Huamei's public MOQ floor is 300 pieces. Sample turnaround is 7–10 days from artwork lock. Production runs complete in 15–20 days from press start. These figures apply to structures already on file; bespoke structures with new tooling add a prototype round before the sample clock starts.
 
 For brands sourcing a packaging manufacturer for the first time, the sample round is the most informative part of the evaluation. It reveals hand-assembly quality, foil registration tolerance — held to ±0.1 mm at Huamei — and communication cadence, all faster than a factory visit.
 

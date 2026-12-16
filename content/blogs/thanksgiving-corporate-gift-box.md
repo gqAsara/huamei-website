@@ -1,6 +1,6 @@
 ---
 title: "Thanksgiving corporate gift box: structures, branding, and the briefing calendar from China"
-description: "A buyer's guide for corporate procurement teams sourcing custom Thanksgiving gift boxes from China — rigid box formats, surface branding options, MOQ from 200 pieces, and the October briefing deadline to hit November retail and gifting windows."
+description: "A buyer's guide for corporate procurement teams sourcing custom Thanksgiving gift boxes from China — rigid box formats, surface branding options, MOQ from 300 pieces, and the October briefing deadline to hit November retail and gifting windows."
 slug: "thanksgiving-corporate-gift-box"
 section: "blogs"
 primaryKeyword: "thanksgiving corporate gift box"
@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — defines cost and risk transfer in international packaging shipments" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative, the social audit standard for US and EU corporate procurement" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -69,7 +69,7 @@ Two-piece rigid boxes — a tray base and separate lift-off lid — are the most
 
 Magnetic-flap rigid boxes suit premium gift tiers — senior client gifts or executive gifting programs — where the opening motion is part of the brand statement. The magnet closure format in 2.5–3.0 mm greyboard signals structural quality without the corporate buyer having to explain it to the recipient. See [rigid box manufacturing](/craft/rigid) for format comparisons and greyboard weight specifications.
 
-"A corporate Thanksgiving gift box in 2.0 mm greyboard with matte-bronze hot-foil logo and kraft interior can be produced at Huamei from 200 pieces with samples in 7–10 days."
+"A corporate Thanksgiving gift box in 2.0 mm greyboard with matte-bronze hot-foil logo and kraft interior can be produced at Huamei from 300 pieces with samples in 7–10 days."
 
 ## What branding options work for Thanksgiving corporate gift packaging?
 

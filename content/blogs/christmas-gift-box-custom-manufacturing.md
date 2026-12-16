@@ -36,7 +36,7 @@ internalLinks:
 externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council sustainable paper-sourcing standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
   - "Transit testing: high 50 °C, low -30 °C, 24-hour vibration, drop, empty-box compression"
@@ -97,7 +97,7 @@ For brands sending Christmas gift boxes to multiple markets — EU, US, and Asia
 
 ## MOQ and brief format for Christmas ordering
 
-Huamei's MOQ floor for rigid Christmas gift boxes is 200 pieces. This applies to magnetic-closure and lift-off formats using in-file structures. Orders from 200 to 500 pieces often use in-file structures to avoid tooling lead time; orders above 500 pieces typically justify bespoke die-cutting that optimises the structure to the exact product dimensions.
+Huamei's MOQ floor for rigid Christmas gift boxes is 300 pieces. This applies to magnetic-closure and lift-off formats using in-file structures. Orders from 300 to 500 pieces often use in-file structures to avoid tooling lead time; orders above 500 pieces typically justify bespoke die-cutting that optimises the structure to the exact product dimensions.
 
 A Christmas brief should include: the product dimensions (height, width, depth in mm), the quantity range, the in-market date, the surface decoration direction (foil colour, paper finish preference), and whether the box needs to ship direct-to-consumer or through a distribution centre. A brief with these five elements can enter the sample round immediately.
 

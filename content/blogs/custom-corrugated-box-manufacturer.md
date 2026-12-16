@@ -1,6 +1,6 @@
 ---
 title: "Custom corrugated box manufacturer: structures, specifications, and when to use corrugated over rigid"
-description: "A buyer's guide to custom corrugated box manufacturing — flute types, print and surface finish options, transit performance, and when corrugated is the right structural choice over rigid board. MOQ 200+, 7–10 day samples."
+description: "A buyer's guide to custom corrugated box manufacturing — flute types, print and surface finish options, transit performance, and when corrugated is the right structural choice over rigid board. MOQ 300+, 7–10 day samples."
 slug: "custom-corrugated-box-manufacturer"
 section: "blogs"
 primaryKeyword: "corrugated box"
@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://www.fefco.org/", what: "FEFCO — European Federation of Corrugated Board Manufacturers, international corrugated board style reference" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Ninety-nine structures on file; corrugated mailer and outer shipper formats available alongside rigid board"
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, empty-box compression"
@@ -93,7 +93,7 @@ For premium corrugated applications requiring hot-foil, emboss, or soft-touch la
 
 ## What are the MOQ, lead time, and certification options for custom corrugated boxes?
 
-MOQ for custom corrugated packaging starts at 200+ pieces. Sample lead time is 7–10 days from approved artwork; production lead time is 15–20 days. Both figures apply to corrugated formats as well as rigid board — the factory calendar is the same.
+MOQ for custom corrugated packaging starts at 300+ pieces. Sample lead time is 7–10 days from approved artwork; production lead time is 15–20 days. Both figures apply to corrugated formats as well as rigid board — the factory calendar is the same.
 
 Huamei holds BSCI, CE, EQS, [FSC](https://fsc.org/en), and SGS certifications. The factories run on >80% green energy, primarily solar. Transit-grade testing covers the full export-route scenario for corrugated outer shippers: high-temperature (50 °C) and low-temperature (−30 °C) environmental exposure, 24-hour transit vibration, drop, and empty-box compression tests.
 

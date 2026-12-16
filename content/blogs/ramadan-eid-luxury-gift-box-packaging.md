@@ -1,6 +1,6 @@
 ---
 title: "Ramadan and Eid luxury gift box packaging: structures, gold foil, and production calendar"
-description: "A production guide for Ramadan and Eid al-Fitr gift packaging — rigid box structures for dates, confectionery, fragrance, and premium gifting, with a briefing calendar, foil selection, and MOQ from 200 pieces."
+description: "A production guide for Ramadan and Eid al-Fitr gift packaging — rigid box structures for dates, confectionery, fragrance, and premium gifting, with a briefing calendar, foil selection, and MOQ from 300 pieces."
 slug: "ramadan-eid-luxury-gift-box-packaging"
 section: "blogs"
 primaryKeyword: "Ramadan Eid luxury gift box packaging"
@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative social compliance standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -98,6 +98,6 @@ Factories at Huamei run on more than 80% solar energy, which contributes to ESG 
 
 ## What MOQ applies to Eid gift box orders?
 
-MOQ at Huamei is 200+ pieces per SKU configuration. For a brand running a three-tier Eid gift set (small, standard, and premium), each tier is a separate SKU with a separate MOQ. A brand can order 200 pieces of each tier on the same production window, with shared tooling costs where the box structure is the same across tiers and only the size changes.
+Huamei’s minimum order is 300 pieces. For a three-tier Eid gift set, include the quantities and dimensions for the small, standard and premium versions. Ask which versions can share tooling and whether their quantities can be combined.
 
 For the spirits and gifting sector, see the [Wuliangye case study](/volumes/wuliangye) for a production example of premium rigid box gifting at festival scale. To start an Eid packaging brief, use [/begin](/begin). Include the target Eid date, product category, and destination market for an accurate lead-time assessment.

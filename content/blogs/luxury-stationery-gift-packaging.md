@@ -1,6 +1,6 @@
 ---
 title: "Luxury stationery gift packaging: foil-stamped rigid boxes for notebook, pen, and desk set gifting"
-description: "A production guide for luxury stationery gift packaging — foil-stamped rigid box structures for notebook, pen, and desk accessory sets, with velvet inserts, debossed finishes, and MOQ from 200 pieces."
+description: "A production guide for luxury stationery gift packaging — foil-stamped rigid box structures for notebook, pen, and desk accessory sets, with velvet inserts, debossed finishes, and MOQ from 300 pieces."
 slug: "luxury-stationery-gift-packaging"
 section: "blogs"
 primaryKeyword: "luxury stationery gift packaging"
@@ -31,7 +31,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 — the quality management standard Huamei's production runs against" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Hot-foil registration held to ±0.1 mm"
@@ -96,7 +96,7 @@ Huamei's [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) p
 
 ## MOQ, lead times, and brief
 
-MOQ is 200 pieces — viable for a single corporate event or a limited-edition brand collection. Samples turn in 7–10 days from locked artwork and insert specification. Production runs in 15–20 days. Ocean freight from Shanghai or Ningbo adds 3–6 weeks depending on the US or EU destination.
+MOQ is 300 pieces — viable for a single corporate event or a limited-edition brand collection. Samples turn in 7–10 days from locked artwork and insert specification. Production runs in 15–20 days. Ocean freight from Shanghai or Ningbo adds 3–6 weeks depending on the US or EU destination.
 
 See [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing) for the full five-stage process from brief to warehouse delivery.
 

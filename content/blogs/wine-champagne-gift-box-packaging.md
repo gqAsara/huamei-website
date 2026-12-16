@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — international commercial terms for trade, defining risk and cost transfer on export shipments" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard for paper and board sourcing" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Transit testing: high 50°C, low -30°C, 24-hour vibration, drop, empty-box compression"
@@ -99,6 +99,6 @@ For legal compliance, the outer packaging for wine and champagne imported into t
 
 ## What is the MOQ and lead time for wine gift boxes?
 
-Wine gift box orders start at MOQ 200+ pieces — the public floor across all rigid box formats at Huamei. Sample lead time is 7–10 days from artwork and specification lock; production runs take 15–20 days from press start.
+Wine gift box orders start at MOQ 300+ pieces — the public floor across all rigid box formats at Huamei. Sample lead time is 7–10 days from artwork and specification lock; production runs take 15–20 days from press start.
 
 Huamei's four factories in Henan, Zhejiang, Sichuan, and Guizhou, founded in 1992, run on >80% solar energy — a supply-chain sustainability data point that wine brands can include in their own ESG reporting. Contact through the [begin a project](/begin) page to start the sampling process with a bottle template or reference dimensions.

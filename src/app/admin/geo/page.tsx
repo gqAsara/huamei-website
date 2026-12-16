@@ -58,7 +58,8 @@ export default async function GeoDashboard({
     getRecentRunCount(600), // 10 min window for "probing now" indicator
   ]);
 
-  const latest = dedupeMatrixToLatest(runsAll);
+  const activeIds = new Set(prompts.filter((p) => p.isActive).map((p) => p._id));
+  const latest = dedupeMatrixToLatest(runsAll.filter((r) => activeIds.has(r.promptId)));
   const sov = computeShareOfVoice(latest);
   const isProbing = recentRunsLast10Min > 0;
 
@@ -87,22 +88,20 @@ export default async function GeoDashboard({
       <header className="geo-head">
         <h1>HuameiGEO</h1>
         <div className="geo-sub">
-          {prompts.filter((p) => p.isActive).length} active prompts ·{" "}
-          {ENGINES.length} engines · weekly cadence
+          {activeIds.size} active prompts · {ENGINES.length} engines · up to 10 prompts per day
         </div>
         <div className="geo-actions">
           <RunButton />
           <Link className="btn" href="/studio">↗ Manage prompts in Studio</Link>
           {isProbing ? (
             <span className="probing-indicator">
-              <span className="dot" /> Probing — {recentRunsLast10Min} runs in last 10 min
+              <span className="dot" /> {recentRunsLast10Min} attempts in the last 10 minutes
             </span>
           ) : null}
         </div>
         {justTriggered ? (
           <div className="run-banner">
-            ✓ Probe started. First batch in ~2 min, full sweep ~10–15 min.
-            Refresh this page to see results as they arrive.
+            Probe requested. Refresh this page to check the results.
           </div>
         ) : null}
       </header>
@@ -110,8 +109,8 @@ export default async function GeoDashboard({
       <section className="geo-sov">
         <div className="geo-sov-row">
           <div className="metric">
-            <div className="num">{sov.shareOfVoicePct}%</div>
-            <div className="lbl">huamei.io cited (latest run per prompt × engine)</div>
+            <div className="num">{sov.shareOfVoicePct === null ? "N/A" : `${sov.shareOfVoicePct}%`}</div>
+            <div className="lbl">huamei.io cited in valid non-branded answers</div>
           </div>
           <div className="metric">
             <div className="num">{sov.huameiCited}</div>
@@ -119,12 +118,16 @@ export default async function GeoDashboard({
           </div>
           <div className="metric">
             <div className="num">{sov.huameiMentioned}</div>
-            <div className="lbl">mentioned (brand name)</div>
+            <div className="lbl">brand mentioned without a link</div>
           </div>
           <div className="metric">
             <div className="num">{sov.totalRuns}</div>
-            <div className="lbl">total tracked</div>
+            <div className="lbl">valid non-branded answers</div>
           </div>
+        </div>
+        <div className="geo-sub">
+          Latest attempt per active prompt and engine in the last 7 days.
+          Excluded {sov.failedRuns} failed or empty attempts and {sov.brandedRuns} branded answers.
         </div>
         {sov.competitorCounts.length > 0 ? (
           <div className="geo-comp">
@@ -177,7 +180,7 @@ export default async function GeoDashboard({
       </section>
 
       <footer className="geo-foot">
-        <div>● cited &middot; ◐ mentioned &middot; ○ not cited &middot; ✗ error &middot; — no run yet</div>
+        <div>● cited &middot; ◐ mentioned &middot; ○ not cited &middot; ✗ error &middot; — no run in the last 7 days</div>
         <div>Click any prompt to see the full response from each engine.</div>
       </footer>
     </main>

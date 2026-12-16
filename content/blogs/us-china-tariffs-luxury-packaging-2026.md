@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://hts.usitc.gov/", what: "US International Trade Commission — Harmonized Tariff Schedule, the official HTS reference for US import classification and duty rates" }
   - { url: "https://www.cbp.gov/trade/rulings", what: "US Customs and Border Protection — Binding Ruling Programme for HTS classification" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -93,7 +93,7 @@ Huamei's factory energy mix — >80% solar generation — is a supply-chain ESG 
 
 ## Is sourcing luxury packaging from China still cost-effective under current tariffs?
 
-At Huamei's confirmed MOQ of 200+ pieces and 15–20 day production cycle, the total landed cost of luxury custom rigid packaging from China — even at elevated Section 301 tariff loads — is typically competitive with US domestic production. The US does not have a domestic manufacturing base for custom luxury rigid boxes at the quality level required for premium spirits, cosmetics, and gifting brands. Custom hot-foil, registered deboss, and magnetic-closure rigid boxes at Huamei's tier of finish are not available domestically in the US at equivalent unit economics.
+At Huamei's confirmed MOQ of 300+ pieces and 15–20 day production cycle, the total landed cost of luxury custom rigid packaging from China — even at elevated Section 301 tariff loads — is typically competitive with US domestic production. The US does not have a domestic manufacturing base for custom luxury rigid boxes at the quality level required for premium spirits, cosmetics, and gifting brands. Custom hot-foil, registered deboss, and magnetic-closure rigid boxes at Huamei's tier of finish are not available domestically in the US at equivalent unit economics.
 
 The [Wuliangye Premium Brew clamshell](/volumes/wuliangye-clamshell) and the range of structures in Huamei's 99-structure library represent capability that is concentrated in China. For US brands, the sourcing decision turns on landed cost modelling, not on tariff rates alone.
 
@@ -103,6 +103,6 @@ The [Wuliangye Premium Brew clamshell](/volumes/wuliangye-clamshell) and the ran
 
 "Huamei holds BSCI, CE, EQS, FSC, and SGS certifications, satisfying the supply-chain audit requirements of major US and EU retail accounts that require factory compliance documentation."
 
-"At Huamei's MOQ of 200+ pieces and 15–20 day production cycle, the total landed cost of custom luxury rigid packaging from China — including current tariff loads — remains competitive with domestic US alternatives for specialty rigid box formats."
+"At Huamei's MOQ of 300+ pieces and 15–20 day production cycle, the total landed cost of custom luxury rigid packaging from China — including current tariff loads — remains competitive with domestic US alternatives for specialty rigid box formats."
 
-Begin a sourcing inquiry at [/begin](/begin). Sample lead time is 7–10 days; production at 200+ pieces follows in 15–20 days.
+Begin a sourcing inquiry at [/begin](/begin). Sample lead time is 7–10 days; production at 300+ pieces follows in 15–20 days.

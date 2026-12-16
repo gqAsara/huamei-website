@@ -34,7 +34,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 — the quality management standard Huamei's production process conforms to" }
 firstPartyData:
-  - "MOQ floor 200+ pieces"
+  - "MOQ floor 300+ pieces"
   - "Sample turnaround 7–10 days; production 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Hot-foil-to-emboss registration held to ±0.1 mm"
@@ -96,11 +96,11 @@ A full brief guide is available at [how to write a packaging brief](/blogs/how-t
 
 ## What is the right MOQ and lead time for a press kit box?
 
-Press kit boxes are available at 200 pieces minimum; a sample runs 7–10 days from approved brief, and a production run ships in 15–20 days from sample sign-off.
+Press kit boxes are available at 300 pieces minimum; a sample runs 7–10 days from approved brief, and a production run ships in 15–20 days from sample sign-off.
 
-"Huamei press kit boxes start at 200 pieces — making a launch run commercially viable without the excess inventory risk of a retail box order."
+Huamei’s minimum production order for press kits is 300 pieces.
 
-The minimum order of 200 pieces suits most press and trade launch runs. A new product introduction (NPI) going to 50 editors, 50 trade buyers, and 100 influencers lands precisely at 200. Brands wanting to retain reserve inventory for follow-up outreach typically order 250–300.
+A launch with 50 editors, 50 trade buyers and 100 influencers needs 200 boxes. An order of 300 would leave 100 boxes for follow-up outreach. Check whether you can use that reserve before placing the order.
 
 [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) quality management is the framework behind the QC procedure on every press kit run. Each box in the production lot is checked for closure alignment, insert fit, wrap tension, and surface finish quality before packing.
 

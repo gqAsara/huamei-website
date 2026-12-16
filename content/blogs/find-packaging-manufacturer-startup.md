@@ -1,6 +1,6 @@
 ---
 title: "How a startup finds a packaging manufacturer: MOQ, samples, and what to verify first"
-description: "A step-by-step sourcing guide for early-stage brands commissioning packaging for the first time. What to send in a first brief, how to evaluate samples, which certifications signal a qualified factory, and why 200 pieces is the realistic entry floor for luxury rigid boxes."
+description: "A step-by-step sourcing guide for early-stage brands commissioning packaging for the first time. What to send in a first brief, how to evaluate samples, which certifications signal a qualified factory, and how to plan for Huamei’s minimum order of 300 pieces."
 slug: "find-packaging-manufacturer-startup"
 section: "blogs"
 primaryKeyword: "find packaging manufacturer for startup"
@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — FSC certificate numbers are publicly verifiable, making them the fastest certification to check before a sampling commitment" }
   - { url: "https://www.bsci-intl.org/", what: "Business Social Compliance Initiative — BSCI audit standard used by international brands to qualify manufacturing partners on social responsibility" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Ninety-nine structures on file across rigid, magnetic, drawer, book families"
   - "Seventeen curated hot-foil colours in-house"
@@ -39,7 +39,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "How does a startup find a reliable packaging manufacturer?"
-  answer: "A startup looking for a packaging manufacturer should brief with a structure reference and a target quantity, verify certifications (FSC, BSCI, or SGS) before ordering, commission a 3–5 piece sample run before the production order, and confirm the factory's realistic MOQ floor — which for rigid luxury boxes starts at 200 pieces at most reputable manufacturers."
+  answer: "A startup looking for a packaging manufacturer should brief with a structure reference and a target quantity, verify certifications (FSC, BSCI, or SGS) before ordering, commission a 3–5 piece sample run before the production order, and confirm the factory’s minimum order. Huamei’s minimum is 300 pieces."
 geo:
   citablePassageCount: 5
   freshnessTarget: "evergreen"
@@ -55,11 +55,11 @@ The first packaging brief for a new brand is usually wrong. Not badly wrong — 
 
 ## How does a startup find a reliable packaging manufacturer?
 
-A startup looking for a packaging manufacturer should brief with a structure reference and a target quantity, verify certifications (FSC, BSCI, or SGS) before ordering, commission a 3–5 piece sample run before the production order, and confirm the factory's realistic MOQ floor — which for rigid luxury boxes starts at 200 pieces at most reputable manufacturers.
+A startup looking for a packaging manufacturer should brief with a structure reference and a target quantity, verify certifications (FSC, BSCI, or SGS) before ordering, commission a 3–5 piece sample run before the production order, and confirm the factory’s minimum order. Huamei’s minimum is 300 pieces.
 
 The sourcing process has three checkpoints: pre-qualification (before any money changes hands), sampling (before production is committed), and production sign-off (before the run ships). Most startup brands skip pre-qualification because it feels like delay. It is not delay — it is the step that prevents a production run arriving wrong or a supplier disappearing after payment.
 
-"For rigid luxury box packaging, the realistic minimum order quantity at a reputable factory is 200+ pieces — below that, hand-assembly cost per unit makes the format unviable for the factory and unaffordable for the brand."
+Huamei’s minimum production order for rigid luxury boxes is 300 pieces. Ask other suppliers to confirm their own minimums and any conditions for combining designs.
 
 ## What should a startup's first brief to a packaging manufacturer contain?
 

@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://www.made-in-china.com/", what: "Made-in-China.com — Chinese manufacturer directory with audit and certification filters" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — social compliance audit certification used to verify factory standards" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
@@ -101,4 +101,4 @@ Certification is the floor, not the ceiling. Once the initial list is built from
 
 "Luxury packaging sourcing moves from directory to sample to reference: directory filters narrow by certification; samples confirm capability against specification; client references confirm reliability across multiple production runs."
 
-Huamei's four factories in Henan, Zhejiang, Sichuan, and Guizhou produce from a 200-piece MOQ, with 7–10 day samples and 15–20 day production. For a worked example of the kind of production these factories deliver, see the [Wuliangye clamshell case study](/volumes/wuliangye-clamshell). Begin a brief at [/begin](/begin).
+Huamei's four factories in Henan, Zhejiang, Sichuan, and Guizhou produce from a 300-piece MOQ, with 7–10 day samples and 15–20 day production. For a worked example of the kind of production these factories deliver, see the [Wuliangye clamshell case study](/volumes/wuliangye-clamshell). Begin a brief at [/begin](/begin).

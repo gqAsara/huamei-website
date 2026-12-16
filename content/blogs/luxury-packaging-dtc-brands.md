@@ -1,6 +1,6 @@
 ---
 title: "Luxury packaging for DTC brands: structures and materials for direct-to-consumer gifting"
-description: "How DTC brands choose rigid box structures, closure types, and surface finishes for direct-to-consumer gifting shipments — covering magnetic closure specifications, mailer compatibility, and lead time planning at MOQ 200+."
+description: "How DTC brands choose rigid box structures, closure types, and surface finishes for direct-to-consumer gifting shipments — covering magnetic closure specifications, mailer compatibility, and lead time planning at MOQ 300+."
 slug: "luxury-packaging-dtc-brands"
 section: "blogs"
 primaryKeyword: "luxury packaging DTC brands"
@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://www.ista.org/", what: "ISTA — International Safe Transit Association testing protocols for parcel-mode shipping" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard for paper packaging" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -81,10 +81,10 @@ Hot-foil stamping holds well through DTC transit because the foil is mechanicall
 
 ## How does MOQ work for a DTC brand starting its first packaging run?
 
-For DTC gifting boxes at Huamei, the public MOQ floor is 200 pieces per structure and finish combination. This covers rigid magnetic closure boxes, drawer boxes, and book-style formats — the structures most used in DTC gifting. A first order at 200 pieces runs through a 7–10 day sampling phase before production is released; the production run ships in 15–20 days after sample approval.
+For DTC gifting boxes at Huamei, the public MOQ floor is 300 pieces. Confirm any split across structures or finishes. This covers rigid magnetic closure boxes, drawer boxes, and book-style formats — the structures most used in DTC gifting. A first order at 300 pieces runs through a 7–10 day sampling phase before production is released; the production run ships in 15–20 days after sample approval.
 
-"Huamei's public MOQ floor of 200 pieces covers rigid magnetic closure, drawer, and book-style box structures — the three formats most used in DTC gifting." This makes a first seasonal run viable before committing to a larger production quantity.
+"Huamei's public MOQ floor of 300 pieces covers rigid magnetic closure, drawer, and book-style box structures — the three formats most used in DTC gifting." This makes a first seasonal run viable before committing to a larger production quantity.
 
 For a DTC brand launching a new product or seasonal edition, the practical sequence is: share a brief at [/begin](/begin), receive a structure recommendation and EXW price, approve the sample, confirm production quantity. The [cosmetic packaging](/industry/cosmetic) category includes finished cases for skincare sets, beauty tools, and subscription-model refill structures at the same MOQ thresholds. For the gifting framing, see [custom rigid boxes for subscription packaging](/blogs/subscription-box-packaging-custom-rigid).
 
-The DTC context also shapes how finishing is specified. A box that ships in a polybag inside a plain outer carton from a fulfillment centre has different surface-protection requirements than one handed to a customer at a retail counter. The [rigid box construction guide](/craft/rigid) covers the full range of greyboard weights, wrap paper grades, and structural formats available at 200+ MOQ, with indicative sampling timelines for each.
+The DTC context also shapes how finishing is specified. A box that ships in a polybag inside a plain outer carton from a fulfillment centre has different surface-protection requirements than one handed to a customer at a retail counter. The [rigid box construction guide](/craft/rigid) covers the full range of greyboard weights, wrap paper grades, and structural formats available at 300+ MOQ, with indicative sampling timelines for each.

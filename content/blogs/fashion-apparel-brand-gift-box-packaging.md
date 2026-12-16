@@ -35,7 +35,7 @@ firstPartyData:
   - "Eighty wrapping papers on file"
   - "Seventeen curated hot-foil colours in-house"
   - "Hot-foil registration held to ±0.1 mm"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
@@ -86,7 +86,7 @@ Surface richness: a full-face repeat pattern offset-printed in one or two colour
 
 ## MOQ and production considerations for fashion seasonal programmes
 
-Fashion packaging programmes — a holiday gift box programme, a seasonal limited-edition collaboration, a store gifting assortment — tend to require larger assortments than spirits or cosmetics programmes. Multiple SKU sizes, multiple colourways for different markets, and mid-season replenishment orders are common. Huamei's MOQ floor is 200+ pieces per SKU; a four-SKU fashion gift box assortment runs at minimum 800 pieces across the range.
+Fashion packaging programmes — a holiday gift box programme, a seasonal limited-edition collaboration, a store gifting assortment — tend to require larger assortments than spirits or cosmetics programmes. Multiple SKU sizes, multiple colourways for different markets, and mid-season replenishment orders are common. Huamei’s minimum order is 300 pieces. For a four-SKU assortment, send the quantities for each size and colour and confirm any split before ordering.
 
 Sample requirements for fashion programmes typically include a physical textile sample in the brief, sent alongside the artwork file, so the paper and lining colour matching can be confirmed before production. The seven-to-ten day sample lead time applies from the date the textile sample arrives, not from the date the brief is submitted.
 
@@ -100,4 +100,4 @@ The [Man Made Crayon case study](/volumes/man-made-crayon) demonstrates a giftin
 
 - FSC Chain-of-Custody standard, https://fsc.org/en
 - ISO 9001:2015 — Quality management systems, https://www.iso.org/iso-9001-quality-management.html
-- Huamei production facts: 99 structures, 17 foils, 80 papers, hot-foil registration ±0.1 mm, MOQ 200+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: 99 structures, 17 foils, 80 papers, hot-foil registration ±0.1 mm, MOQ 300+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

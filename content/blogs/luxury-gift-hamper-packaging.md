@@ -1,6 +1,6 @@
 ---
 title: "Luxury gift hamper packaging: multi-product rigid box structures and insert systems"
-description: "How to package a multi-SKU luxury gift hamper in a rigid box — structural formats, nested insert systems for bottles and jars, surface finishes, and lead time for coordinated hamper programs from 200 pieces."
+description: "How to package a multi-SKU luxury gift hamper in a rigid box — structural formats, nested insert systems for bottles and jars, surface finishes, and lead time for coordinated hamper programs from 300 pieces."
 slug: "luxury-gift-hamper-packaging"
 section: "blogs"
 primaryKeyword: "luxury gift hamper packaging"
@@ -35,7 +35,7 @@ externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 — quality management standard referenced in Huamei's production process" }
   - { url: "https://fsc.org/en", what: "Forest Stewardship Council — FSC chain-of-custody certification for paper and board materials" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Ninety-nine structures on file across four factories"
   - "Hot-foil-to-emboss registration: ±0.1 mm"
@@ -70,7 +70,7 @@ Three structures dominate multi-product luxury gift hamper programs:
 
 **Tray-and-lid with window panel.** A tray format where the lid includes a clear acetate or paper window that shows the product arrangement before opening. Used when the hamper will be sold through retail channels where the buyer sees the product through the window before purchase. Window cut positioning must account for product height variation across the tray compartments.
 
-"A shallow two-piece rigid box for a four-product luxury hamper — outer in 2.0 mm greyboard, tray in 1.5 mm greyboard, compartments at 0.5 mm clearance — can be produced at Huamei from 200 pieces, with samples in 7–10 days."
+"A shallow two-piece rigid box for a four-product luxury hamper — outer in 2.0 mm greyboard, tray in 1.5 mm greyboard, compartments at 0.5 mm clearance — can be produced at Huamei from 300 pieces, with samples in 7–10 days."
 
 ## How should insert trays be specified for a luxury gift hamper?
 
@@ -100,7 +100,7 @@ For US and EU buyers running supplier audits on a hamper program, the relevant c
 
 "Huamei holds FSC, BSCI, and SGS certifications — the supplier qualification set most US and EU buyers require for luxury hamper packaging programs sourced from China."
 
-Brief a luxury gift hamper program at [/begin](/begin) with the full product list (dimensions and weight for each item), target hamper size, quantity, in-hands date, and reference brand positioning. Huamei returns a structure and insert-system recommendation within two business days. MOQ: 200+ pieces. Sample lead time: 7–10 days. Production: 15–20 days.
+Brief a luxury gift hamper program at [/begin](/begin) with the full product list (dimensions and weight for each item), target hamper size, quantity, in-hands date, and reference brand positioning. Huamei returns a structure and insert-system recommendation within two business days. MOQ: 300+ pieces. Sample lead time: 7–10 days. Production: 15–20 days.
 
 ## Sources
 

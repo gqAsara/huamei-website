@@ -1,6 +1,6 @@
 ---
 title: "Eyewear and sunglasses gift box packaging: hinged clamshell, velvet inserts, and foil specifications"
-description: "A production guide for luxury eyewear gift box packaging — hinged clamshell rigid box structures, velvet and EVA insert options, magnetic closures, hot-foil branding, and MOQ from 200 pieces."
+description: "A production guide for luxury eyewear gift box packaging — hinged clamshell rigid box structures, velvet and EVA insert options, magnetic closures, hot-foil branding, and MOQ from 300 pieces."
 slug: "eyewear-sunglasses-gift-box-packaging"
 section: "blogs"
 primaryKeyword: "eyewear gift box packaging"
@@ -31,7 +31,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard — the framework Huamei's production runs against" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -94,7 +94,7 @@ Production runs against [ISO 9001:2015](https://www.iso.org/iso-9001-quality-man
 
 ## Briefing an eyewear gift box
 
-A complete brief for an eyewear rigid box includes: the specific frame model (or a representative frame with the widest temple spread in the range), the target brand colours with Pantone references, the preferred insert material (velvet, EVA, or layered), the closure preference (magnetic or soft-close), the required foil colour if hot-foil is specified, and the destination port and freight terms. MOQ is 200 pieces.
+A complete brief for an eyewear rigid box includes: the specific frame model (or a representative frame with the widest temple spread in the range), the target brand colours with Pantone references, the preferred insert material (velvet, EVA, or layered), the closure preference (magnetic or soft-close), the required foil colour if hot-foil is specified, and the destination port and freight terms. MOQ is 300 pieces.
 
 The shortest path to a sample is to use an existing structure from Huamei's ninety-nine on-file forms and modify the insert geometry to the specific frame. Custom structures require a tooling brief and add to the sample timeline.
 

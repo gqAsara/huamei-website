@@ -1,6 +1,6 @@
 ---
 title: "Skincare set packaging manufacturer: how to brief coordinated rigid boxes for multi-product beauty sets"
-description: "A buyer's guide to commissioning skincare set packaging from a manufacturer — how to brief coordinated lid-and-base rigid boxes for multi-SKU beauty sets, insert trays, FSC and BSCI compliance, and MOQ from 200 pieces."
+description: "A buyer's guide to commissioning skincare set packaging from a manufacturer — how to brief coordinated lid-and-base rigid boxes for multi-SKU beauty sets, insert trays, FSC and BSCI compliance, and MOQ from 300 pieces."
 slug: "skincare-set-packaging-manufacturer"
 section: "blogs"
 primaryKeyword: "skincare set packaging manufacturer"
@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Eighty papers on file; seventeen curated hot-foil colours in-house"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What does a skincare set packaging manufacturer need to know to start production?"
-  answer: "A skincare set packaging manufacturer needs the SKU count and dimensions of every piece in the set, the insert type (foam, paper pulp tray, or vacuum-form), the surface finish for the outer box, and the target certification scope (FSC, BSCI). MOQ starts at 200+ pieces per set configuration."
+  answer: "A skincare set packaging manufacturer needs the SKU count and dimensions of every piece in the set, the insert type (foam, paper pulp tray, or vacuum-form), the surface finish for the outer box, and the target certification scope (FSC, BSCI). Huamei’s minimum order is 300 pieces. Confirm the quantity for each set configuration."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -56,7 +56,7 @@ A skincare set places requirements on a packaging manufacturer that a single-pro
 
 ## What does a skincare set packaging manufacturer need to know to start production?
 
-> A skincare set packaging manufacturer needs the SKU count and dimensions of every piece in the set, the insert type (foam, paper pulp tray, or vacuum-form), the surface finish for the outer box, and the target certification scope (FSC, BSCI). MOQ starts at 200+ pieces per set configuration.
+> A skincare set packaging manufacturer needs the SKU count and dimensions of every piece in the set, the insert type (foam, paper pulp tray, or vacuum-form), the surface finish for the outer box, and the target certification scope (FSC, BSCI). Huamei’s minimum order is 300 pieces. Confirm the quantity for each set configuration.
 
 The brief for a skincare set starts with the product list, not the box. Every piece that will sit inside the finished set — each bottle, jar, tube, or applicator — needs its dimensions confirmed before the box structure can be drawn. Outer box footprint is calculated from the arrangement of the interior tray; wall thickness is calculated from the transit testing requirement; lid depth is calculated from the tallest item in the set.
 
@@ -104,6 +104,6 @@ Huamei holds BSCI, CE, EQS, FSC, and SGS certifications. Factories run on more t
 
 "Huamei holds FSC chain-of-custody and BSCI social compliance certification across four factories, supporting skincare brands entering EU and US retail with a certifiable supply chain for rigid box gift sets."
 
-"Skincare gift set rigid boxes at Huamei ship with 7–10 day sample lead times and 15–20 day production lead times from 200 sets, with tooling held on file for seasonal re-orders."
+"Skincare gift set rigid boxes at Huamei ship with 7–10 day sample lead times and 15–20 day production lead times from 300 sets, with tooling held on file for seasonal re-orders."
 
-Skincare set packaging samples at Huamei run 7–10 days from confirmed dimensions and artwork. Production orders from 200 sets run 15–20 days. For ongoing seasonal gift sets (holiday, CNY, Valentine's), tooling from the first run is held on file. Start a brief at [/begin](/begin).
+Skincare set packaging samples at Huamei run 7–10 days from confirmed dimensions and artwork. Production orders from 300 sets run 15–20 days. For ongoing seasonal gift sets (holiday, CNY, Valentine's), tooling from the first run is held on file. Start a brief at [/begin](/begin).

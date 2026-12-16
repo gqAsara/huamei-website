@@ -1,6 +1,6 @@
 ---
 title: "Custom luxury rigid box manufacturing — what it actually means"
-description: "A custom luxury rigid box manufacturer's working definition: greyboard, wrap, decoration, closure. MOQ 200+, samples in 7–10 days, production in 15–20."
+description: "A custom luxury rigid box manufacturer's working definition: greyboard, wrap, decoration, closure. MOQ 300+, samples in 7–10 days, production in 15–20."
 slug: "custom-luxury-rigid-box-manufacturing"
 section: "margin"
 primaryKeyword: "custom luxury rigid box manufacturer"
@@ -48,7 +48,7 @@ firstPartyData:
   - "22,000 m² of paper and ink across four press floors"
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
   - "3,000+ employees"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Magnetic pull-force range: 6–50 g at 2,800 Gauss"
   - "Greyboard 1.5–3.0 mm; paper 120–400 gsm"
@@ -56,7 +56,7 @@ firstPartyData:
   - "Press floor: Heidelberg and KBA offset"
 featuredSnippetTarget:
   question: "How is a custom luxury rigid box made?"
-  answer: "A custom luxury rigid box is built from greyboard wrapped in printed paper or cloth, decorated with foil or emboss, and finished with a magnetic or telescoping closure. Lead times: 7–10 days for samples, 15–20 days for production. Minimum 200 pieces."
+  answer: "A custom luxury rigid box is built from greyboard wrapped in printed paper or cloth, decorated with foil or emboss, and finished with a magnetic or telescoping closure. Lead times: 7–10 days for samples, 15–20 days for production. Minimum 300 pieces."
 geo:
   citablePassageCount: 7
   freshnessTarget: "quarterly"
@@ -70,11 +70,11 @@ A luxury rigid box is a multi-layer construction of greyboard, paper or cloth wr
 
 ## What counts as a luxury rigid box
 
-A luxury rigid box is distinguished from a folding carton by three things — a multi-layer greyboard core, a separate decorated wrap (paper or cloth), and a closure system that survives unboxing. The core is greyboard between 1.5 and 3.0 mm thick. The wrap is offset-printed paper at 120 to 400 gsm, or a book-cloth such as Iris, Wibalin, or Buckram laminated to a thinner liner. The closure is the part the buyer touches first: a magnetic flap, a telescoping lift-off lid, a drawer that pulls against a slipcase, or a clamshell hinge. The minimum order quantity for rigid construction starts at 200 pieces — well below the five-thousand-piece floor of mass offset folding cartons — which is what makes this format viable for limited-edition luxury launches and Chinese New Year SKUs. Huamei keeps ninety-nine structures on file across the rigid, magnetic, drawer, book, and bespoke families. A buyer briefing a new project usually starts there, picking the structure that already moves the way the brand wants to be opened.
+A luxury rigid box is distinguished from a folding carton by three things — a multi-layer greyboard core, a separate decorated wrap (paper or cloth), and a closure system that survives unboxing. The core is greyboard between 1.5 and 3.0 mm thick. The wrap is offset-printed paper at 120 to 400 gsm, or a book-cloth such as Iris, Wibalin, or Buckram laminated to a thinner liner. The closure is the part the buyer touches first: a magnetic flap, a telescoping lift-off lid, a drawer that pulls against a slipcase, or a clamshell hinge. The minimum order quantity for rigid construction starts at 300 pieces — well below the five-thousand-piece floor of mass offset folding cartons — which is what makes this format viable for limited-edition luxury launches and Chinese New Year SKUs. Huamei keeps ninety-nine structures on file across the rigid, magnetic, drawer, book, and bespoke families. A buyer briefing a new project usually starts there, picking the structure that already moves the way the brand wants to be opened.
 
 ## How is a custom luxury rigid box made?
 
-> A custom luxury rigid box is built from greyboard wrapped in printed paper or cloth, decorated with foil or emboss, and finished with a magnetic or telescoping closure. Lead times: 7–10 days for samples, 15–20 days for production. Minimum 200 pieces.
+> A custom luxury rigid box is built from greyboard wrapped in printed paper or cloth, decorated with foil or emboss, and finished with a magnetic or telescoping closure. Lead times: 7–10 days for samples, 15–20 days for production. Minimum 300 pieces.
 
 The build runs through five steps. First, greyboard die-cutting: a rigid skeleton is cut from board between 1.5 and 3.0 mm. Second, wrap printing: the decorative sheet is printed offset on Heidelberg or KBA presses, usually four to eight colours, at 120 to 400 gsm. Third, surface decoration: hot-foil, emboss, deboss, soft-touch, or spot-UV is applied to the printed wrap before it meets the greyboard. Fourth, closure insertion: magnets at 2,800 Gauss, ribbon pulls, or a telescoping lid lip are seated into the structure during forming. Fifth, hand-assembly: an operator wraps the decorated sheet onto the skeleton, registers the foil to the emboss, closes the corners, and inspects the box under raking light. The first four steps are mechanical. The fifth is where a luxury rigid box becomes a luxury rigid box.
 
@@ -92,7 +92,7 @@ Surface decoration is what the buyer sees before the box is opened. Hot-foil sta
 
 ## MOQ, lead times, and tooling
 
-The published minimum on rigid-box construction is 200 pieces; folding-carton work goes lower. Hand-assembled luxury structures — multi-piece magnetic boxes, multi-tray gifting sets, paper-engineered theatre boxes — sit closer to 700 to 1,000 pieces, because the time an operator spends on each unit amortizes poorly below that. Sample turnaround is 7 to 10 days from the moment artwork is locked. Production runs are 15 to 20 days, measured from the press going on. Foil-heavy decoration adds 5 to 8 days to the production window, because plate-making and foil-to-emboss matching cannot be rushed without losing the registration the design depends on. Custom dies, foil plates, and structural prototypes are tooled per project and amortized into the run. Hand-assembly is the cost driver for a true luxury rigid box — not the materials, not the machines, but the operators on the finishing line. That is the line item designers should plan around first when the brief asks for what a folding carton cannot do.
+Huamei’s minimum production order is 300 pieces. For multi-piece magnetic boxes, multi-tray gifting sets and paper-engineered theatre boxes, include the number of components and assembly steps in the brief. Confirm the price for the complete set.
 
 ## How Huamei approaches rigid-box manufacturing
 

@@ -1,3 +1,4 @@
+import { MINIMUM_ORDER_QUANTITY } from "@/lib/order-terms";
 import Link from "next/link";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { breadcrumbList } from "@/lib/schema/breadcrumbs";
@@ -189,7 +190,7 @@ export default function HouseAboutPage() {
             core), magnetic-closure cases (hidden neodymium, pull-force 6–50 g
             at 2,800 Gauss), drawer and slipcase formats, book-style
             constructions with cloth spines, folding cartons (250–450 gsm
-            SBS), inserts and cradles, and bespoke one-offs from 100 units.
+            SBS), inserts and cradles, and bespoke packaging. Our minimum order is {MINIMUM_ORDER_QUANTITY} pieces.
           </p>
           <p>
             Surface and finishing work is held to printers&rsquo; standards:

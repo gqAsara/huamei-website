@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms — international commercial terms for trade and logistics" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative factory audit standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
   - ">80% green energy (primarily solar) across four factories"
@@ -100,4 +100,4 @@ China is the correct sourcing choice when the packaging specification requires:
 
 **Long-term partnership risk.** A factory founded in 1992 with four facilities across Henan, Zhejiang, Sichuan, and Guizhou has the capacity depth to absorb demand surges, the tooling library to run repeat seasonal programmes, and the institutional memory to maintain consistency across production runs years apart. That stability is a supply-chain risk asset that domestic alternatives with shorter operating histories cannot match.
 
-For a brief on a rigid box specification for the US market, start at [/begin](/begin). MOQ is 200+ pieces; sample lead time is 7–10 days.
+For a brief on a rigid box specification for the US market, start at [/begin](/begin). MOQ is 300+ pieces; sample lead time is 7–10 days.

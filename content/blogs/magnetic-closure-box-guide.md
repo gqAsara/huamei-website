@@ -1,6 +1,6 @@
 ---
 title: "Magnetic closure box: pull-force specifications, structures, and ordering guide"
-description: "How magnetic closure boxes work, what determines pull-force (6–50 g at 2,800 Gauss), how to choose the right closure for your packaging — and how to order from a custom manufacturer at 200+ MOQ."
+description: "How magnetic closure boxes work, what determines pull-force (6–50 g at 2,800 Gauss), how to choose the right closure for your packaging — and how to order from a custom manufacturer at 300+ MOQ."
 slug: "magnetic-closure-box-guide"
 section: "blogs"
 primaryKeyword: "magnetic box"
@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/initiatives/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative social audit framework" }
 firstPartyData:
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss, across closure types and board weights"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Ninety-nine structures on file, including multiple magnetic closure variants"
@@ -103,7 +103,7 @@ Common finishes on magnetic closure boxes:
 
 ## How do I order custom magnetic closure boxes?
 
-Custom magnetic closure boxes from Huamei begin at 200+ pieces. The standard process:
+Custom magnetic closure boxes from Huamei begin at 300+ pieces. The standard process:
 
 1. **Brief:** dimensions (exterior L × W × H), target pull-force range, board weight, surface finish, and insert requirements.
 2. **Structural sample:** 7–10 days from an approved brief to a production-representative sample. Magnets are installed and pull-force is confirmed at this stage.
@@ -114,7 +114,7 @@ Custom magnetic closure boxes from Huamei begin at 200+ pieces. The standard pro
 
 "At 2.0 mm greyboard — the cosmetics-industry standard — magnetic closure pull-force runs 15–30 grams, sufficient for repeated daily access without self-opening."
 
-"Custom magnetic closure boxes from Huamei ship in 15–20 days from an approved sample at a 200+ piece MOQ floor, with structural sampling completed in 7–10 days."
+"Custom magnetic closure boxes from Huamei ship in 15–20 days from an approved sample at a 300+ piece MOQ floor, with structural sampling completed in 7–10 days."
 
 "Huamei's factories run on more than 80% green energy, primarily solar, across all four manufacturing sites in Henan, Zhejiang, Sichuan, and Guizhou."
 

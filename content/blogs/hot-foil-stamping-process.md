@@ -33,7 +33,7 @@ firstPartyData:
   - "Foil palette: seventeen curated colours, in-house"
   - "Heidelberg and KBA presses"
   - "Four factories: Henan, Zhejiang, Sichuan, Guizhou. Founded 1992."
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
 featuredSnippetTarget:
   question: "What is hot foil stamping?"
@@ -111,7 +111,7 @@ Hot foil stamping combines most commonly with deboss, emboss, and soft-touch mat
 
 ## What is the MOQ for hot foil stamping?
 
-Hot foil stamping at Huamei is included as a post-press finishing step in rigid box, paper bag, and mailer production runs starting at MOQ 200+ pieces. Sample lead time is 7–10 days; the brass production die is made at the sample stage and used for the full production run.
+Hot foil stamping at Huamei is included as a post-press finishing step in rigid box, paper bag, and mailer production runs starting at MOQ 300+ pieces. Sample lead time is 7–10 days; the brass production die is made at the sample stage and used for the full production run.
 
 All specifications — foil type, die boundary, registration to any emboss element, laminate base — are confirmed against a physical sample before production is released. Artwork-only confirmation is not sufficient for foil and emboss finishes.
 
@@ -122,4 +122,4 @@ All specifications — foil type, die boundary, registration to any emboss eleme
 - FOGRA, https://www.fogra.org/en/
 - Heidelberg, https://www.heidelberg.com/
 - KBA, https://www.kba.com/en/
-- Huamei first-party data: foil-to-emboss registration ±0.1 mm, foil palette seventeen curated colours in-house, Heidelberg and KBA presses, MOQ 200+, sample lead time 7–10 days, four factories, founded 1992
+- Huamei first-party data: foil-to-emboss registration ±0.1 mm, foil palette seventeen curated colours in-house, Heidelberg and KBA presses, MOQ 300+, sample lead time 7–10 days, four factories, founded 1992

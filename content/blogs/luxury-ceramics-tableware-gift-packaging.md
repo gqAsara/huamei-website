@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://ista.org/", what: "International Safe Transit Association — maintains ISTA test protocols for consumer and commercial package transit performance" }
 firstPartyData:
   - "Transit testing: high 50 °C / low -30 °C environmental range, 24-hour vibration simulation, drop, aging, empty-box compression"
-  - "MOQ: 200+ pieces"
+  - "MOQ: 300+ pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Ninety-nine structures on file across four factories"
@@ -98,7 +98,7 @@ For the spirits category — where rigid box construction and insert specificati
 
 ## Brief, MOQ, and lead times
 
-MOQ is 200 pieces. Samples in 7–10 days from locked artwork and physical product sample receipt. Production in 15–20 days. Ocean freight adds 3–6 weeks depending on the US or EU destination port.
+MOQ is 300 pieces. Samples in 7–10 days from locked artwork and physical product sample receipt. Production in 15–20 days. Ocean freight adds 3–6 weeks depending on the US or EU destination port.
 
 See [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing) for a full account of the brief-to-warehouse sequence.
 

@@ -29,8 +29,11 @@ export function displayablePhoto(image?: NewsImage | null): Pick<NewsImage, "url
       !/^\/news-media\/[a-z0-9_-]+(?:\.[a-z0-9_-]+)*\.(?:jpe?g|webp|png)$/i.test(image.url) ||
       typeof image.alt !== "string" || !image.alt.trim() ||
       typeof image.credit !== "string" || !image.credit.trim() ||
-      typeof image.license !== "string" || !uncreditedLicenses.has(image.license.trim().toLowerCase()) ||
+      typeof image.license !== "string" ||
       !URL.canParse(image.sourceUrl) || new URL(image.sourceUrl).protocol !== "https:") return undefined;
+  if (image.license === "Huamei supplied") {
+    if (image.credit !== "Huamei Packaging" || image.sourceUrl !== `https://huamei.io${image.url}`) return undefined;
+  } else if (!uncreditedLicenses.has(image.license.trim().toLowerCase())) return undefined;
   return { url: image.url, alt: image.alt };
 }
 
@@ -44,6 +47,30 @@ export type NewsItem = {
   kind?: "question" | "news" | "reference";
   image?: NewsImage | null;
 };
+
+const referenceLabels = {
+  blogs: "Read the buyer guide",
+  craft: "Explore the packaging structure",
+  house: "See how Huamei works",
+  industry: "Explore packaging for this industry",
+  work: "See the packaging example",
+};
+
+export function buyerReference(item: NewsItem | null) {
+  if (item?.image?.license !== "Huamei supplied" || !displayablePhoto(item.image)) return null;
+  const match = /^https:\/\/huamei\.io\/(blogs|craft|house|industry|work)\/([a-z0-9-]+)$/.exec(item.sourceUrl);
+  if (match) {
+    const section = match[1] as keyof typeof referenceLabels;
+    return { href: `/${section}/${match[2]}`, label: referenceLabels[section] };
+  }
+  if (item.sourceUrl === "https://iccwbo.org/business-solutions/incoterms-rules/") {
+    return { href: "/blogs/how-to-read-rigid-box-quotation-china", label: "Compare rigid box quotes" };
+  }
+  if (item.sourceUrl === "https://connect.fsc.org/document-centre/documents/retrieve/5a03a90b-3407-4d70-9ce9-d7b27d07e746#page=39") {
+    return { href: "/blogs/fsc-certified-rigid-box-supplier", label: "Check a supplier’s FSC documentation" };
+  }
+  return null;
+}
 
 export type NewsSummary = {
   date: string;

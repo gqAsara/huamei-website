@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; FSC-certified packaging papers apply to seasonal gift programmes where sustainability documentation is required" }
 firstPartyData:
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sea freight transit China to US West Coast: approximately 25–30 days"
   - "Seventeen curated hot-foil colours in-house, including black, burnt orange, and deep burgundy foil options"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
@@ -106,4 +106,4 @@ The certification requirement does not extend the lead time or alter the brief c
 
 - National Retail Federation — Halloween consumer spending survey, https://nrf.com/topics/consumer-research/halloween
 - FSC Chain-of-Custody standard, https://fsc.org/en
-- Huamei production facts: sample 7–10 days, production 15–20 days, MOQ 200+, 17 foils in-house, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: sample 7–10 days, production 15–20 days, MOQ 300+, 17 foils in-house, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

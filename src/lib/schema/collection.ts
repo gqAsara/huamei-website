@@ -1,3 +1,5 @@
+import { MINIMUM_ORDER_QUANTITY } from "../order-terms";
+
 const SITE = "https://huamei.io" as const;
 
 export function craftItemList() {
@@ -43,7 +45,7 @@ export function industryItemList() {
     "@id": `${SITE}/industry#list`,
     name: "Huamei luxury packaging by industry sector",
     description:
-      "Custom luxury packaging for cosmetic & skincare, wine spirits & tea, seasonal gifting, and wellness brands. 26 projects on file. MOQ 200+, since 1992.",
+      `Custom luxury packaging for cosmetic & skincare, wine spirits & tea, seasonal gifting, and wellness brands. 26 projects on file. MOQ ${MINIMUM_ORDER_QUANTITY} pieces, since 1992.`,
     url: `${SITE}/industry`,
     numberOfItems: 4,
     itemListElement: [

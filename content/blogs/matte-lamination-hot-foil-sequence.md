@@ -33,7 +33,7 @@ firstPartyData:
   - "Hot-foil temperature range: 120–160°C, dwell 0.4–0.8 seconds across Huamei press lines"
   - "Foil-to-emboss registration held to ±0.1 mm (industry-typical ±0.3 mm)"
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ 200+ pieces; sample lead time 7–10 days; production 15–20 days"
+  - "MOQ 300+ pieces; sample lead time 7–10 days; production 15–20 days"
 featuredSnippetTarget:
   question: "Should matte lamination go before or after hot foil stamping?"
   answer: "Matte OPP lamination must go before hot foil stamping. The correct sequence is offset print → matte laminate → hot foil. Applying matte laminate over foil causes the film to fail to bond to the metallic surface, leading to edge delamination under flex within months of retail use."

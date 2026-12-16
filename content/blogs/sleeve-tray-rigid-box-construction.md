@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody certification for paper and board" }
 firstPartyData:
   - "Ninety-nine structures on file across four factories"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Transit testing: high 50 °C / low -30 °C environmental, 24-hour vibration, drop, aging, empty-box compression"
@@ -103,10 +103,10 @@ Consistent colour between the sleeve and tray requires the same paper batch and 
 
 "A sleeve-and-tray structure with a shared outer sleeve and variable inner trays reduces tooling cost for brands with multiple SKUs — one sleeve design, one mould cost, many product variants."
 
-[FSC](https://fsc.org/en)-certified greyboard and wrap papers are available for sleeve-and-tray constructions at Huamei's standard MOQ of 200+ pieces and 15–20 day production cycle.
+[FSC](https://fsc.org/en)-certified greyboard and wrap papers are available for sleeve-and-tray constructions at Huamei's standard MOQ of 300+ pieces and 15–20 day production cycle.
 
 ## How to write a sleeve-and-tray brief
 
 A complete sleeve-and-tray brief states: external sleeve dimensions (length × width × height, in millimetres), tray depth, greyboard weight (sleeve and tray), wrap paper for sleeve exterior, interior lining paper, wrap paper for tray exterior, surface treatments on each piece (foil colour from seventeen on file, laminate type), any insert specification (EVA foam, moulded pulp, satin), and certification requirements (FSC, BSCI).
 
-Sample production runs 7–10 days from artwork lock and delivers one assembled sleeve-and-tray unit. Production of 200+ sets follows at 15–20 days from sample sign-off. Start a brief at [/begin](/begin).
+Sample production runs 7–10 days from artwork lock and delivers one assembled sleeve-and-tray unit. Production of 300+ sets follows at 15–20 days from sample sign-off. Start a brief at [/begin](/begin).

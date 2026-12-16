@@ -1,6 +1,6 @@
 ---
 title: "Spirits gift box manufacturing: rigid box structures and finishes for baijiu and premium spirits"
-description: "How rigid gift boxes for baijiu, whisky, and premium spirits are constructed — covering clamshell, book-style, and octagonal theatre structures, foil and emboss finishes, greyboard weights, and how the production process works at MOQ 200+."
+description: "How rigid gift boxes for baijiu, whisky, and premium spirits are constructed — covering clamshell, book-style, and octagonal theatre structures, foil and emboss finishes, greyboard weights, and how the production process works at MOQ 300+."
 slug: "spirits-gift-box-manufacturer-guide"
 section: "blogs"
 primaryKeyword: "spirits gift box manufacturer"
@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — risk and cost transfer in international shipments" }
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
@@ -91,7 +91,7 @@ A complete brief for a spirits gift box covers five elements:
 
 **2. Structure type.** Clamshell, book-style, octagonal, or drawer. If unsure, share a reference product at a similar price point — the factory can match the structural register without copying the design.
 
-**3. Volume and launch date.** Volume determines amortisation of dies and tools. At 200 pieces (the Huamei public MOQ floor), a single foil die and a standard foam insert are economic. At 2,000 pieces and above, multi-pass foil with a custom pulp insert becomes viable per-unit. The launch date sets the production calendar: 7–10 days for sample, 15–20 days for production, plus freight. Under [Incoterms FOB](https://iccwbo.org/business-solutions/incoterms-rules/), the buyer's freight forwarder collects at the factory gate.
+**3. Volume and launch date.** Volume determines amortisation of dies and tools. At 300 pieces (the Huamei public MOQ floor), a single foil die and a standard foam insert are economic. At 2,000 pieces and above, multi-pass foil with a custom pulp insert becomes viable per-unit. The launch date sets the production calendar: 7–10 days for sample, 15–20 days for production, plus freight. Under [Incoterms FOB](https://iccwbo.org/business-solutions/incoterms-rules/), the buyer's freight forwarder collects at the factory gate.
 
 **4. Decoration intent.** Foil colour(s), emboss placement, print colour count, lamination type. Artwork at vector resolution for all foil and emboss elements.
 

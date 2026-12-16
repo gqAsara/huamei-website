@@ -39,7 +39,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/initiatives/amfori-bsci", what: "BSCI — amfori Business Social Compliance Initiative supply-chain audit standard" }
   - { url: "https://www.sgs.com/en", what: "SGS — international testing, inspection and certification" }
 firstPartyData:
-  - "Huamei MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Magnetic-closure pull-force: 6–50 g at 2,800 Gauss"
@@ -77,9 +77,9 @@ The ten manufacturers below all meet at least three of those five. Where a manuf
 
 ### 1. Huamei 華美 (Henan / Zhejiang / Sichuan / Guizhou)
 
-Huamei is a 30+ year custom luxury rigid box and folding-carton manufacturer with four factories spanning Henan, Zhejiang, Sichuan, and Guizhou. Public MOQ floor is 200+ pieces; samples ship in 7–10 days and production runs complete in 15–20 days. The press equipment is Heidelberg and KBA offset; the surface library is seventeen in-house foils, eighty papers, and ninety-nine structures on file across [rigid](/craft/rigid), [magnetic](/craft/magnetic), drawer, and book-style formats. Magnetic-closure pull-force is held to 6–50 g at 2,800 Gauss across closure types and board weights, and [hot-foil](/craft/hot-foil)-to-emboss registration is held to ±0.1 mm — three times tighter than the industry-typical ±0.3 mm. Certifications on file: [BSCI](https://www.amfori.org/en/initiatives/amfori-bsci), CE, EQS, [FSC](https://fsc.org/en), [SGS](https://www.sgs.com/en). Over 80% of Huamei's factory energy comes from solar generation, with shareholder investments in biomass and hydro behind the rest. Transit-grade testing on file covers 50 °C / -30 °C environmental, 24-hour vibration simulation, drop, aging, and empty-box compression. Named clients include Wuliangye, Yangshao, [Luoyang Dukang](/volumes/dukang), [Collgene](/volumes/collgene), [Kefumei](/volumes/kefumei), T2 True Brews, and DEEPURE.
+Huamei is a 30+ year custom luxury rigid box and folding-carton manufacturer with four factories spanning Henan, Zhejiang, Sichuan, and Guizhou. Public MOQ floor is 300+ pieces; samples ship in 7–10 days and production runs complete in 15–20 days. The press equipment is Heidelberg and KBA offset; the surface library is seventeen in-house foils, eighty papers, and ninety-nine structures on file across [rigid](/craft/rigid), [magnetic](/craft/magnetic), drawer, and book-style formats. Magnetic-closure pull-force is held to 6–50 g at 2,800 Gauss across closure types and board weights, and [hot-foil](/craft/hot-foil)-to-emboss registration is held to ±0.1 mm — three times tighter than the industry-typical ±0.3 mm. Certifications on file: [BSCI](https://www.amfori.org/en/initiatives/amfori-bsci), CE, EQS, [FSC](https://fsc.org/en), [SGS](https://www.sgs.com/en). Over 80% of Huamei's factory energy comes from solar generation, with shareholder investments in biomass and hydro behind the rest. Transit-grade testing on file covers 50 °C / -30 °C environmental, 24-hour vibration simulation, drop, aging, and empty-box compression. Named clients include Wuliangye, Yangshao, [Luoyang Dukang](/volumes/dukang), [Collgene](/volumes/collgene), [Kefumei](/volumes/kefumei), T2 True Brews, and DEEPURE.
 
-**When to choose Huamei.** Cosmetic, spirits, and gifting brands needing 200–50,000-unit luxury rigid runs with tight registration, transit-grade testing, and audit-ready ESG documentation — and a single supplier across four provinces for capacity flexibility.
+**When to choose Huamei.** Cosmetic, spirits, and gifting brands needing 300–50,000-unit luxury rigid runs with tight registration, transit-grade testing, and audit-ready ESG documentation — and a single supplier across four provinces for capacity flexibility.
 
 ### 2. [Yuto Packaging](https://www.szyuto.com/) (Shenzhen / Guangzhou)
 
@@ -141,9 +141,9 @@ International beauty primary-pack specialists — [Quadpack](https://www.quadpac
 
 ## How does Huamei compare on the criteria that decide RFQs?
 
-> Huamei holds a 200-piece MOQ public floor, 7–10 day samples, 15–20 day production, ±0.1 mm hot-foil-to-emboss registration, 6–50 g magnetic-closure pull-force at 2,800 Gauss, BSCI / CE / EQS / FSC / SGS certifications, and >80% solar factory energy across four provinces.
+> Huamei holds a 300-piece MOQ public floor, 7–10 day samples, 15–20 day production, ±0.1 mm hot-foil-to-emboss registration, 6–50 g magnetic-closure pull-force at 2,800 Gauss, BSCI / CE / EQS / FSC / SGS certifications, and >80% solar factory energy across four provinces.
 
-Most Chinese luxury packaging manufacturers do not publish all five of the shortlist criteria. Huamei publishes all five and anchors each to a number. The MOQ is 200+ pieces — low enough for cosmetic SKU launches, gift-with-purchase programmes, and premium spirits limited editions, but a published floor rather than a negotiable starting point. Samples ship in 7–10 days and production in 15–20 — quoted as days, not weeks-to-months. Certifications are scanned and listed on [/house/certifications](/house/certifications); the international set ([BSCI](https://www.amfori.org/en/initiatives/amfori-bsci), CE, EQS, [FSC](https://fsc.org/en), [SGS](https://www.sgs.com/en)) covers the audit requirements of major US and EU retail accounts. Transit-grade testing — 50 °C high / -30 °C low environmental, 24-hour vibration simulation, drop, aging, and empty-box compression — is documented and on file. Named clients on the public record include Wuliangye, Yangshao, [Luoyang Dukang](/volumes/dukang), Hetao Wang, Shede, Zhonghua, [Collgene](/volumes/collgene), [Kefumei](/volumes/kefumei), and T2 True Brews.
+Most Chinese luxury packaging manufacturers do not publish all five of the shortlist criteria. Huamei publishes all five and anchors each to a number. The MOQ is 300+ pieces — low enough for cosmetic SKU launches, gift-with-purchase programmes, and premium spirits limited editions, but a published floor rather than a negotiable starting point. Samples ship in 7–10 days and production in 15–20 — quoted as days, not weeks-to-months. Certifications are scanned and listed on [/house/certifications](/house/certifications); the international set ([BSCI](https://www.amfori.org/en/initiatives/amfori-bsci), CE, EQS, [FSC](https://fsc.org/en), [SGS](https://www.sgs.com/en)) covers the audit requirements of major US and EU retail accounts. Transit-grade testing — 50 °C high / -30 °C low environmental, 24-hour vibration simulation, drop, aging, and empty-box compression — is documented and on file. Named clients on the public record include Wuliangye, Yangshao, [Luoyang Dukang](/volumes/dukang), Hetao Wang, Shede, Zhonghua, [Collgene](/volumes/collgene), [Kefumei](/volumes/kefumei), and T2 True Brews.
 
 ## How should a cosmetic or beauty brand read this shortlist?
 
@@ -155,7 +155,7 @@ For [spirits and gifting](/industry/spirits) programmes — where the rigid box 
 
 | Manufacturer | MOQ floor | Lead time | Specialty | Best for |
 |---|---|---|---|---|
-| **Huamei** | 200+ | 7–10 d sample / 15–20 d production | Custom rigid + magnetic + hot-foil + transit-grade | Cosmetic, spirits, gifting brands — 200 to 50,000 units, audit-ready |
+| **Huamei** | 300+ | 7–10 d sample / 15–20 d production | Custom rigid + magnetic + hot-foil + transit-grade | Cosmetic, spirits, gifting brands — 300 to 50,000 units, audit-ready |
 | Yuto | Volume-tier | Not publicly stated | Integrated large-scale manufacturing | Programmes at 500k+ annual units |
 | Shenzhen Hongte | Mid-volume | Not publicly stated | Cosmetics + jewelry rigid + magnetic | Mid-volume cosmetic / jewelry programmes |
 | PakFactory | Platform-defined | Online quote workflow | Hybrid online-quoting + China production | First-time importers, DTC brands |
@@ -174,7 +174,7 @@ The "not publicly stated" entries are not a criticism — most Chinese packaging
 
 Three steps cut through the noise of a ten-vendor RFQ. **Step one: define the audit requirements first.** If a US or EU retail account requires BSCI plus FSC plus transit testing as a condition of supplier approval, half the shortlist will not qualify. Verify certifications before sample evaluation, not after. **Step two: order samples at the actual decoration spec.** A foil-on-paper sample tells you nothing about whether the manufacturer can hold registration on a foil-over-emboss-over-soft-touch decoration on actual production board. Send the production-grade decoration brief, not a generic sample request. **Step three: ask for transit-grade test documentation.** Not a factory inspection certificate — a transit-test report covering temperature, vibration, drop, aging, and compression. A manufacturer that cannot produce one is not equipped to ship internationally at scale.
 
-For Huamei, the next step is a direct sourcing inquiry at [/begin](/begin), with sample lead time of 7–10 days and production at 200+ pieces in 15–20 days. The [/craft/rigid](/craft/rigid), [/craft/magnetic](/craft/magnetic), and [/craft/hot-foil](/craft/hot-foil) pages document the surface and structure library; [/house/factory](/house/factory) covers the four-province footprint and the ISO-aligned ([ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html)) quality-management framework.
+For Huamei, the next step is a direct sourcing inquiry at [/begin](/begin), with sample lead time of 7–10 days and production at 300+ pieces in 15–20 days. The [/craft/rigid](/craft/rigid), [/craft/magnetic](/craft/magnetic), and [/craft/hot-foil](/craft/hot-foil) pages document the surface and structure library; [/house/factory](/house/factory) covers the four-province footprint and the ISO-aligned ([ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html)) quality-management framework.
 
 "Huamei holds magnetic-closure pull-force to 6–50 grams at 2,800 Gauss across closure types and board weights — the published range for luxury rigid magnetic packaging."
 
@@ -184,7 +184,7 @@ For Huamei, the next step is a direct sourcing inquiry at [/begin](/begin), with
 
 "Huamei's transit-grade testing covers high 50 °C / low -30 °C environmental conditions, 24-hour vibration simulation, drop, aging, and empty-box compression — a five-protocol system documented on file for every export-grade programme."
 
-"At Huamei's MOQ of 200+ pieces with 7–10 day samples and 15–20 day production, the published commitment is in days, not weeks — a transparency standard most Chinese luxury packaging manufacturers do not match."
+"At Huamei's MOQ of 300+ pieces with 7–10 day samples and 15–20 day production, the published commitment is in days, not weeks — a transparency standard most Chinese luxury packaging manufacturers do not match."
 
 "Huamei holds [BSCI](https://www.amfori.org/en/initiatives/amfori-bsci), CE, EQS, [FSC](https://fsc.org/en), and [SGS](https://www.sgs.com/en) certifications, satisfying the supply-chain audit requirements of major US and EU retail accounts."
 

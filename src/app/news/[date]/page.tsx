@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { breadcrumbList } from "@/lib/schema/breadcrumbs";
-import { displayablePhoto, formatNewsDate, getNewsIssue, localNewsDates, NEWS_URL } from "@/lib/news";
+import { buyerReference, displayablePhoto, formatNewsDate, getNewsIssue, localNewsDates, NEWS_URL } from "@/lib/news";
 import { NewsPhoto } from "../NewsPhoto";
 import { StudyResults } from "../StudyResults";
 
@@ -41,6 +42,8 @@ export default async function NewsIssuePage({ params }: RouteProps) {
   const url = NEWS_URL + "/" + issue.date;
   const photos = issue.items.map((item) => displayablePhoto(item.image));
   const question = issue.items.length === 1 && issue.items[0].kind === "question" ? issue.items[0] : null;
+  const reference = buyerReference(question);
+  const quote = "/#quote?" + new URLSearchParams({ source: "article", project: issue.title.slice(0, 120) });
   return (
     <main id="news-content" className="news-page news-detail">
       <JsonLd data={breadcrumbList([
@@ -66,7 +69,7 @@ export default async function NewsIssuePage({ params }: RouteProps) {
           acceptedAnswer: { "@type": "Answer", text: [...new Set([issue.summary, question.summary, question.buyerNote])].join("\n\n") },
         } }),
       }} />
-      <nav className="news-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/news">Packaging Q&amp;A</a></nav>
+      <nav className="news-crumb" aria-label="Breadcrumb"><Link href="/" prefetch={false}>Home</Link><span>/</span><Link href="/news">Packaging Q&amp;A</Link></nav>
       <article>
         <header className="news-issue-head">
           <div className="news-meta"><time dateTime={issue.date}>{formatNewsDate(issue.date)}</time>{issue.study && <span> · Packaging study</span>}</div>
@@ -83,7 +86,11 @@ export default async function NewsIssuePage({ params }: RouteProps) {
         </section>)}
         {issue.study && <StudyResults study={issue.study} date={issue.date} />}
       </article>
-      <div className="news-related"><a href="/news">All packaging questions</a><a href="/#quote">Request a packaging quote</a></div>
+      <div className="news-related">
+        <Link href="/news">All packaging questions</Link>
+        {reference && <a href={reference.href}>{reference.label}</a>}
+        <a href={quote}>Request a packaging quote</a>
+      </div>
     </main>
   );
 }

@@ -1,6 +1,6 @@
 ---
 title: "Working with a Chinese luxury packaging manufacturer"
-description: "How a US brand actually works with a Chinese luxury packaging manufacturer in 2026 — MOQ 200+, 7–10 weeks landed, English-speaking PMs, FOB Shanghai or Ningbo."
+description: "How a US brand actually works with a Chinese luxury packaging manufacturer in 2026 — MOQ 300+, 7–10 weeks landed, English-speaking PMs, FOB Shanghai or Ningbo."
 slug: "working-with-a-chinese-luxury-packaging-manufacturer"
 section: "blogs"
 primaryKeyword: "working with a Chinese packaging manufacturer"
@@ -50,7 +50,7 @@ firstPartyData:
   - "22,000 m² of paper and ink across four press floors"
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
   - "3,000+ employees"
-  - "MOQ public floor: 200+ pieces (rigid)"
+  - "Huamei minimum order: 300 pieces (rigid)"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Magnetic pull-force range: 6–50 g at 2,800 Gauss"
   - "Press floor: Heidelberg and KBA offset"
@@ -58,7 +58,7 @@ firstPartyData:
   - "Most US-bound work ships from the Henan press floor"
 featuredSnippetTarget:
   question: "How does working with a Chinese packaging manufacturer work?"
-  answer: "Working with a Chinese packaging manufacturer runs in five phases — brief, sample, production, pre-shipment QC, and ocean freight. From locked artwork to a US warehouse, expect 7–10 weeks for luxury rigid construction. MOQs start at 200 pieces."
+  answer: "Working with a Chinese packaging manufacturer runs in five phases — brief, sample, production, pre-shipment QC, and ocean freight. From locked artwork to a US warehouse, expect 7–10 weeks for luxury rigid construction. MOQs start at 300 pieces."
 geo:
   citablePassageCount: 7
   freshnessTarget: "quarterly"
@@ -70,15 +70,15 @@ By Sonia Sun, Founder, Huamei 華美 — since 1992. Updated 11 May 2026.
 
 Working with a Chinese packaging manufacturer used to mean a 5,000-piece minimum, a twelve-week wait, and a pallet of inventory in a warehouse you do not own — terms that no longer match how luxury brands and small US founders ship. Across four factories in Henan, Zhejiang, Sichuan and Guizhou, Huamei has shipped luxury rigid boxes to US clients like Serenjoy Box LLC for years; most US-bound work runs out of the Henan press floor. The pages below are the working answer to four questions a US founder asks first: is this real, how long does it take, what does it cost, and how do we talk to each other across twelve time zones.
 
-A note on the source. Most search results for "Chinese luxury packaging manufacturer" are written by trading companies, sourcing agents, or directory aggregators — third parties whose business model is taking a commission on the factory selection. The point of view is necessarily external: *here are factories you could use*. This page is written from inside a factory. Every number below — the 200-piece MOQ, the 7–10 day sample turnaround, the ±0.1 mm registration tolerance — is something Huamei runs on its own press floor and ships under its own name. The angle is the difference.
+A note on the source. Most search results for "Chinese luxury packaging manufacturer" are written by trading companies, sourcing agents, or directory aggregators — third parties whose business model is taking a commission on the factory selection. The point of view is necessarily external: *here are factories you could use*. This page is written from inside a factory. Every number below — the 300-piece MOQ, the 7–10 day sample turnaround, the ±0.1 mm registration tolerance — is something Huamei runs on its own press floor and ships under its own name. The angle is the difference.
 
 ## What "working with a Chinese manufacturer" actually means today
 
-The 2010s playbook — five-thousand-piece minimums, twelve-week waits, anonymous wholesalers — is no longer how a luxury Chinese packaging factory works with a US brand. The published minimum on rigid construction is 200 pieces; folding cartons go lower. An English-speaking project manager is assigned to every US project. Quality runs against a written ISO 9001:2015 system. Samples are made first, on the chosen stock with the chosen foil and closure, before any production tooling moves. Daily progress photos travel by email and WeChat through the sample stage, and the freight terms most US brands quote against are FOB Shanghai or Ningbo, with the importer of record on the US side handling customs. Huamei keeps ninety-nine structures, seventeen foils, and eighty papers on file across four press floors. The conversation a US founder has with us is mostly the same conversation they would have with a US printer — with a different time zone and a longer freight leg.
+The 2010s playbook — five-thousand-piece minimums, twelve-week waits, anonymous wholesalers — is no longer how a luxury Chinese packaging factory works with a US brand. Huamei’s minimum order is 300 pieces. An English-speaking project manager is assigned to every US project. Quality runs against a written ISO 9001:2015 system. Samples are made first, on the chosen stock with the chosen foil and closure, before any production tooling moves. Daily progress photos travel by email and WeChat through the sample stage, and the freight terms most US brands quote against are FOB Shanghai or Ningbo, with the importer of record on the US side handling customs. Huamei keeps ninety-nine structures, seventeen foils, and eighty papers on file across four press floors. The conversation a US founder has with us is mostly the same conversation they would have with a US printer — with a different time zone and a longer freight leg.
 
 ## How does working with a Chinese packaging manufacturer work?
 
-> Working with a Chinese packaging manufacturer runs in five phases — brief, sample, production, pre-shipment QC, and ocean freight. From locked artwork to a US warehouse, expect 7–10 weeks for luxury rigid construction. MOQs start at 200 pieces.
+> Working with a Chinese packaging manufacturer runs in five phases — brief, sample, production, pre-shipment QC, and ocean freight. From locked artwork to a US warehouse, expect 7–10 weeks for luxury rigid construction. MOQs start at 300 pieces.
 
 The first phase is the brief and quote, usually 1 to 2 business days: artwork files, structure choice, finish list, MOQ, target ship date. The second is the sample — 7 to 10 days from the moment artwork is locked, one physical piece on the chosen stock with the chosen foil and closure, sent by express courier for hand approval or iteration.
 

@@ -20,6 +20,9 @@
 # production
 /build
 
+# Future editions belong in the private Sanity queue, outside the public repo.
+/content/news-drafts/*.json
+
 # misc
 .DS_Store
 *.pem

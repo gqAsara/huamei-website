@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://www.ista.org/", what: "ISTA — International Safe Transit Association, transit simulation protocols" }
 firstPartyData:
   - "Ninety-nine structures on file across four factories"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Transit testing: high 50 °C / low -30 °C environmental, 24-hour vibration, drop, aging, compression"
@@ -98,8 +98,8 @@ The cost driver in a rigid box is the greyboard and the hand-assembly of the str
 
 The cost driver in a luxury paper bag is the board weight and the handle specification: heavier board, thicker twisted cord, and a longer panel print area each add to the unit cost. A paper bag specified at 350 gsm coated board with twisted cotton handles and soft-touch lamination costs less than an equivalent-footprint rigid box at 2.0 mm greyboard with the same surface treatment — but the paper bag cannot replace the rigid box's structural function.
 
-"Huamei has ninety-nine structures on file across four factories — rigid boxes, paper bags, sleeves, drawers, clamshells, and carriers — with an MOQ floor of 200+ pieces on all formats."
+"Huamei has ninety-nine structures on file across four factories — rigid boxes, paper bags, sleeves, drawers, clamshells, and carriers — with an MOQ floor of 300+ pieces on all formats."
 
-"A rigid box from Huamei starts from a 200-piece MOQ with a 7–10 day sample window and a 15–20 day production run — the same lead-time structure as a paper bag in the same programme."
+"A rigid box from Huamei starts from a 300-piece MOQ with a 7–10 day sample window and a 15–20 day production run — the same lead-time structure as a paper bag in the same programme."
 
 "More than 80% of energy across Huamei's four factories comes from solar generation — a supply-chain ESG claim that applies to both rigid box and paper bag production."

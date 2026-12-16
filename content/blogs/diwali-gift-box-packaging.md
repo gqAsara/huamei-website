@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house; eighty papers on file"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -39,7 +39,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What makes a good Diwali gift box packaging structure?"
-  answer: "A Diwali gift box packaging structure combines a rigid greyboard base (1.5–2.0 mm) with warm metallic foil — gold, copper, or champagne — applied by hot-stamping at ±0.1 mm registration. Magnetic closure formats and drawer-style boxes are the preferred structures for premium gifting in the festival category. MOQ from 200 pieces."
+  answer: "A Diwali gift box packaging structure combines a rigid greyboard base (1.5–2.0 mm) with warm metallic foil — gold, copper, or champagne — applied by hot-stamping at ±0.1 mm registration. Magnetic closure formats and drawer-style boxes are the preferred structures for premium gifting in the festival category. MOQ from 300 pieces."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -55,7 +55,7 @@ Diwali falls on 20 October 2026. For international brands, the retail window ope
 
 ## What makes a good Diwali gift box packaging structure?
 
-> A Diwali gift box packaging structure combines a rigid greyboard base (1.5–2.0 mm) with warm metallic foil — gold, copper, or champagne — applied by hot-stamping at ±0.1 mm registration. Magnetic closure formats and drawer-style boxes are the preferred structures for premium gifting in the festival category. MOQ from 200 pieces.
+> A Diwali gift box packaging structure combines a rigid greyboard base (1.5–2.0 mm) with warm metallic foil — gold, copper, or champagne — applied by hot-stamping at ±0.1 mm registration. Magnetic closure formats and drawer-style boxes are the preferred structures for premium gifting in the festival category. MOQ from 300 pieces.
 
 Diwali packaging sits in a distinct gift-giving register: the recipient opens it once, in ceremony. The structural requirement is that the box communicates value before the product is revealed — through weight, tactile texture, and the visual density of the foil treatment on the outer face. A soft-touch matte surface with gold foil on a 2.0 mm greyboard base is the most common combination. The matte texture absorbs light; the gold foil reflects it. The contrast communicates precisely the register the category expects.
 
@@ -102,4 +102,4 @@ For Indian domestic delivery (distribution in India by a local logistics partner
 
 Huamei holds BSCI, CE, EQS, FSC, and SGS certifications across the four factories. The factories operate on >80% green energy, primarily solar — a measurable ESG credential for brands with Scope 3 emissions reporting. For procurement teams building a supplier audit package, certificate documentation is available on request.
 
-MOQ for Diwali rigid box packaging starts at 200+ pieces. To brief a Diwali packaging programme for October 2026, start at [/begin](/begin) with product dimensions, quantities, and surface treatment preferences.
+MOQ for Diwali rigid box packaging starts at 300+ pieces. To brief a Diwali packaging programme for October 2026, start at [/begin](/begin) with product dimensions, quantities, and surface treatment preferences.

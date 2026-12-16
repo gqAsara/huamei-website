@@ -276,7 +276,7 @@ const studioCollection = (() => {
    <ol><li><b>Send your brief</b><p>Share a photo, approximate quantity and destination.</p></li><li><b>Check the fit</b><p>Review a structural sample before signing off artwork and finishes.</p></li><li><b>Approve production</b><p>Agree on the signed sample, inspection points and delivery schedule.</p></li></ol>${link('How to order →','#ordering')}</div></section>
    ${fieldStories()}
    ${information()}
-   <section class="wrap final-rfq">${invitation('Have a project in mind?','A reference image and a rough quantity are enough to start.')}</section>`
+   <section class="wrap final-rfq">${invitation('Have a project in mind?','Our minimum production order is 300 pieces. Send a reference image and the quantity for each design.')}</section>`
  }
 
  function page(title,lead,content,parent='',tail=''){
@@ -286,8 +286,8 @@ const studioCollection = (() => {
   return `<div class="wrap hm-inner">${bread(trail)}<div class="hm-intro"><div><h1>${h(title)}</h1><p>${h(lead)}</p></div>${tail}</div>${content}</div>`
  }
  const list=(market)=>page(market?'Industries':'Packaging formats',market?
- 'Start with the product you need to protect. See the details to check on a physical sample.':
- 'Compare how the pack opens, how it ships and what holds the product in place.',
+ 'Start with the product you need to protect. Our minimum order is 300 pieces.':
+ 'Compare how the pack opens, ships and holds the product in place. Our minimum order is 300 pieces.',
  `<section class="hm-grid">${market?industryList():formatList()}</section>${articleLinks()}`);
  function articleLinks(){
   return `<div class="hm-links">${link('Structural drawings →','/drawings')}${link('Materials & finishes →','#finishes')}${link('Sampling & production →','#ordering')}</div>`
@@ -325,7 +325,7 @@ const studioCollection = (() => {
    <div class="hm-thumbs">${views.map((view,n)=>`<button type="button" data-photo="${n}" aria-pressed="${!n}" aria-label="${h(view)}">${photo(id,n)}</button>`).join('')}</div>
    <small id="hm-caption" aria-live="polite">01 / 05 &nbsp; · &nbsp; Overview</small>
   </div><div class="hm-info">${eyebrow('Huamei design collection')}<h1>${name}</h1><p>${copy}</p>
-   <dl><div><dt>Structure</dt><dd>${link(formats[format].name,'#packaging/'+format)}</dd></div><div><dt>Detail</dt><dd>${h(detail)}</dd></div><div><dt>To get a quote</dt><dd>${need}</dd></div><div><dt>Sample check</dt><dd>${check}</dd></div></dl>
+   <dl><div><dt>Structure</dt><dd>${link(formats[format].name,'#packaging/'+format)}</dd></div><div><dt>Detail</dt><dd>${h(detail)}</dd></div><div><dt>Minimum order</dt><dd>300 pieces. Confirm any split by design.</dd></div><div><dt>To get a quote</dt><dd>${need}</dd></div><div><dt>Sample check</dt><dd>${check}</dd></div></dl>
    <div class="hm-actions">${button('Quote a similar design',src)}${link('How to order →','#ordering')}</div>
   </div></section>
   <section class="hm-pair">${[3,4].map(n=>`<figure>${photo(id,n,true)}<figcaption>${h(views[n])}</figcaption></figure>`).join('')}</section>
@@ -378,7 +378,7 @@ const studioCollection = (() => {
     <div class="hm-grid">${more.map(k=>tile(k)).join('')}
     ${!market&&drawingFor[id]?technical(drawingFor[id]):''}</div>
     ${articleLinks()}
-    ${quoteStrip('Planning a production run?','Minimums and timing depend on the structure, artwork and quantity. We confirm sample costs, production and shipping separately.',href)}
+    ${quoteStrip('Planning a production run?','Our minimum order is 300 pieces. Ask us to confirm any split by design, sample costs and delivery dates.',href)}
    </div>`
  }
  const finishes=[

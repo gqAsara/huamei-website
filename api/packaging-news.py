@@ -18,6 +18,12 @@ spec = importlib.util.spec_from_file_location("packaging_desk", ROOT / "scripts/
 desk = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(desk)
 DOCUMENT_TYPE = "packagingNewsEdition"
+QUEUE_TYPE = "packagingNewsQueue"
+
+
+def queue_id(day):
+    # Sanity restricts IDs containing a dot to authenticated readers.
+    return QUEUE_TYPE + "." + str(day)
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -47,6 +53,10 @@ class Store:
 
     def exists(self, document_id):
         return bool(self.query("defined(*[_id == $id][0]._id)", id=document_id))
+
+    def scheduled(self, day):
+        return self.query('*[_id == $id && _type == $type && date == $day][0]{date,title,summary,items,study}',
+                          id=queue_id(day), type=QUEUE_TYPE, day=str(day))
 
     def history(self, day):
         rows = self.query('*[_type == "packagingNewsEdition" && date < $day && _id == "packagingNews-" + date]{date,items[]{title,kind,sourceName,sourceUrl,image{url}}}', day=str(day))
@@ -90,10 +100,16 @@ def publish_edition(store, now, root=ROOT, editorial_generator=desk.generate, cl
         except (KeyError, TypeError, ValueError):
             logging.warning("Checked-in item is not a publishable daily question")
     if issue is None:
-        issue = editorial_generator(root, now, remote_history=store.history(day))
+        issue = editorial_generator(root, now, remote_history=store.history(day), scheduled=store.scheduled)
         issue["publishedAt"] = local_time.isoformat(timespec="seconds")
     if clock and clock().astimezone(desk.SHANGHAI).date() != day:
         raise ValueError("Local publication date changed")
+    doc = edition_document(issue, doc_id, DOCUMENT_TYPE)
+    result = store.create_once(doc)
+    return {"status": "published" if result == "create" else "already-published", "date": str(day)}
+
+
+def edition_document(issue, doc_id, doc_type):
     for item in issue["items"]:
         item["_type"] = "packagingNewsStory"
         item["_key"] = hashlib.sha256(item["sourceUrl"].encode()).hexdigest()[:20]
@@ -104,9 +120,7 @@ def publish_edition(store, now, root=ROOT, editorial_generator=desk.generate, cl
         for index, row in enumerate(issue["study"]["rows"]):
             row["_type"] = "packagingResearchRow"
             row["_key"] = "row-" + str(index + 1)
-    doc = {"_type": DOCUMENT_TYPE, "_id": doc_id, **issue}
-    result = store.create_once(doc)
-    return {"status": "published" if result == "create" else "already-published", "date": str(day)}
+    return {"_type": doc_type, "_id": doc_id, **issue}
 
 
 def notify_indexnow(result, key):

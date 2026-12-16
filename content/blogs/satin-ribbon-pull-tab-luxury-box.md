@@ -34,7 +34,7 @@ externalCitations:
 firstPartyData:
   - "Ninety-nine structures on file, including tray-and-sleeve and lift-off lid formats using ribbon pull-tabs"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
 featuredSnippetTarget:
   question: "How are satin ribbon pull-tabs attached in luxury rigid boxes?"

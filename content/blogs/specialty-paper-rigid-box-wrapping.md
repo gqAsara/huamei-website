@@ -33,7 +33,7 @@ firstPartyData:
   - "Eighty papers on file for rigid box wrap application"
   - "Seventeen curated hot-foil colours in-house"
   - "Hot-foil registration held to ±0.1 mm"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
@@ -106,4 +106,4 @@ The weight range for kraft wrap runs 90–150 gsm. Lighter kraft (90–100 gsm) 
 
 A complete wrap paper specification states: paper type (coated art / specialty / uncoated textured / kraft), weight in gsm, surface description (gloss coat, mat coat, velvet, linen texture, natural), colour reference (Pantone or colour name for specialty sheets), and any specific manufacturer or range (Gmund Colors Jade, Fedrigoni Sirio Mat Velvet Coal, Wibalin Natural Grey).
 
-If the specification is open — "a muted, textured, deep green surface" — Huamei will pull samples from the eighty papers on file and present three candidates with foil test strikes within the standard 7–10 day sample cycle. Production runs follow at 15–20 days from artwork lock and material approval, at MOQ 200+ pieces.
+If the specification is open — "a muted, textured, deep green surface" — Huamei will pull samples from the eighty papers on file and present three candidates with foil test strikes within the standard 7–10 day sample cycle. Production runs follow at 15–20 days from artwork lock and material approval, at MOQ 300+ pieces.

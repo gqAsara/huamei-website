@@ -37,7 +37,7 @@ externalCitations:
 firstPartyData:
   - "Hot-foil-to-emboss registration: ±0.1 mm"
   - "Seventeen curated hot-foil colours in-house"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Eighty papers on file across four factories"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
@@ -99,7 +99,7 @@ For paper selection across the full wrap catalogue — Fedrigoni lines alongside
 
 When briefing a Fedrigoni program, name the exact line and gsm. The wrap dimension specification differs between Sirio 300 gsm and Materica 120 gsm; the box designer calculates the greyboard-to-wrap ratio from the named substrate, not from a category description. Huamei holds eighty papers on file across four factories — when a specific Fedrigoni grade is required, confirming availability at sample stage before the production run avoids mid-run substitution.
 
-Sample lead time: 7–10 days. Production: 15–20 days. MOQ: 200+ pieces. [Begin a brief →](/begin)
+Sample lead time: 7–10 days. Production: 15–20 days. MOQ: 300+ pieces. [Begin a brief →](/begin)
 
 ## Sources
 

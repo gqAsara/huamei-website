@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; FSC-certified paper and board available for Father's Day packaging programmes requiring sustainability documentation" }
 firstPartyData:
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Seventeen curated hot-foil colours in-house"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Ninety-nine structures on file"
@@ -90,7 +90,7 @@ The [DEEPURE case study](/volumes/deepure) illustrates a multi-component present
 
 ## Procurement: MOQ, timelines, and certification for 2027
 
-Father's Day 2027 packaging runs to the same schedule and MOQ as all rigid construction at Huamei: 200+ pieces, samples in 7–10 days, production in 15–20 days. International shipments go FOB Shanghai or Ningbo against ICC Incoterms 2020. The full certification package — BSCI, CE, EQS, FSC, and SGS — is available for EU and US procurement audits.
+Father's Day 2027 packaging runs to the same schedule and MOQ as all rigid construction at Huamei: 300+ pieces, samples in 7–10 days, production in 15–20 days. International shipments go FOB Shanghai or Ningbo against ICC Incoterms 2020. The full certification package — BSCI, CE, EQS, FSC, and SGS — is available for EU and US procurement audits.
 
 The earliest a brand can brief for Father's Day 2027 is now. The latest is April 18, 2027. Programmes with multiple SKUs, complex multi-height interiors, or US East Coast freight destinations brief in January or February 2027.
 
@@ -100,4 +100,4 @@ The earliest a brand can brief for Father's Day 2027 is now. The latest is April
 
 - ICC Incoterms 2020, https://iccwbo.org/business-solutions/incoterms-rules/
 - FSC Chain-of-Custody standard, https://fsc.org/en
-- Huamei production facts: 99 structures, 17 foils, 4 factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992, MOQ 200+, sample 7–10 days, production 15–20 days, magnetic pull-force 6–50 g at 2,800 Gauss, hot-foil registration ±0.1 mm, certifications BSCI/CE/EQS/FSC/SGS
+- Huamei production facts: 99 structures, 17 foils, 4 factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992, MOQ 300+, sample 7–10 days, production 15–20 days, magnetic pull-force 6–50 g at 2,800 Gauss, hot-foil registration ±0.1 mm, certifications BSCI/CE/EQS/FSC/SGS

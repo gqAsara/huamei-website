@@ -1,6 +1,6 @@
 ---
 title: "Ecommerce subscription box manufacturer: what DTC brands need from a rigid box supplier"
-description: "How DTC subscription brands evaluate rigid box manufacturers for ecommerce subscription packaging — insert modularity for SKU variation, courier transit requirements, MOQ from 200 pieces, and the certification criteria for international subscriber fulfilment."
+description: "How DTC subscription brands evaluate rigid box manufacturers for ecommerce subscription packaging — insert modularity for SKU variation, courier transit requirements, MOQ from 300 pieces, and the certification criteria for international subscriber fulfilment."
 slug: "ecommerce-subscription-box-manufacturer"
 section: "blogs"
 primaryKeyword: "ecommerce subscription box manufacturer"
@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody certification for sustainable paper sourcing, increasingly required by DTC subscription platform vendor audits" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative social audit standard used by subscription platform vendor qualification programmes" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, empty-box compression"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What makes an ecommerce subscription box manufacturer different from a general rigid box supplier?"
-  answer: "An ecommerce subscription box manufacturer builds rigid boxes designed for postal and courier transit rather than retail distribution — with crush-resistant structures, insert systems that accommodate SKU variation across subscriber boxes, MOQ floors that allow brands to start at 200 pieces, and transit testing that covers courier drop and vibration conditions."
+  answer: "An ecommerce subscription box manufacturer builds rigid boxes designed for postal and courier transit rather than retail distribution — with crush-resistant structures, insert systems that accommodate SKU variation across subscriber boxes, MOQ floors that allow brands to start at 300 pieces, and transit testing that covers courier drop and vibration conditions."
 geo:
   citablePassageCount: 5
   freshnessTarget: "evergreen"
@@ -56,7 +56,7 @@ An ecommerce subscription brand evaluates a rigid box manufacturer differently f
 
 ## What makes an ecommerce subscription box manufacturer different from a general rigid box supplier?
 
-An ecommerce subscription box manufacturer builds rigid boxes designed for postal and courier transit rather than retail distribution — with crush-resistant structures, insert systems that accommodate SKU variation across subscriber boxes, MOQ floors that allow brands to start at 200 pieces, and transit testing that covers courier drop and vibration conditions.
+An ecommerce subscription box manufacturer builds rigid boxes designed for postal and courier transit rather than retail distribution — with crush-resistant structures, insert systems that accommodate SKU variation across subscriber boxes, MOQ floors that allow brands to start at 300 pieces, and transit testing that covers courier drop and vibration conditions.
 
 The key difference is transit environment. A rigid box built for retail distribution travels on a pallet, cushioned by surrounding units, and is handled a predictable number of times. A subscription box ships in a mailer or outer carton to a consumer address, is dropped from knee height by a courier, and arrives on a doorstep without protective neighbouring units. The structural specification — greyboard weight, closure torque, corner reinforcement — is more demanding for ecommerce. See [rigid box manufacturing](/craft/rigid) for a breakdown of greyboard grades and structural specifications relevant to ecommerce transit.
 
@@ -76,7 +76,7 @@ The Man Made Crayon kraft puzzle [book-style case study](/volumes/man-made-crayo
 
 DTC subscription brands that offer multiple subscriber tiers — different product combinations per tier — need insert systems that can accommodate multiple layouts within the same outer box. The two approaches are a universal tray insert (a single foam or card insert with zones that can hold different product configurations) and modular insert blocks (separate small insert pieces assembled within the tray to match each tier's product arrangement).
 
-Modular inserts allow a single box structure and tray to be used across tiers, reducing the outer box tooling cost. The insert blocks are die-cut or moulded separately for each tier configuration. The per-unit assembly time increases slightly over a single fixed insert, but the tooling saving is significant for brands launching with multiple tiers at 200–500 pieces per tier.
+Modular inserts allow a single box structure and tray to be used across tiers, reducing the outer box tooling cost. The insert blocks are die-cut or moulded separately for each tier configuration. The per-unit assembly time increases slightly over a single fixed insert, but the tooling saving is significant for brands launching with multiple tiers at 300–500 pieces per tier.
 
 "Huamei's ninety-nine structures on file include tray-based formats designed for modular insert assembly — specifying the outer box once and varying the interior fitment across tiers."
 
@@ -92,11 +92,11 @@ Huamei's transit-grade testing protocol covers high 50°C and low −30°C envir
 
 ## What MOQ and lead times should a DTC subscription brand plan for?
 
-Huamei's public MOQ floor is 200 pieces. A DTC subscription brand launching with a 200-piece first run can sample in 7–10 days and receive production-ready boxes in 15–20 days from artwork approval. This allows a new subscription brand to test subscriber response with a single production run before committing to higher volumes.
+Huamei's public MOQ floor is 300 pieces. A DTC subscription brand launching with a 300-piece first run can sample in 7–10 days and receive production-ready boxes in 15–20 days from artwork approval. This allows a new subscription brand to test subscriber response with a single production run before committing to higher volumes.
 
 The lead time structure matters for a subscription cadence. A monthly box programme with 500 subscribers requires boxes in stock at least 30 days before the fulfilment date, to allow for customs clearance, goods inspection, and any minor rework. Working backward from a fulfilment date: freight from China to the US takes 14–28 days ocean; production takes 15–20 days; samples should be approved 3–4 weeks before production starts. The full timeline from initial brief to goods at a US 3PL is 60–75 days.
 
-"Huamei's public MOQ floor is 200 pieces — a DTC subscription brand can begin with a 200-piece trial run and scale in subsequent production cycles."
+"Huamei's public MOQ floor is 300 pieces — a DTC subscription brand can begin with a 300-piece trial run and scale in subsequent production cycles."
 
 "Over 80% of Huamei's factory energy comes from solar generation — an ESG credential increasingly required by subscription platforms vetting their packaging supply chain."
 

@@ -34,7 +34,7 @@ firstPartyData:
   - "Hot-foil-to-emboss registration held to ±0.1 mm at Huamei"
   - "Magnesium dies cut to 0.6 mm depth standard on 157 gsm coated art"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What is the difference between deboss and blind emboss on luxury packaging?"
@@ -92,4 +92,4 @@ When a foil element sits adjacent to a blind emboss or deboss on the same panel,
 
 For programs that use blind emboss and foil without overlap, the design rule is a minimum 1.5 mm gap between the foil panel edge and the emboss raise edge — this provides enough margin for registration variance without the two elements visually colliding under directional light.
 
-For the full surface-treatment selection guide, read [emboss and surface decoration](/craft/emboss) and [hot-foil stamping](/craft/hot-foil). To brief a program using blind emboss or deboss as the hero treatment, start at [/begin](/begin) with paper specification, design dimensions, and desired impression depth. Huamei returns a first-article sample within 7–10 days for review before production proceeds at 200+ pieces.
+For the full surface-treatment selection guide, read [emboss and surface decoration](/craft/emboss) and [hot-foil stamping](/craft/hot-foil). To brief a program using blind emboss or deboss as the hero treatment, start at [/begin](/begin) with paper specification, design dimensions, and desired impression depth. Huamei returns a first-article sample within 7–10 days for review before production proceeds at 300+ pieces.

@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; chain-of-custody standard for paper and board sourcing in luxury packaging" }
   - { url: "https://www.amfori.org/content/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative, the social-audit standard applied to Huamei's factories" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 grams at 2,800 Gauss"
   - "Hot-foil palette: seventeen curated colours, in-house"
@@ -62,7 +62,7 @@ The alternative for kit formats is the drawer box — a sleeve-and-tray construc
 
 For kits intended as permanent display items rather than single-use gifts — a desk-set format, for instance — a hinged book-style box gives the consumer a reason to keep the box after the product is used. The book-style structure at [Huamei's Henan factory](/craft/rigid) uses a 2.0 mm greyboard shell, double-wall construction, and a fabric or paper-wrapped interior that holds the products horizontally in a framed display.
 
-"Huamei manufactures luxury rigid box sets for men's grooming brands from MOQ 200 pieces, with 7–10 day samples and 15–20 day production runs from four factories across Henan, Zhejiang, Sichuan, and Guizhou."
+"Huamei manufactures luxury rigid box sets for men's grooming brands from MOQ 300 pieces, with 7–10 day samples and 15–20 day production runs from four factories across Henan, Zhejiang, Sichuan, and Guizhou."
 
 ## What board weight and insert specification apply to grooming kits?
 

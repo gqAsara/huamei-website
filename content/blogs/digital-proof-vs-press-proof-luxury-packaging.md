@@ -35,7 +35,7 @@ firstPartyData:
   - "Hot-foil registration held to ±0.1 mm"
   - "Seventeen curated hot-foil colours in-house"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "When is a physical press proof required for luxury packaging approval?"
@@ -97,4 +97,4 @@ Sending a physical Pantone chip alongside the proof request is the most reliable
 
 - FOGRA — Forschungsgesellschaft Druck; printing characterisation data for ISO 12647-2 press proofing standards, https://www.fogra.org/en/
 - ISO 12647-2:2013 — Graphic technology: process control for production of half-tone colour separations, proof and production prints, https://www.iso.org/standard/71982.html
-- Huamei production facts: Heidelberg and KBA offset presses, 17 foils, hot-foil registration ±0.1 mm, MOQ 200+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: Heidelberg and KBA offset presses, 17 foils, hot-foil registration ±0.1 mm, MOQ 300+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

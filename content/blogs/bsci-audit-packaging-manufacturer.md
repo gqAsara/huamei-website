@@ -33,7 +33,7 @@ firstPartyData:
   - "Huamei holds active BSCI certification across its four-factory network (Henan, Zhejiang, Sichuan, Guizhou)"
   - "Certifications on file: BSCI, CE, EQS, FSC, SGS"
   - "Founded 1992; 3,000+ employees; >80% green energy (primarily solar)"
-  - "MOQ 200+ pieces; sample 7–10 days; production 15–20 days"
+  - "MOQ 300+ pieces; sample 7–10 days; production 15–20 days"
 featuredSnippetTarget:
   question: "What does a BSCI audit cover for a packaging manufacturer?"
   answer: "A BSCI audit for a packaging manufacturer covers nine areas: management systems, worker rights and representation, fair remuneration, decent working hours, health and safety, child labour prohibition, forced labour prohibition, environmental protection, and ethical business behaviour. Results are graded A through F; grade A is valid for two years, grade B through D for one year."

@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; FSC chain-of-custody certification is increasingly specified by Korean buyers aligning with Korea's Act on the Promotion of Saving and Recycling of Resources" }
 firstPartyData:
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Seventeen curated hot-foil colours in-house"
   - "Eighty wrapping papers on file"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -92,7 +92,7 @@ Brands sourcing from China for Chuseok 2026 must complete production before 8 Se
 | Production complete, goods ready for freight | 8–14 September 2026 |
 | Goods arrive at Korean port (sea freight from Qingdao/Shanghai) | 13–17 September 2026 |
 
-Air freight from Zhengzhou or Shanghai adds cost but compresses the freight leg to 2–3 days, creating a buffer for late sample revisions. MOQ for Chuseok programmes is 200+ pieces, consistent with Huamei's public floor across all structured gift box formats.
+Air freight from Zhengzhou or Shanghai adds cost but compresses the freight leg to 2–3 days, creating a buffer for late sample revisions. MOQ for Chuseok programmes is 300+ pieces, consistent with Huamei's public floor across all structured gift box formats.
 
 For brands running a Chuseok programme alongside a Chinese Mid-Autumn Festival programme, both holidays fall on 17 September 2026 — the same production run can supply both markets if the design is managed to work across both cultural contexts, or parallel runs can be produced from the same tooling with different wrapping papers.
 
@@ -116,4 +116,4 @@ The [T2 True Brews](/volumes/t2-tea) programme illustrates the multi-colour, str
 
 - Korea Tourism Organization — Chuseok cultural background and gifting tradition, https://english.visitkorea.or.kr/
 - FSC — Forest Stewardship Council chain-of-custody standard, https://fsc.org/en
-- Huamei production facts: 200+ MOQ, 7–10 day samples, 15–20 day production, 17 foils, 80 papers on file, magnetic closure 6–50 g at 2,800 Gauss, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou), certifications: BSCI, CE, EQS, FSC, SGS
+- Huamei production facts: 300+ MOQ, 7–10 day samples, 15–20 day production, 17 foils, 80 papers on file, magnetic closure 6–50 g at 2,800 Gauss, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou), certifications: BSCI, CE, EQS, FSC, SGS

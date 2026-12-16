@@ -36,7 +36,7 @@ firstPartyData:
   - "Huamei shareholders invest in biomass renewable-energy plants and hydro projects"
   - "Certifications held: BSCI, CE, EQS, FSC, SGS"
   - "Soy-blend inks available on Heidelberg and KBA presses for select runs"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Founded 1992, four factories in Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What sustainability certifications should a US or EU brand require from a Chinese packaging factory?"

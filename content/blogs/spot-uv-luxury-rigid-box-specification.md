@@ -33,7 +33,7 @@ externalCitations:
 firstPartyData:
   - "Hot-foil registration held to ±0.1 mm at Huamei press floor"
   - "Seventeen curated hot-foil colours in-house"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Founded 1992, Heidelberg and KBA offset presses"

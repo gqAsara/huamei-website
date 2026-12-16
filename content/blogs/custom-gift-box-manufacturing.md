@@ -37,7 +37,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council sustainable paper-sourcing standard" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
@@ -46,7 +46,7 @@ firstPartyData:
 firstPartyDataSource: "Discovery interview, confirmed 2026-05-04"
 featuredSnippetTarget:
   question: "What is a custom gift box?"
-  answer: "A custom gift box is a rigid or folding presentation box built to a brand's specification — bespoke structure, printed wrap, and surface decoration (foil, emboss, soft-touch). For luxury retail and gifting, rigid gift boxes use a greyboard core wrapped in offset-printed paper, with a magnetic or lift-off closure. MOQ starts at 200 pieces; samples take 7–10 days."
+  answer: "A custom gift box is a rigid or folding presentation box built to a brand's specification — bespoke structure, printed wrap, and surface decoration (foil, emboss, soft-touch). For luxury retail and gifting, rigid gift boxes use a greyboard core wrapped in offset-printed paper, with a magnetic or lift-off closure. MOQ starts at 300 pieces; samples take 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -60,7 +60,7 @@ A custom gift box has two jobs to do at the same time: protect the product in tr
 
 ## What is a custom gift box?
 
-> A custom gift box is a rigid or folding presentation box built to a brand's specification — bespoke structure, printed wrap, and surface decoration (foil, emboss, soft-touch). For luxury retail and gifting, rigid gift boxes use a greyboard core wrapped in offset-printed paper, with a magnetic or lift-off closure. MOQ starts at 200 pieces; samples take 7–10 days.
+> A custom gift box is a rigid or folding presentation box built to a brand's specification — bespoke structure, printed wrap, and surface decoration (foil, emboss, soft-touch). For luxury retail and gifting, rigid gift boxes use a greyboard core wrapped in offset-printed paper, with a magnetic or lift-off closure. MOQ starts at 300 pieces; samples take 7–10 days.
 
 Custom gift boxes divide into two production families by construction method: rigid (greyboard core, separate wrap, hand-assembled) and folding carton (single printed sheet, machine-erected). For brand gifting where the box is part of the product experience, rigid construction is the standard choice. The greyboard core gives the box its shape permanently — it does not flatten, bow, or lose its corners after repeated handling the way a folding carton does. At Huamei, ninety-nine rigid structures are on file across magnetic-closure, lift-off lid, drawer-and-slipcase, book-style, and bespoke format families. The construction context for this sits in [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing), which walks through greyboard, wrapping, and assembly tolerances end-to-end.
 
@@ -86,7 +86,7 @@ Emboss without foil — blind emboss — is appropriate where the brand wants ta
 
 ## MOQ, lead times, and how to plan the brief calendar
 
-Huamei's MOQ floor for rigid gift boxes is 200 pieces. This applies to magnetic-closure, lift-off, and drawer formats. Orders between 200 and 500 pieces typically run on structures already in the file; orders above 500 pieces may warrant bespoke tooling that creates a lower per-unit cost at scale.
+Huamei's MOQ floor for rigid gift boxes is 300 pieces. This applies to magnetic-closure, lift-off, and drawer formats. Orders between 300 and 500 pieces typically run on structures already in the file; orders above 500 pieces may warrant bespoke tooling that creates a lower per-unit cost at scale.
 
 Sample turnaround is 7–10 days from artwork lock. Production runs complete in 15–20 days from press start. For seasonal gift launches — Christmas, Chinese New Year, Valentine's — the brief should be submitted at least eight weeks before the in-market date. For ocean freight to the US or EU, add four to six weeks to the production close date.
 

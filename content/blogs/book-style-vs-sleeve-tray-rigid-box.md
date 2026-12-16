@@ -36,7 +36,7 @@ externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 — quality management standard governing rigid box production documentation and tolerance audits" }
 firstPartyData:
   - "Ninety-nine structures on file — book-style and sleeve-and-tray account for the two most-ordered categories"
-  - "MOQ public floor: 200+ pieces for both structures"
+  - "Huamei minimum order: 300 pieces for both structures"
   - "Sample lead time: 7–10 days; production: 15–20 days"
   - "Greyboard 1.5–3.0 mm — book-style hinge panels run 1.5–2.0 mm; sleeve tray uses 2.0–2.5 mm for the sleeve"
   - "Dimensional tolerance: ±0.5 mm on length/width, ±0.3 mm on height"

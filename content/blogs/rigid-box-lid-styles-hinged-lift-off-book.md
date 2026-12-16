@@ -36,7 +36,7 @@ firstPartyData:
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Hot-foil registration held to ±0.1 mm"
   - "Hinge width specification: 3–5 mm for 100–110 degree opening angle"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
@@ -105,7 +105,7 @@ The book-style is the wrong choice for multi-piece gift sets or products wider t
 
 [ISTA](https://www.ista.org/) transit simulation covers all three lid formats at Huamei: 24-hour vibration, drop testing, and empty-box compression. Lift-off formats require a belly-band or outer carton to prevent the lid from separating during the vibration simulation; hinged and book-style formats hold themselves closed through the magnetic closure or a ribbon tie. For export-grade packaging, the outer master carton specification is the primary transit protection; the gift box lid format is a secondary variable.
 
-[FSC](https://fsc.org/en)-certified greyboard is available across all three formats at Huamei's standard MOQ of 200+ pieces and 15–20 day production cycle.
+[FSC](https://fsc.org/en)-certified greyboard is available across all three formats at Huamei's standard MOQ of 300+ pieces and 15–20 day production cycle.
 
 "At Huamei, the hinge width on a hinged or book-style rigid box is specified at 3–5 mm to deliver a 100–110 degree opening angle and a self-holding lid position."
 
@@ -115,4 +115,4 @@ The book-style is the wrong choice for multi-piece gift sets or products wider t
 
 "Huamei's magnetic closures for hinged-lid rigid boxes run 6–50 g pull-force at 2,800 Gauss — a two-magnet array at 12–20 g is the standard specification for cosmetics and gifting formats."
 
-Begin a project at [/begin](/begin). Samples run 7–10 days from artwork lock; production at 200+ pieces follows in 15–20 days.
+Begin a project at [/begin](/begin). Samples run 7–10 days from artwork lock; production at 300+ pieces follows in 15–20 days.

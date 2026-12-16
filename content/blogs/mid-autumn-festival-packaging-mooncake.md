@@ -32,7 +32,7 @@ internalLinks:
 externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council sustainable paper sourcing standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample turnaround: 7–10 days from artwork lock"
   - "Production run: 15–20 days from press start"
   - "Ninety-nine structures on file across rigid, magnetic, drawer, book, and bespoke families"
@@ -72,7 +72,7 @@ Three formats handle this well.
 
 **Magnetic clamshell.** A full-face magnetic closure opens to reveal a full tray. The advantage over a drawer is that the complete set is visible at once on opening — useful for an eight-cake arrangement where the pattern of the cakes themselves is part of the presentation. The magnetic pull-force for a lid heavy enough to carry a decorated wrap and closure hardware sits between 25 and 50 grams at 2,800 Gauss. See [/craft/magnetic](/craft/magnetic).
 
-**Telescoping lift-off with internal tray.** The simplest and most schedule-reliable format. Lid lifts off base; a thermoformed or paper-engineered tray holds the cakes. The lid carries all the decoration — foil, emboss, gold-stamped surface — and the base is lined in a contrasting paper. Minimum order floor is 200 pieces; at 200–500 pieces this format has the fewest tooling dependencies and the most predictable production window.
+**Telescoping lift-off with internal tray.** The simplest and most schedule-reliable format. Lid lifts off base; a thermoformed or paper-engineered tray holds the cakes. The lid carries all the decoration — foil, emboss, gold-stamped surface — and the base is lined in a contrasting paper. Minimum order floor is 300 pieces; at 300–500 pieces this format has the fewest tooling dependencies and the most predictable production window.
 
 For a gift of eight cakes, the magnetic clamshell reads most ceremonially. For a four-cake retail SKU at volume, the telescoping lift-off is more schedule-reliable.
 

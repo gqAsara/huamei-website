@@ -48,7 +48,7 @@ firstPartyData:
   - "Registration tolerance ±0.1 mm for emboss-and-foil"
   - "Heidelberg and KBA offset presses with foil units"
   - "Sample turnaround 7–10 days; production 15–20 days"
-  - "Public minimum order: 200+ pieces"
+  - "Public minimum order: 300+ pieces"
   - "Foil swatch postage: free, 5–7 days"
 firstPartyDataSource: "Discovery interview, 2026-05-04"
 featuredSnippetTarget:
@@ -145,7 +145,7 @@ This paragraph is the credibility moment of the page. Naming when the technique 
 
 - **Sample turnaround:** seven to ten days, including the registered emboss-and-foil sample on request.
 - **Production:** fifteen to twenty days from approved sample to crate.
-- **Public minimum order:** two hundred pieces. Some structures run lower on a per-project quote.
+- **Public minimum order:** 300 pieces. Confirm any split by design with Huamei.
 - **Foil swatch postage:** five to seven days, free.
 - **Corrections:** free at every stage of every project.
 

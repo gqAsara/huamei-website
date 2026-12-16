@@ -38,7 +38,7 @@ externalCitations:
   - { url: "https://www.fsc.org/en", what: "FSC — Forest Stewardship Council sustainable paper certification" }
 firstPartyData:
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Magnetic pull-force: 6–50 g at 2,800 Gauss"
   - "Greyboard 1.5–3.0 mm; paper 120–400 gsm"
@@ -95,7 +95,7 @@ A rigid gift box built to export standards passes five tests before leaving the 
 
 ## What MOQ and lead times apply to custom gift boxes?
 
-Custom luxury gift boxes start at 200 pieces. Samples are completed in 7–10 days from locked artwork; production runs in 15–20 days. From locked artwork to a dispatched ocean container, the typical window is 3–4 weeks. Adding freight — 3–4 weeks to a US West Coast port, 5–6 weeks to the East Coast — brings the total from brief to landed pallet to roughly 7–10 weeks for US-bound projects. Most US-bound production ships from the Henan press floor under FOB Shanghai or Ningbo terms.
+Custom luxury gift boxes start at 300 pieces. Samples are completed in 7–10 days from locked artwork; production runs in 15–20 days. From locked artwork to a dispatched ocean container, the typical window is 3–4 weeks. Adding freight — 3–4 weeks to a US West Coast port, 5–6 weeks to the East Coast — brings the total from brief to landed pallet to roughly 7–10 weeks for US-bound projects. Most US-bound production ships from the Henan press floor under FOB Shanghai or Ningbo terms.
 
 Eighty paper wraps are on file; seventeen foil colours are stocked; ninety-nine structures have been built and tested. A brief that picks from the on-file library shortens sampling time, because the tooling for that structure already exists. A fully custom structure — new die, new sample board, new closure — adds tooling cost and one additional sampling round.
 
@@ -109,6 +109,6 @@ Start a brief at [/begin](/begin). The fastest brief names a volume — [Man Mad
 
 - ISO 9001:2015 — Quality management systems, https://www.iso.org/iso-9001-quality-management.html
 - FSC — Forest Stewardship Council, sustainable paper certification, https://www.fsc.org/en
-- Huamei production data: 99 structures, 17 foils, 80 papers, 200+ MOQ floor, 7–10 day samples, 15–20 day production; locked 2026-05-04
+- Huamei production data: 99 structures, 17 foils, 80 papers, 7–10 day samples, 15–20 day production; locked 2026-05-04
 - Huamei international-positioning document, confirmed 2026-05-13 (transit test thresholds, >80% solar, BSCI/CE/EQS/FSC/SGS)
 - Huamei homepage facts: four factories, founded 1992, 22,000 m²

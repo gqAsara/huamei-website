@@ -56,21 +56,25 @@ export async function getAllPrompts(): Promise<Prompt[]> {
 }
 
 /**
- * For each prompt × engine, return the most recent run. Used by the matrix view.
+ * Bound the matrix to one week so stale answers cannot hide a failed rotation.
  */
 export async function getLatestRunsMatrix(): Promise<RunSummary[]> {
   if (!projectId) return [];
   const c = client();
-  return c.fetch(`*[_type=="geoRun"]{
-    "key": prompt._ref + "::" + engine,
+  const since = new Date(Date.now() - 7 * 86_400_000).toISOString();
+  const rows = await c.fetch<(RunSummary & { responseText?: string })[]>(`*[_type=="geoRun" && runAt > $since]{
     "promptId": prompt._ref,
-    promptText, engine, model, runAt,
+    promptText, engine, model, runAt, responseText,
     ourDomainCited, ourBrandMentioned, ourCitationContext,
     competitorsCited,
     "citedUrlsCount": count(citedUrls),
     error,
     _id,
-  } | order(runAt desc)`);
+  } | order(runAt desc)`, { since });
+  return rows.map(({ responseText, ...row }) => ({
+    ...row,
+    error: row.error || (responseText?.trim() ? null : "Empty response"),
+  }));
 }
 
 /**
@@ -79,7 +83,7 @@ export async function getLatestRunsMatrix(): Promise<RunSummary[]> {
 export async function getRunsForPrompt(promptId: string): Promise<RunDetail[]> {
   if (!projectId) return [];
   const c = client();
-  return c.fetch(
+  const rows = await c.fetch<RunDetail[]>(
     `*[_type=="geoRun" && prompt._ref==$id] | order(runAt desc){
       _id, "promptId": prompt._ref, promptText, engine, model, runAt,
       responseText, citedUrls, "citedUrlsCount": count(citedUrls),
@@ -88,6 +92,10 @@ export async function getRunsForPrompt(promptId: string): Promise<RunDetail[]> {
     }`,
     { id: promptId },
   );
+  return rows.map((row) => ({
+    ...row,
+    error: row.error || (row.responseText?.trim() ? null : "Empty response"),
+  }));
 }
 
 export async function getActiveCompetitors(): Promise<{ brand: string; domains: string[] }[]> {
@@ -111,29 +119,44 @@ export function dedupeMatrixToLatest(rows: RunSummary[]): RunSummary[] {
 
 export type ShareOfVoice = {
   totalRuns: number;
+  failedRuns: number;
+  brandedRuns: number;
   huameiCited: number;
   huameiMentioned: number;
-  shareOfVoicePct: number; // huameiCited / total (last-run-per-prompt-engine)
+  shareOfVoicePct: number | null;
   competitorCounts: { brand: string; count: number }[];
 };
 
 export function computeShareOfVoice(latest: RunSummary[]): ShareOfVoice {
-  const total = latest.length;
+  let total = 0;
+  let failedRuns = 0;
+  let brandedRuns = 0;
   let cited = 0;
   let mentioned = 0;
   const compCounts = new Map<string, number>();
   for (const r of latest) {
+    if (r.error) {
+      failedRuns++;
+      continue;
+    }
+    if (/huamei|华美|華美/i.test(r.promptText)) {
+      brandedRuns++;
+      continue;
+    }
+    total++;
     if (r.ourDomainCited) cited++;
-    if (r.ourBrandMentioned) mentioned++;
+    else if (r.ourBrandMentioned) mentioned++;
     for (const c of r.competitorsCited ?? []) {
       compCounts.set(c.brand, (compCounts.get(c.brand) ?? 0) + 1);
     }
   }
   return {
     totalRuns: total,
+    failedRuns,
+    brandedRuns,
     huameiCited: cited,
     huameiMentioned: mentioned,
-    shareOfVoicePct: total ? Math.round((cited / total) * 100) : 0,
+    shareOfVoicePct: total ? Math.round((cited / total) * 1000) / 10 : null,
     competitorCounts: Array.from(compCounts.entries())
       .map(([brand, count]) => ({ brand, count }))
       .sort((a, b) => b.count - a.count),

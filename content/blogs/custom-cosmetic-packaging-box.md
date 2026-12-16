@@ -30,7 +30,7 @@ internalLinks:
 externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council on certified sustainable paper sourcing" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production runs"
   - "Ninety-nine structures on file across Huamei's four factories"
   - "Eighty papers on file, including specialty interior and exterior stocks"
@@ -81,7 +81,7 @@ A brief that allows a structural drawing to proceed without a return trip includ
 
 **Product dimensions.** Height, width, and depth of the product with its primary packaging (bottle, tube, jar, or unit carton). These drive the interior insert geometry, which drives the box exterior dimensions.
 
-**Quantity.** The first-run quantity relative to Huamei's 200-piece public MOQ floor determines whether the product launches with a single box format or a flexible carton that allows smaller incremental batches.
+**Quantity.** The first-run quantity relative to Huamei's 300-piece public MOQ floor determines whether the product launches with a single box format or a flexible carton that allows smaller incremental batches.
 
 **Surface finish direction.** Whether the brand mark is in foil, emboss, or print; whether the base paper is matte or textured; whether the interior requires a paper or foam insert. These do not need to be finalised at brief submission, but a direction — even a reference to a brand the buyer admires — allows Huamei to return a sample specification rather than a blank question.
 
@@ -91,7 +91,7 @@ See [/craft/rigid](/craft/rigid) and [/industry/cosmetic](/industry/cosmetic) fo
 
 ## MOQ, lead times, and sample process
 
-Huamei's public MOQ floor is 200 pieces, which covers the majority of first-run beauty launches. The sample process runs 7–10 days from a confirmed structural drawing; production runs 15–20 days from sample sign-off. A brand that submits a complete brief with product dimensions and a finish direction — and approves the sample without revision — can reach production units in approximately four weeks from brief submission.
+Huamei's public MOQ floor is 300 pieces, which covers the majority of first-run beauty launches. The sample process runs 7–10 days from a confirmed structural drawing; production runs 15–20 days from sample sign-off. A brand that submits a complete brief with product dimensions and a finish direction — and approves the sample without revision — can reach production units in approximately four weeks from brief submission.
 
 The most common first-run delay is a brief that arrives without product dimensions, requiring a return trip before the structural drawing can begin. The second most common is a finish direction that changes at the sample stage, requiring a re-sample. Both are avoidable at the brief stage.
 
@@ -102,4 +102,4 @@ The most common first-run delay is a brief that arrives without product dimensio
 - FSC — Forest Stewardship Council, certified paper sourcing, https://fsc.org/en
 - BSCI — Business Social Compliance Initiative, supply-chain audit standard
 - Huamei structural library: ninety-nine structures on file; four factories in Henan, Zhejiang, Sichuan, Guizhou; founded 1992
-- Huamei production discovery, locked 2026-05-04: MOQ 200+; lead times 7–10 day samples, 15–20 day production; seventeen foil colours; magnetic closure pull-force 6–50 g at 2,800 Gauss
+- Huamei production discovery, locked 2026-05-04: lead times 7–10 day samples, 15–20 day production; seventeen foil colours; magnetic closure pull-force 6–50 g at 2,800 Gauss

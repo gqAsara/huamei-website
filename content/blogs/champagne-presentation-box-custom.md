@@ -1,6 +1,6 @@
 ---
 title: "Custom champagne presentation box: structures, bottle protection, and surface treatments for sparkling wine brands"
-description: "A manufacturing guide for sparkling wine and champagne brands commissioning custom presentation boxes. Rigid box structures for 750 ml bottles, insert options, gold and metallic foil treatments, transit-grade testing, and MOQ from 200 pieces."
+description: "A manufacturing guide for sparkling wine and champagne brands commissioning custom presentation boxes. Rigid box structures for 750 ml bottles, insert options, gold and metallic foil treatments, transit-grade testing, and MOQ from 300 pieces."
 slug: "champagne-presentation-box-custom"
 section: "blogs"
 primaryKeyword: "champagne presentation box custom"
@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Seventeen curated hot-foil colours in-house; eighty papers on file"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What is a custom champagne presentation box?"
-  answer: "A custom champagne presentation box is a rigid packaging format built to hold one or two 750 ml bottles upright or angled, with a structured insert that immobilises the bottle at the neck and base. Board weight runs 2.0–3.0 mm; surface treatments range from soft-touch matte to full gold-foil stamping. MOQ from 200 pieces."
+  answer: "A custom champagne presentation box is a rigid packaging format built to hold one or two 750 ml bottles upright or angled, with a structured insert that immobilises the bottle at the neck and base. Board weight runs 2.0–3.0 mm; surface treatments range from soft-touch matte to full gold-foil stamping. MOQ from 300 pieces."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -56,7 +56,7 @@ A champagne presentation box carries a different structural brief from a standar
 
 ## What is a custom champagne presentation box?
 
-> A custom champagne presentation box is a rigid packaging format built to hold one or two 750 ml bottles upright or angled, with a structured insert that immobilises the bottle at the neck and base. Board weight runs 2.0–3.0 mm; surface treatments range from soft-touch matte to full gold-foil stamping. MOQ from 200 pieces.
+> A custom champagne presentation box is a rigid packaging format built to hold one or two 750 ml bottles upright or angled, with a structured insert that immobilises the bottle at the neck and base. Board weight runs 2.0–3.0 mm; surface treatments range from soft-touch matte to full gold-foil stamping. MOQ from 300 pieces.
 
 The standard format for a single-bottle champagne presentation box is a hinged or lift-off lid with a die-cut greyboard insert. The insert holds the bottle at the base (a circular well cut to the punt diameter), at the mid-body (a shaped cradle that prevents lateral movement), and at the neck (a die-cut collar or padded ring). Three contact points, calibrated to the bottle's specific geometry, produce a zero-movement result in freight.
 
@@ -94,4 +94,4 @@ Huamei runs transit-grade testing at high 50°C and low −30°C — simulating 
 
 [FSC](https://fsc.org/en) certification confirms paper and board traceability for EU buyers. [BSCI](https://www.amfori.org/en/tools-and-services/amfori-bsci) audit from amfori confirms social compliance. Huamei holds BSCI, CE, EQS, FSC, and SGS certifications — covering the audit requirements of most US and EU spirits importers. More detail on spirits packaging strategy is at [spirits packaging](/industry/spirits).
 
-Champagne presentation boxes at Huamei ship from a 200-piece MOQ, with 7–10 day samples and 15–20 day production runs. Start a brief at [/begin](/begin).
+Champagne presentation boxes at Huamei ship from a 300-piece MOQ, with 7–10 day samples and 15–20 day production runs. Start a brief at [/begin](/begin).

@@ -98,3 +98,5 @@
 2026-11-25T07:26:32.349Z	editor	draft	content/news/2026-11-25.json
 2026-11-25T07:32:41Z	site-engineer	commit	seo/p3-daily-packaging-news	/news
 2026-11-25T08:10:55Z	site-engineer	commit	seo/p3-daily-packaging-news	/news daily illustrated questions and weekly reproducible studies
+2026-12-16T09:02:30Z	site-engineer	validate-local	seo/p1-moq-buyer	/blogs (229 pages, 9 buyer guides, 22 links) and /news (31 simulated issues, 4 study CSVs). No external writes.
+2026-12-16T09:03:47Z	site-engineer	validate	seo/p1-moq-buyer	300-piece minimum and authenticated publication queue. Public and private access checked.

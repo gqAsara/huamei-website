@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://www.smithers.com/", what: "Smithers — independent packaging market research publisher covering metal, paper, and gift packaging segments globally" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; FSC certification applies to rigid paper box wrapping stocks and is relevant for EU and premium retail sustainability requirements" }
 firstPartyData:
-  - "Rigid paper box MOQ at Huamei: 200+ pieces"
+  - "Rigid paper box MOQ at Huamei: 300+ pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Hot-foil registration held to ±0.1 mm"
   - "Seventeen curated hot-foil colours in-house"
@@ -80,7 +80,7 @@ The weight difference also applies to the end product experience — a tin box h
 
 Tin box tooling — the die sets and printing plates for a tin format — typically requires higher initial investment than rigid paper box tooling, and minimum order quantities for tin programmes are typically 500–1,000+ pieces at most manufacturers, driven by the economics of offset lithographic plate runs on metal.
 
-Rigid paper box MOQ at Huamei starts at 200+ pieces — sustainable for seasonal limited editions, event gifting, and DTC launches where the quantity is determined by the launch scale rather than the production economics. Tooling costs for a rigid paper box (die-cut boards, foil stamping dies, emboss dies) are generally lower than tin tooling and amortise over smaller production volumes.
+Rigid paper box MOQ at Huamei starts at 300+ pieces — sustainable for seasonal limited editions, event gifting, and DTC launches where the quantity is determined by the launch scale rather than the production economics. Tooling costs for a rigid paper box (die-cut boards, foil stamping dies, emboss dies) are generally lower than tin tooling and amortise over smaller production volumes.
 
 For a brand producing 500 units for a seasonal launch, a rigid paper box programme is more economical to initiate than a tin programme. At 5,000+ units, the economics converge depending on the specific decoration specifications.
 
@@ -104,4 +104,4 @@ A tin programme for the same product would require a different brief: a collecti
 
 - Smithers — packaging market research, metal and paper gift packaging segments, https://www.smithers.com/
 - FSC Chain-of-Custody standard and certified paper documentation, https://fsc.org/en
-- Huamei production facts: rigid paper box MOQ 200+, sample 7–10 days, production 15–20 days, 17 foils, 80 papers, foil registration ±0.1 mm, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: rigid paper box MOQ 300+, sample 7–10 days, production 15–20 days, 17 foils, 80 papers, foil registration ±0.1 mm, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

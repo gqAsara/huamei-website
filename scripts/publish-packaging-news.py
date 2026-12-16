@@ -30,8 +30,12 @@ def checked_photo(photo):
     if not isinstance(photo, dict) or not all(isinstance(photo.get(k), str) and photo[k].strip() for k in fields):
         raise ValueError("Missing photo rights or alt text")
     photo = {k: photo[k].strip() for k in (*fields, "licenseUrl") if k in photo and isinstance(photo[k], str)}
-    if (".." in photo["url"] or not re.fullmatch(r"/news-media/[a-zA-Z0-9_-]+(?:[.][a-zA-Z0-9_-]+)*\.(?:jpe?g|webp|png)", photo["url"], re.I)
-            or photo["license"].lower() not in PHOTO_LICENSES):
+    if not re.fullmatch(r"/news-media/[a-zA-Z0-9_-]+(?:[.][a-zA-Z0-9_-]+)*\.(?:jpe?g|webp|png)", photo["url"], re.I):
+        raise ValueError("Unapproved photo path or licence")
+    if photo["license"] == "Huamei supplied":
+        if photo["credit"] != "Huamei Packaging" or photo["sourceUrl"] != "https://huamei.io" + photo["url"]:
+            raise ValueError("Huamei photos require a matching first-party source and credit")
+    elif photo["license"].lower() not in PHOTO_LICENSES:
         raise ValueError("Unapproved photo path or licence")
     for field in ("sourceUrl", "licenseUrl"):
         if field in photo:
@@ -114,12 +118,14 @@ def archive_text(text):
 ARCHIVE_SKIP = re.compile(
     r"\b(20\d\d|China|Chinese|Huamei|Henan|certifi\w+|regulat\w+|standard[s]?|legislation|"
     r"PPWR|EPR|EU|FSC|FDA|BSCI|MOQ|ISO|GB/T|programme|pricing|trend[s]?|forecast|"
-    r"million|trillion|our|we|briefs?|manufacturers?|procurement|audit|ROI|sourcing|supplier[s]?|trade shows?|"
+    r"million|trillion|our|we|audit|ROI|trade shows?|"
     r"lead times?|wholesale|B2B|commercial sense|unit cost|DTC|SKU|retail launch|brand[s]?|factory|factories)\b|"
     r"[$¥€]|[-+]\d+%|[\u3400-\u9fff]",
     re.I,
 )
 BOX_TERMS = re.compile(r"\b(packaging|boxes|box|cartons?|paper\w*|cardboard|corrugat\w*|inserts?|ribbon|foil|emboss\w*|deboss\w*|laminat\w*|liners?|lids?|mailers?)\b", re.I)
+BUYER_TERMS = re.compile(r"\b(quot(?:e|es|ation|ations)|briefs?|manufacturers?|procurement|sourcing|suppliers?|"
+                         r"prototypes?|samples?|proofs?|production|dielines?|artwork|inserts?|inspections?|purchase orders?)\b", re.I)
 
 
 def archive_questions(root, today):
@@ -171,13 +177,16 @@ def new_question(existing, history, day):
     if not key or not existing:
         raise ValueError("No unused question or configured editorial fallback")
     # Only already-public content is sent to the same editorial provider used by this site.
-    passages = sorted(existing, key=lambda q: hashlib.sha256((str(day) + q["title"]).encode()).digest())[:8]
+    passages = sorted(existing, key=lambda q: (not BUYER_TERMS.search(q["title"]),
+                      hashlib.sha256((str(day) + q["title"]).encode()).digest()))[:8]
     known = {question_key(q["title"]) for _, q in history if q.get("kind") == "question"}
     recent = [q["title"] for _, q in sorted(history, key=lambda entry: entry[0], reverse=True) if q.get("kind") == "question"][:120]
     excerpts = [q["summary"] + " " + q["buyerNote"] for q in passages]
     system = (
-        "Write a new evergreen FAQ for ordinary English-speaking shoppers mailing, opening, saving or recycling paper boxes. "
-        "Pick a distinct, useful follow-up that the supplied public evidence answers. Avoid rewording any listed question. "
+        "Write in English for a packaging buyer choosing a supplier, preparing a quote request or approving a sample. "
+        "Focus on one purchasing decision. Answer the main question first, then cover related checks a buyer would "
+        "ask next, such as what to specify and how to verify it. Avoid rewording any listed question. "
+        "Never promise mixed-design eligibility, prices, savings, production minimums, certifications or lead times. "
         "Base every factual claim and step on a single excerpt. No invented facts, brand names, citations, numeric tolerances, "
         "legal claims or unsupported advice. Use ordinary, concrete words. Return JSON with a candidates array of two objects. "
         "Each has index (the zero-based excerpt index), evidence (one exact supporting sentence copied only for internal verification), "
@@ -204,7 +213,7 @@ def new_question(existing, history, day):
         except (ValueError, KeyError, TypeError):
             continue
         normalized = question_key(candidate["title"])
-        numbers = set(re.findall(r"\d+(?:\.\d+)?", candidate["summary"] + " " + candidate["buyerNote"]))
+        numbers = set(re.findall(r"\d+(?:\.\d+)?", " ".join(candidate[k] for k in ("title", "summary", "buyerNote"))))
         if normalized not in known and numbers <= set(re.findall(r"\d+(?:\.\d+)?", excerpts[index])):
             return candidate
     raise ValueError("No new question supported by the supplied public guides")
@@ -265,14 +274,17 @@ def reviewed_edition(edition, root, today, history):
         raise ValueError("A daily edition has one question")
     question = prepare_question(edition["items"][0], today)
     result = question_edition(question, root, today, history)
+    if isinstance(edition.get("summary"), str) and edition["summary"].strip():
+        intro = edition["summary"].strip()
+        if re.search(r"[\u3400-\u9fff]|https?://|[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", intro):
+            raise ValueError("A standalone English introduction is required")
+        result["summary"] = intro
     if today.weekday() == 2:
         result["study"] = checked_study(edition.get("study"))
-        if isinstance(edition.get("summary"), str) and edition["summary"].strip():
-            result["summary"] = edition["summary"].strip()
     return result
 
 
-def generate(root, now, remote_history=(), researcher=None):
+def generate(root, now, remote_history=(), researcher=None, scheduled=None):
     today = now.astimezone(SHANGHAI).date()
     history = read_history(root, today) + list(remote_history)
     last_use = {}
@@ -288,7 +300,18 @@ def generate(root, now, remote_history=(), researcher=None):
             if question_key(result["title"]) not in last_use:
                 return result
         except (ValueError, KeyError, TypeError):
-            pass  # The reviewed bank still supplies a complete edition.
+            pass
+    if scheduled:
+        # Fetch only the current Shanghai day. A transport error should be
+        # retried, never interpreted as an empty slot.
+        edition = scheduled(today)
+        if edition is not None:
+            try:
+                result = reviewed_edition(edition, root, today, history)
+                if question_key(result["title"]) not in last_use:
+                    return result
+            except (ValueError, KeyError, TypeError):
+                pass  # Invalid or repeated questions use the regular fallback.
     if today.weekday() == 2:
         return weekly_edition(root, today, history, researcher)
     bank = json.loads((root / "content/packaging-questions.json").read_text(encoding="utf-8"))
@@ -298,10 +321,13 @@ def generate(root, now, remote_history=(), researcher=None):
             choices.append(prepare_question(item, today))
         except (ValueError, TypeError):
             continue
-    available = [q for q in choices if question_key(q["title"]) not in last_use]
+    # Prefer reviewed buyer questions, then buying decisions from published guides.
+    # General answers remain available when the procurement pool runs out.
+    available = [q for q in choices if question_key(q["title"]) not in last_use and BUYER_TERMS.search(q["title"])]
     if not available:
         choices.extend(archive_questions(root, today))
-        available = [q for q in choices if question_key(q["title"]) not in last_use]
+        unused = [q for q in choices if question_key(q["title"]) not in last_use]
+        available = [q for q in unused if BUYER_TERMS.search(q["title"])] or unused
     if not available:
         return question_edition(new_question(choices, history, today), root, today, history)
     question = min(available, key=lambda q: hashlib.sha256((str(today) + question_key(q["title"])).encode()).digest())

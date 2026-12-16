@@ -37,7 +37,7 @@ externalCitations:
 firstPartyData:
   - "Hot-foil-to-emboss registration: ±0.1 mm"
   - "Seventeen curated hot-foil colours in-house"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:

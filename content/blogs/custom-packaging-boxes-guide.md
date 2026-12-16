@@ -1,6 +1,6 @@
 ---
 title: "Custom packaging boxes: types, structures, and how to order from a manufacturer"
-description: "Custom packaging boxes span rigid (1.5–3.0 mm greyboard), folding carton (300–500 gsm board), and collapsible rigid formats. MOQ floor is 200 pieces, samples in 7–10 days, production in 15–20. This guide covers how to choose, specify, and order."
+description: "Custom packaging boxes span rigid (1.5–3.0 mm greyboard), folding carton (300–500 gsm board), and collapsible rigid formats. MOQ floor is 300 pieces, samples in 7–10 days, production in 15–20. This guide covers how to choose, specify, and order."
 slug: "custom-packaging-boxes-guide"
 section: "blogs"
 primaryKeyword: "packaging boxes"
@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard" }
 firstPartyData:
   - "Ninety-nine structures, seventeen foils, eighty papers on file"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Founded 1992, four factories across Henan, Zhejiang, Sichuan, Guizhou"
@@ -117,11 +117,11 @@ Huamei holds BSCI, CE, EQS, FSC, and SGS certifications — the full set most co
 
 ## What are the MOQ and lead times for custom packaging boxes?
 
-Huamei's MOQ floor is 200 pieces. Sample approval typically takes 7–10 days from a confirmed brief with signed-off 3D dieline. Production runs complete in 15–20 days from approved pre-production sample.
+Huamei's MOQ floor is 300 pieces. Sample approval typically takes 7–10 days from a confirmed brief with signed-off 3D dieline. Production runs complete in 15–20 days from approved pre-production sample.
 
 The practical implication: from brief sign-off to boxes at port, a realistic timeline is 25–35 days plus freight. Sea freight from China to Los Angeles typically adds 14–18 days; to Rotterdam, 28–32 days. Air freight compresses the freight leg to 3–5 days but at a cost premium that is rarely justified for packaging alone.
 
-The 200-piece floor is a public minimum. Volume orders above 500 pieces access better cost-per-unit economics as the tooling and setup cost amortises across a larger run. The cost structure for rigid boxes is heavily setup-weighted: the first 200 pieces cost significantly more per unit than the next 800.
+Huamei’s minimum order is 300 pieces. Volume orders above 500 pieces access better cost-per-unit economics as the tooling and setup cost amortises across a larger run. The cost structure for rigid boxes is heavily setup-weighted: the first 200 pieces cost significantly more per unit than the next 800.
 
 To begin a custom packaging box quote, start with the product dimensions, target price point, surface decoration intent, and whether the format is rigid, folding, or collapsible. The [/begin](/begin) page takes these inputs and routes them to the right factory team.
 

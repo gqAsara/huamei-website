@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — defines delivery terms, cost transfer, and risk allocation in international packaging procurement" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody certification for sustainable paper sourcing" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house; eighty papers on file"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"

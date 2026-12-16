@@ -1,6 +1,6 @@
 ---
 title: "Wig boxes with custom logo packaging: rigid box structures, branding options, and MOQ"
-description: "A buyer's guide to custom logo wig box packaging — rigid box formats, surface branding, insert options, transit protection, MOQ from 200 pieces, and lead times from a China factory holding BSCI, FSC, and SGS certifications."
+description: "A buyer's guide to custom logo wig box packaging — rigid box formats, surface branding, insert options, transit protection, MOQ from 300 pieces, and lead times from a China factory holding BSCI, FSC, and SGS certifications."
 slug: "wig-boxes-custom-logo-packaging"
 section: "blogs"
 primaryKeyword: "wig boxes custom logo packaging"
@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — defines cost and risk transfer points in international packaging shipments" }
   - { url: "https://www.amfori.org/en/tools-and-services/amfori-bsci", what: "amfori BSCI — Business Social Compliance Initiative audit standard for US and EU beauty retail supply chains" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, empty-box compression"
 featuredSnippetTarget:
   question: "What is custom logo wig box packaging?"
-  answer: "Custom logo wig box packaging is a rigid or folding box with printed or foil-stamped branding, sized to hold a wig or hairpiece in a satin or paper liner. Typical construction uses 1.5–2.5 mm greyboard with logo applied by hot-foil, screen print, or offset, at MOQ from 200 pieces."
+  answer: "Custom logo wig box packaging is a rigid or folding box with printed or foil-stamped branding, sized to hold a wig or hairpiece in a satin or paper liner. Typical construction uses 1.5–2.5 mm greyboard with logo applied by hot-foil, screen print, or offset, at MOQ from 300 pieces."
 geo:
   citablePassageCount: 5
   freshnessTarget: "evergreen"
@@ -56,7 +56,7 @@ The wig and hair extension market has moved toward premium branded packaging ove
 
 ## What is custom logo wig box packaging?
 
-Custom logo wig box packaging is a rigid or folding box with printed or foil-stamped branding, sized to hold a wig or hairpiece in a satin or paper liner. Typical construction uses 1.5–2.5 mm greyboard with logo applied by hot-foil, screen print, or offset, at MOQ from 200 pieces.
+Custom logo wig box packaging is a rigid or folding box with printed or foil-stamped branding, sized to hold a wig or hairpiece in a satin or paper liner. Typical construction uses 1.5–2.5 mm greyboard with logo applied by hot-foil, screen print, or offset, at MOQ from 300 pieces.
 
 The most common format is a lift-off lid or magnetic-flap rigid box in 2.0 mm greyboard, wrapped in a printed art paper and lined with a satin or soft-fabric insert. The insert holds the wig in position and prevents compression of the fibres during shipping. The rigid box construction — non-collapsible, set-up at the factory — is the standard because it provides consistent protection without assembly on the brand's side. For a full breakdown of rigid box construction, see [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing).
 
@@ -64,7 +64,7 @@ The most common format is a lift-off lid or magnetic-flap rigid box in 2.0 mm gr
 
 Lift-off lid rigid boxes are the most practical format for wig packaging because the full lid removal gives unobstructed access to the wig, and the tray base depth can be specified to the exact hair length of the product range. Standard wig boxes range from 30 cm to 50 cm in length depending on the product. Magnetic-flap boxes suit shorter or coiled presentation wigs where the flip-open motion adds a gifting register.
 
-"A 40 cm lift-off wig box in 2.0 mm greyboard with matte-black laminate and gold hot-foil logo can be produced at Huamei from 200 pieces with samples in 7–10 days."
+"A 40 cm lift-off wig box in 2.0 mm greyboard with matte-black laminate and gold hot-foil logo can be produced at Huamei from 300 pieces with samples in 7–10 days."
 
 Drawer-format boxes are less common for wigs because the pull motion compresses items horizontally — workable for wigs with volume control, less suitable for delicate textures. See [rigid box manufacturing](/craft/rigid) for a comparison of lid formats and their structural constraints.
 
@@ -84,7 +84,7 @@ EVA foam cut to the wig crown profile is the highest-protection option for long 
 
 ## What MOQ, lead times, and certifications should wig brands plan for?
 
-Huamei's public MOQ floor is 200 pieces, with samples in 7–10 days and production runs in 15–20 days. Wig packaging briefings typically require a sample round to confirm insert fit — the box geometry must be matched to the specific wig format, so one to two sample iterations are standard before production approval.
+Huamei's public MOQ floor is 300 pieces, with samples in 7–10 days and production runs in 15–20 days. Wig packaging briefings typically require a sample round to confirm insert fit — the box geometry must be matched to the specific wig format, so one to two sample iterations are standard before production approval.
 
 "Huamei holds [amfori BSCI](https://www.amfori.org/en/tools-and-services/amfori-bsci), CE, EQS, FSC, and SGS certifications, satisfying the supplier-approval requirements of most EU and US beauty retail chains that run social and environmental audits."
 

@@ -1,6 +1,6 @@
 ---
 title: "Cosmetic packaging box: product-category sizing, structures, and finish guide for beauty brands"
-description: "How to specify a cosmetic packaging box for different beauty SKUs — serum, lipstick, eyeshadow palette, fragrance, and skincare sets. Rigid box dimensions, interior insert formats, surface finishes, MOQ 200+, and 7–10 day sample lead times."
+description: "How to specify a cosmetic packaging box for different beauty SKUs — serum, lipstick, eyeshadow palette, fragrance, and skincare sets. Rigid box dimensions, interior insert formats, surface finishes, MOQ 300+, and 7–10 day sample lead times."
 slug: "cosmetic-packaging-box"
 section: "blogs"
 primaryKeyword: "cosmetic packaging box"
@@ -30,7 +30,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.pcpc.org/", what: "Personal Care Products Council — the trade association for the cosmetics, skincare, and personal care industry in the United States, covering packaging safety and labelling standards" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Greyboard core: 1.5–3.0 mm"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
 featuredSnippetTarget:
   question: "What is a cosmetic packaging box?"
-  answer: "A cosmetic packaging box is a custom rigid box built from greyboard (1.5–3.0 mm) wrapped in printed paper, designed to hold and present a beauty product. Interior dimensions are sized to the specific SKU — serum, palette, or fragrance — with foam, tray, or tissue inserts. MOQ is 200+ pieces, with samples in 7–10 days."
+  answer: "A cosmetic packaging box is a custom rigid box built from greyboard (1.5–3.0 mm) wrapped in printed paper, designed to hold and present a beauty product. Interior dimensions are sized to the specific SKU — serum, palette, or fragrance — with foam, tray, or tissue inserts. MOQ is 300+ pieces, with samples in 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -50,13 +50,13 @@ geo:
 
 By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 29 May 2026. Updated 29 May 2026.
 
-Sonia Sun has manufactured cosmetic packaging boxes for skincare, colour, and fragrance brands at Huamei's factories in Henan, Zhejiang, Sichuan, and Guizhou since founding the company in 1992 — across serums, palettes, lipsticks, and multi-unit gift sets at MOQ runs from 200 to several hundred thousand pieces.
+Sonia Sun has manufactured cosmetic packaging boxes for skincare, colour, and fragrance brands at Huamei's factories in Henan, Zhejiang, Sichuan, and Guizhou since founding the company in 1992 — across serums, palettes, lipsticks, and multi-unit gift sets at MOQ runs from 300 to several hundred thousand pieces.
 
 A cosmetic packaging box carries two jobs that a commodity shipping box does not: it must protect the product, and it must present it at the moment of opening. For a beauty brand, the opening experience is part of the product — and the box dimensions, interior format, and surface finish control how that experience reads. Sizing is where most first-time briefs go wrong: a serum box and an eyeshadow palette box have different interior geometry requirements, and specifying one as if it were the other creates either a loose fit or a box that cannot close cleanly. This guide covers product-category sizing, structure choices, and finish options for cosmetic packaging boxes.
 
 ## What is a cosmetic packaging box?
 
-> A cosmetic packaging box is a custom rigid box built from greyboard (1.5–3.0 mm) wrapped in printed paper, designed to hold and present a beauty product. Interior dimensions are sized to the specific SKU — serum, palette, or fragrance — with foam, tray, or tissue inserts. MOQ is 200+ pieces, with samples in 7–10 days.
+> A cosmetic packaging box is a custom rigid box built from greyboard (1.5–3.0 mm) wrapped in printed paper, designed to hold and present a beauty product. Interior dimensions are sized to the specific SKU — serum, palette, or fragrance — with foam, tray, or tissue inserts. MOQ is 300+ pieces, with samples in 7–10 days.
 
 The cosmetic packaging box differs structurally from a folding carton: the greyboard core gives it rigidity that a single-wall carton cannot match, and the wrapped-paper exterior carries the full-colour print and surface finishing in one cohesive surface. For beauty products — glass flacons, ceramic jars, pressed-powder compacts — that rigidity protects the product from shelf and transit impact.
 
@@ -100,11 +100,11 @@ The cosmetic category has well-established finish conventions that serve as reli
 
 **Deboss** applied to the brand wordmark or a pattern element gives a tactile impression that reads as restrained luxury without metallics. Common at the high end of the skincare market where the brand name alone — debossed, no foil — carries the positioning signal.
 
-"Huamei produces cosmetic packaging boxes on Heidelberg and KBA presses, with foil palette seventeen curated colours and soft-touch laminate on coated art paper — at MOQ 200+ pieces."
+"Huamei produces cosmetic packaging boxes on Heidelberg and KBA presses, with foil palette seventeen curated colours and soft-touch laminate on coated art paper — at MOQ 300+ pieces."
 
 ## What is the MOQ and lead time for cosmetic packaging boxes?
 
-Cosmetic packaging box orders at Huamei start at MOQ 200+ pieces — the public floor across all rigid box formats. Sample lead time is 7–10 days from artwork and specification lock; production runs take 15–20 days from press start. For a first-time brief, a sample confirming interior fit with the actual product is required before the production run is released.
+Cosmetic packaging box orders at Huamei start at MOQ 300+ pieces — the public floor across all rigid box formats. Sample lead time is 7–10 days from artwork and specification lock; production runs take 15–20 days from press start. For a first-time brief, a sample confirming interior fit with the actual product is required before the production run is released.
 
 The [Personal Care Products Council](https://www.pcpc.org/) covers packaging safety, labelling, and sustainability requirements for the cosmetics and personal care sector in the United States — relevant for brands planning US retail placement where packaging compliance is part of the buyer audit.
 
@@ -116,4 +116,4 @@ Huamei holds [FSC](https://fsc.org/en), BSCI, CE, EQS, and SGS certifications. A
 
 - Personal Care Products Council, https://www.pcpc.org/
 - FSC, https://fsc.org/en
-- Huamei first-party data: greyboard range 1.5–3.0 mm, pull-force 6–50 g at 2,800 Gauss, foil palette seventeen colours in-house, MOQ 200+, lead times 7–10 day sample / 15–20 day production, four factories, founded 1992
+- Huamei first-party data: greyboard range 1.5–3.0 mm, pull-force 6–50 g at 2,800 Gauss, foil palette seventeen colours in-house, MOQ 300+, lead times 7–10 day sample / 15–20 day production, four factories, founded 1992

@@ -52,10 +52,11 @@ The 2026-05-04 internal-document review (technical manual + structure zips +
 auxiliary materials catalogue + costing data + folding-box / mailer pricing)
 locked in these public claims. Quote them in any future copy:
 
-- **MOQ public floor: 200+ pieces.** Internal records show some structures
-  go as low as 100, but the public claim is 200+ to keep the published
-  number conservative and protect tier pricing.
-- **Lead times: 7–10 day samples, 15–20 day production runs.**
+- **Minimum production order of 300 pieces**, confirmed on 16 December 2026.
+  List quantities by design and confirm any split before quoting. A total
+  of 300 does not guarantee acceptance of three designs of 100 pieces each.
+- Confirm sample cost, production time after approval and transit separately
+  for the specific project.
 - **Magnetic closure pull-force: 6–50 g at 2,800 Gauss** (range across
   closure types and board weights).
 - **Press equipment: Heidelberg and KBA offset presses.** Capability-grade

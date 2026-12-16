@@ -34,7 +34,7 @@ firstPartyData:
   - "Heidelberg and KBA offset presses on the Huamei press floor"
   - "Seventeen curated hot-foil colours in-house"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What does Pantone tolerance mean in luxury packaging production?"

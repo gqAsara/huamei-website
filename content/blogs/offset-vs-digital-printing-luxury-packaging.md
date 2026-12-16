@@ -33,7 +33,7 @@ firstPartyData:
   - "Press equipment: Heidelberg and KBA offset presses across four factories"
   - "Soy-blend ink option on file for select offset runs"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
-  - "Founded 1992; four factories: Henan, Zhejiang, Sichuan, Guizhou; MOQ 200+ pieces"
+  - "Founded 1992; four factories: Henan, Zhejiang, Sichuan, Guizhou; MOQ 300+ pieces"
   - ">80% green energy (primarily solar)"
 featuredSnippetTarget:
   question: "When should luxury packaging use offset printing instead of digital?"

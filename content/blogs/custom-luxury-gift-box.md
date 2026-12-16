@@ -1,6 +1,6 @@
 ---
 title: "Custom luxury gift boxes: materials, closures, and how to order from a manufacturer"
-description: "What makes a custom luxury gift box — greyboard weight, closure types, foil and emboss specifications, MOQ 200+, 7–10 day samples — and how to put together a production brief that holds to brand spec."
+description: "What makes a custom luxury gift box — greyboard weight, closure types, foil and emboss specifications, MOQ 300+, 7–10 day samples — and how to put together a production brief that holds to brand spec."
 slug: "custom-luxury-gift-box"
 section: "blogs"
 primaryKeyword: "custom luxury gift box"
@@ -34,7 +34,7 @@ firstPartyData:
   - "Magnetic pull-force: 6–50 g at 2,800 Gauss"
   - "Foil palette: seventeen curated colours, in-house"
   - "Hot-foil registration: ±0.1 mm"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Ninety-nine structures on file"
@@ -43,7 +43,7 @@ firstPartyData:
   - ">80% solar energy at Huamei factories"
 featuredSnippetTarget:
   question: "What is a custom luxury gift box?"
-  answer: "A custom luxury gift box is a rigid presentation box built from greyboard (typically 2.0 mm for cosmetics, 2.5–3.0 mm for spirits), wrapped in custom-printed paper, and finished with hot-foil, emboss, or soft-touch lamination. MOQ is 200+ pieces; sample lead time is 7–10 days; production is 15–20 days. The closure is typically magnetic, holding 6–50 g at 2,800 Gauss."
+  answer: "A custom luxury gift box is a rigid presentation box built from greyboard (typically 2.0 mm for cosmetics, 2.5–3.0 mm for spirits), wrapped in custom-printed paper, and finished with hot-foil, emboss, or soft-touch lamination. MOQ is 300+ pieces; sample lead time is 7–10 days; production is 15–20 days. The closure is typically magnetic, holding 6–50 g at 2,800 Gauss."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -59,7 +59,7 @@ The difference between a custom luxury gift box and a standard presentation box 
 
 ## What is a custom luxury gift box?
 
-> A custom luxury gift box is a rigid presentation box built from greyboard (typically 2.0 mm for cosmetics, 2.5–3.0 mm for spirits), wrapped in custom-printed paper, and finished with hot-foil, emboss, or soft-touch lamination. MOQ is 200+ pieces; sample lead time is 7–10 days; production is 15–20 days. The closure is typically magnetic, holding 6–50 g at 2,800 Gauss.
+> A custom luxury gift box is a rigid presentation box built from greyboard (typically 2.0 mm for cosmetics, 2.5–3.0 mm for spirits), wrapped in custom-printed paper, and finished with hot-foil, emboss, or soft-touch lamination. MOQ is 300+ pieces; sample lead time is 7–10 days; production is 15–20 days. The closure is typically magnetic, holding 6–50 g at 2,800 Gauss.
 
 At Huamei, a custom luxury gift box begins with a structure selection from ninety-nine on-file structures — lid-and-base, magnetic clamshell, book-style hinged, drawer, or sleeve-and-tray. The structure sets the internal volume, the opening mechanism, and the exterior surface area available for decoration. Once a structure is selected, the board weight, wrap substrate, print specification, and surface finish are layered onto that frame.
 
@@ -113,7 +113,7 @@ The destination market informs the transit test protocol. Huamei's quality syste
 
 Quality management at Huamei is built against the process-consistency framework of [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) — the quality management systems standard that defines how production parameters are documented, controlled, and replicated across runs.
 
-"Huamei produces custom luxury gift boxes at MOQ 200+ pieces, with sample lead time 7–10 days and production 15–20 days from sample approval — across four factories in Henan, Zhejiang, Sichuan, and Guizhou."
+"Huamei produces custom luxury gift boxes at MOQ 300+ pieces, with sample lead time 7–10 days and production 15–20 days from sample approval — across four factories in Henan, Zhejiang, Sichuan, and Guizhou."
 
 Huamei factories run on more than 80% green energy, primarily solar. For brands with supply-chain ESG reporting requirements, Huamei holds BSCI, CE, EQS, [FSC](https://fsc.org/en), and SGS certifications — documentation available with any production order.
 
@@ -122,5 +122,5 @@ Huamei factories run on more than 80% green energy, primarily solar. For brands 
 ## Sources
 
 - ISO 9001:2015 Quality Management Systems, https://www.iso.org/iso-9001-quality-management.html
-- Huamei first-party data: greyboard range, pull-force spec, foil palette and temperature, registration tolerance, MOQ 200+, lead times, 99 structures on file, four factories, founded 1992
+- Huamei first-party data: greyboard range, pull-force spec, foil palette and temperature, registration tolerance, MOQ 300+, lead times, 99 structures on file, four factories, founded 1992
 - Huamei international-positioning document, confirmed 2026-05-13 (solar share, transit test thresholds, certification list)

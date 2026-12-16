@@ -29,7 +29,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.bsci-intl.org/", what: "BSCI — Business Social Compliance Initiative, the international social audit program used by European and US retailers to verify supplier labour standards and ethical sourcing practices" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Transit testing: high 50°C, low -30°C, 24-hour vibration, drop, empty-box compression"
@@ -75,7 +75,7 @@ Five questions anchor a complete evaluation:
 
 **4. What certifications does the manufacturer hold?** [BSCI](https://www.bsci-intl.org/) is the international labour compliance audit standard used by European and US retailers; [FSC](https://fsc.org/en) covers paper and board sourcing from sustainably managed forests; SGS is the international product testing body. A manufacturer holding all three has passed third-party audits that a self-assessment cannot substitute for. Huamei also holds CE and EQS certifications.
 
-**5. What is the actual MOQ per structure?** Advertised MOQ floors are sometimes structure-dependent. The published MOQ floor at Huamei is 200+ pieces across all rigid box formats. Confirm the MOQ for your specific structure and specification before entering the sampling stage.
+**5. What is the actual MOQ per structure?** Advertised MOQ floors are sometimes structure-dependent. The published MOQ floor at Huamei is 300+ pieces across all rigid box formats. Confirm the MOQ for your specific structure and specification before entering the sampling stage.
 
 ## What should a gift box manufacturer's sampling process include?
 
@@ -109,7 +109,7 @@ The [Luoyang Dukang](/volumes/dukang) octagonal theatre box demonstrates a full-
 
 ## What is the MOQ and lead time when working with a gift box manufacturer?
 
-Custom gift box orders at Huamei start at MOQ 200+ pieces. Sample lead time is 7–10 days from confirmed brief and artwork. Production lead time is 15–20 days from press start after sample sign-off. A physical sample confirmation is required before any production run begins — not as a formality, but because foil registration, insert fit, and closure performance can only be confirmed on a physical object.
+Custom gift box orders at Huamei start at MOQ 300+ pieces. Sample lead time is 7–10 days from confirmed brief and artwork. Production lead time is 15–20 days from press start after sample sign-off. A physical sample confirmation is required before any production run begins — not as a formality, but because foil registration, insert fit, and closure performance can only be confirmed on a physical object.
 
 [Begin a gift box brief →](/begin)
 
@@ -117,4 +117,4 @@ Custom gift box orders at Huamei start at MOQ 200+ pieces. Sample lead time is 7
 
 - BSCI, https://www.bsci-intl.org/
 - FSC, https://fsc.org/en
-- Huamei first-party data: MOQ 200+, sample lead time 7–10 days, production lead time 15–20 days, transit testing thresholds (high 50°C / low -30°C / 24-hour vibration / drop / compression), foil registration ±0.1 mm, certifications, four factories, founded 1992
+- Huamei first-party data: MOQ 300+, sample lead time 7–10 days, production lead time 15–20 days, transit testing thresholds (high 50°C / low -30°C / 24-hour vibration / drop / compression), foil registration ±0.1 mm, certifications, four factories, founded 1992

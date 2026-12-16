@@ -35,7 +35,7 @@ firstPartyData:
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss across closure types and board weights"
   - "Ninety-nine structures on file including magnetic, rigid, drawer, and book families"
   - "Seventeen curated hot-foil colours in-house"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -95,4 +95,4 @@ For US and EU brands sourcing magnetic box packaging from China, the relevant ce
 
 Huamei holds BSCI, CE, EQS, FSC, and SGS certifications. The neodymium magnets used in closures are sourced from verified suppliers and are not subject to separate certification under EU RoHS or REACH for packaging applications. Full certification documentation is available for procurement audit packages at [/house/certifications](/house/certifications).
 
-MOQ for magnetic box packaging starts at 200+ pieces. Samples run 7–10 days from artwork and specification lock; production follows at 15–20 days. Start a brief at [/begin](/begin).
+MOQ for magnetic box packaging starts at 300+ pieces. Samples run 7–10 days from artwork and specification lock; production follows at 15–20 days. Start a brief at [/begin](/begin).

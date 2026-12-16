@@ -1,6 +1,6 @@
 ---
 title: "Two-piece rigid box manufacturer: lid-and-base construction, variants, and how to specify"
-description: "A manufacturing guide to two-piece rigid set-up boxes — the lift-off lid-and-base format that accounts for the majority of luxury gift packaging. Covers structural variants, greyboard weight, wrap paper, tolerance for lid-to-base fit, surface decoration, and MOQ from 200 pieces."
+description: "A manufacturing guide to two-piece rigid set-up boxes — the lift-off lid-and-base format that accounts for the majority of luxury gift packaging. Covers structural variants, greyboard weight, wrap paper, tolerance for lid-to-base fit, surface decoration, and MOQ from 300 pieces."
 slug: "two-piece-rigid-box-manufacturer"
 section: "blogs"
 primaryKeyword: "two piece rigid box"
@@ -30,7 +30,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council chain-of-custody standard" }
   - { url: "https://www.sgs.com/en", what: "SGS — international testing, inspection, and certification authority" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Ninety-nine structures on file; two-piece lift-off formats span shoulder, neck, and full-depth variants"
   - "Greyboard standard: 2.0 mm for cosmetic and gifting; 2.5 mm for spirits and premium accessories"
@@ -94,7 +94,7 @@ The greyboard weight selected affects fit tolerance, wrap paper adhesion, and th
 
 ## What are the MOQ, lead time, and certifications for two-piece rigid box production?
 
-MOQ for two-piece rigid set-up boxes starts at 200+ pieces. Sample lead time is 7–10 days from approved artwork; production run lead time is 15–20 days.
+MOQ for two-piece rigid set-up boxes starts at 300+ pieces. Sample lead time is 7–10 days from approved artwork; production run lead time is 15–20 days.
 
 Huamei holds BSCI, CE, EQS, [FSC](https://fsc.org/en), and [SGS](https://www.sgs.com/en) certifications. The factories operate on >80% green energy, primarily solar. Transit-grade testing covers high 50 °C, low −30 °C, 24-hour vibration, drop, and empty-box compression — testing verified across both the rigid box structure and any corrugated outer shipper in the same production programme.
 

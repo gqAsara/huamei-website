@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, the international chain-of-custody standard for paper and board sourced from sustainably managed forests" }
 firstPartyData:
   - "Magnetic pull-force: 6–50 g at 2,800 Gauss"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Greyboard core: 1.5–3.0 mm"
@@ -40,7 +40,7 @@ firstPartyData:
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
 featuredSnippetTarget:
   question: "What is a custom magnetic box?"
-  answer: "A custom magnetic box is a rigid greyboard box with embedded neodymium magnets in the lid and base panels that hold the lid closed without a latch. Pull-force at Huamei ranges 6–50 grams at 2,800 Gauss, calibrated to product weight and how frequently the box will be opened. MOQ is 200+ pieces, with samples in 7–10 days."
+  answer: "A custom magnetic box is a rigid greyboard box with embedded neodymium magnets in the lid and base panels that hold the lid closed without a latch. Pull-force at Huamei ranges 6–50 grams at 2,800 Gauss, calibrated to product weight and how frequently the box will be opened. MOQ is 300+ pieces, with samples in 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -56,7 +56,7 @@ A magnetic box is defined by its closure: a lid held shut by embedded magnets ra
 
 ## What is a custom magnetic box?
 
-> A custom magnetic box is a rigid greyboard box with embedded neodymium magnets in the lid and base panels that hold the lid closed without a latch. Pull-force at Huamei ranges 6–50 grams at 2,800 Gauss, calibrated to product weight and how frequently the box will be opened. MOQ is 200+ pieces, with samples in 7–10 days.
+> A custom magnetic box is a rigid greyboard box with embedded neodymium magnets in the lid and base panels that hold the lid closed without a latch. Pull-force at Huamei ranges 6–50 grams at 2,800 Gauss, calibrated to product weight and how frequently the box will be opened. MOQ is 300+ pieces, with samples in 7–10 days.
 
 The word "custom" covers several layers of specification: the box dimensions (sized to the product), the greyboard weight (matched to the product's mass and transit requirements), the magnet array (count, position, and pull-force), the exterior print (full-colour offset with surface finishing), and the interior format (tissue, foam insert, or paperboard tray). A custom magnetic box is specified from the product dimensions up — not selected from a catalogue of standard sizes.
 
@@ -112,7 +112,7 @@ The [Double-Heart Window](/volumes/heart-window) custom magnetic box uses a die-
 
 ## What is the MOQ and lead time for a custom magnetic box?
 
-Custom magnetic boxes at Huamei start at MOQ 200+ pieces across all rigid box formats. Sample lead time is 7–10 days from confirmed brief and artwork; production lead time is 15–20 days from press start after sample sign-off.
+Custom magnetic boxes at Huamei start at MOQ 300+ pieces across all rigid box formats. Sample lead time is 7–10 days from confirmed brief and artwork; production lead time is 15–20 days from press start after sample sign-off.
 
 The sample process for a custom magnetic box confirms pull-force, lid-to-base alignment, closure consistency across 50 open-close cycles, and surface finish quality — before the production run is released.
 
@@ -123,4 +123,4 @@ Huamei holds [FSC](https://fsc.org/en), BSCI, CE, EQS, and SGS certifications. A
 ## Sources
 
 - FSC, https://fsc.org/en
-- Huamei first-party data: magnetic closure pull-force 6–50 g at 2,800 Gauss, greyboard range 1.5–3.0 mm, foil palette seventeen colours in-house, MOQ 200+, lead times 7–10 day sample / 15–20 day production, four factories, founded 1992
+- Huamei first-party data: magnetic closure pull-force 6–50 g at 2,800 Gauss, greyboard range 1.5–3.0 mm, foil palette seventeen colours in-house, MOQ 300+, lead times 7–10 day sample / 15–20 day production, four factories, founded 1992

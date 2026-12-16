@@ -34,7 +34,7 @@ externalCitations:
 firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Seventeen curated hot-foil colours in-house"
   - "Eighty wrapping papers on file"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -67,7 +67,7 @@ The core product category associated with Lantern Festival is tangyuan (汤圆) 
 
 Lantern Festival gift sets cluster around three structure types: two-piece lift-off rigid boxes for premium sweet food sets, magnetic closure boxes for cosmetic and wellness gift sets, and sleeve-and-tray formats for confectionery and tea.
 
-The two-piece lift-off structure in the 200–350 mm footprint range — built from 2.0–2.5 mm greyboard with a velvet or foam insert — is the primary structure for premium tangyuan and confectionery gift sets. The structure is simple, cost-effective at 200+ pieces MOQ, and prints and foils cleanly. A 128 gsm red wrapping paper with gold [hot-foil](/craft/hot-foil) stamping and a blind [emboss](/craft/emboss) of the lantern or moon motif is the typical surface treatment.
+The two-piece lift-off structure in the 200–350 mm footprint range — built from 2.0–2.5 mm greyboard with a velvet or foam insert — is the primary structure for premium tangyuan and confectionery gift sets. The structure is simple, cost-effective at 300+ pieces MOQ, and prints and foils cleanly. A 128 gsm red wrapping paper with gold [hot-foil](/craft/hot-foil) stamping and a blind [emboss](/craft/emboss) of the lantern or moon motif is the typical surface treatment.
 
 Magnetic closure boxes in the 150–200 mm footprint range work for cosmetic and personal care gift sets — skin care pairs, fragrance sets, or health supplement collections positioned as Lantern Festival limited editions. The magnetic closure box communicates value at price points above CNY 300; the gift receiver often repurposes the box, which extends the brand presence past the gifting moment.
 
@@ -111,4 +111,4 @@ The [Wuliangye 68 case](/volumes/wuliangye-68) illustrates the scale of executio
 
 - Maersk — CNY logistics and factory-closure planning calendar, https://www.maersk.com/news/articles/2024/11/07/chinese-new-year-2025
 - FSC — Forest Stewardship Council chain-of-custody standard for wrapping paper in CNY and Lantern Festival programmes, https://fsc.org/en
-- Huamei production facts: MOQ 200+, sample 7–10 days, production 15–20 days, 17 foils, 80 papers on file, magnetic closure 6–50 g at 2,800 Gauss, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou), certifications: BSCI, CE, EQS, FSC, SGS
+- Huamei production facts: MOQ 300+, sample 7–10 days, production 15–20 days, 17 foils, 80 papers on file, magnetic closure 6–50 g at 2,800 Gauss, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou), certifications: BSCI, CE, EQS, FSC, SGS

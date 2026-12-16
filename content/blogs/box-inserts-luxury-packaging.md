@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
   - "Inserts sampled and approved alongside the outer box at Huamei"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days (standard structures); foam die-cut adds 2–5 days"
   - "Production lead time: 15–20 days"
   - "Founded 1992, four factories across Henan, Zhejiang, Sichuan, Guizhou"
@@ -96,7 +96,7 @@ Thermoformed inserts are made by heating a plastic sheet and vacuum-forming it o
 
 Hand-assembled paper inserts are folded and glued from greyboard, kraft card, or coated paper — the same materials used in the outer box itself. They can be flat-bottomed trays, segmented dividers, tiered risers, or wrap-around cradles.
 
-**Advantages.** Paper inserts are the most accessible insert type at low volumes. At Huamei's 200-piece MOQ floor, a hand-assembled paper insert is the correct default: no tooling, no die, no mould. The insert is designed, prototyped on the press floor, and adjusted in the sample round — the same cycle as the outer box. Paper inserts are also the easiest to print, emboss, or colour-match to the outer box, making them the natural choice when the insert is part of the brand presentation rather than hidden behind a foam block.
+**Advantages.** Paper inserts are the most accessible insert type at low volumes. At Huamei's 300-piece MOQ floor, a hand-assembled paper insert is the correct default: no tooling, no die, no mould. The insert is designed, prototyped on the press floor, and adjusted in the sample round — the same cycle as the outer box. Paper inserts are also the easiest to print, emboss, or colour-match to the outer box, making them the natural choice when the insert is part of the brand presentation rather than hidden behind a foam block.
 
 **Disadvantages.** Paper inserts provide less product protection than foam. For heavy or fragile products, they are usually paired with a secondary foam pad at the base. They also require hand-assembly, which adds labour cost per unit at scale — though this is the [cost driver for true luxury](/blogs/custom-luxury-rigid-box-manufacturing) that distinguishes a hand-built package from an automated one.
 

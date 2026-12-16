@@ -1,5 +1,6 @@
 import { CatalogueLink } from "@/components/CatalogueLink";
 import { quoteForPage } from "@/lib/catalogue-quote";
+import { minimumOrder } from "@/lib/quote-terms";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -7,6 +8,7 @@ import { getBlogPost, getAllBlogSlugs } from "@/lib/blogs";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { breadcrumbList } from "@/lib/schema/breadcrumbs";
 import { articleGraph } from "@/lib/schema/article";
+import { ProcurementGuide } from "./ProcurementGuide";
 import "./post.css";
 
 export async function generateStaticParams() {
@@ -88,8 +90,8 @@ export default async function BlogPostPage({
         </header>
 
         <aside className="mp-terms">
-          Any example quantities, costs and timelines in this guide are for planning.
-          Ask for a quotation for your structure, finish and delivery date.
+          {minimumOrder}{" "}
+          Treat any prices and lead times in this guide as estimates until we confirm your brief.
         </aside>
 
         {post.hero ? (
@@ -111,6 +113,8 @@ export default async function BlogPostPage({
           className="mp-prose"
           dangerouslySetInnerHTML={{ __html: body }}
         />
+
+        <ProcurementGuide slug={slug} />
 
         <div className="mp-inquiry">
           <a className="buyer-action" href={quoteForPage("/blogs/" + slug)}>Request a quote ↗</a>

@@ -18,6 +18,7 @@ def load(name, path):
 ROOT = Path(__file__).resolve().parents[1]
 desk = load("packaging_questions", ROOT / "scripts/publish-packaging-news.py")
 cloud = load("packaging_cron", ROOT / "api/packaging-news.py")
+queue = load("packaging_queue", ROOT / "scripts/queue-packaging-news.py")
 NOW = datetime(2026, 11, 26, 3, 0, tzinfo=timezone.utc)
 DAY = date(2026, 11, 26)
 
@@ -54,6 +55,7 @@ class QuestionsTest(unittest.TestCase):
         self.store = Mock()
         self.store.exists.return_value = False
         self.store.history.return_value = []
+        self.store.scheduled.return_value = None
         self.store.create_once.return_value = "create"
 
     def issue(self, q, folder="news-drafts"):
@@ -80,6 +82,28 @@ class QuestionsTest(unittest.TestCase):
         selected = {**question("Can I mail a gift box without an outer carton?"), "image": photo("gift")}
         self.issue(selected)
         self.assertEqual(selected, desk.generate(self.root, NOW)["items"][0])
+
+    def test_reviewed_buyer_draft_keeps_its_intro_answer_and_supplied_photo(self):
+        image = {**photo("factory"), "credit": "Huamei Packaging", "license": "Huamei supplied"}
+        image["sourceUrl"] = "https://huamei.io" + image["url"]
+        selected = {**question("How should I check a box sample?"), "image": image}
+        edition = self.issue(selected)
+        edition["summary"] = "Start with the packed product."
+        save(self.root / f"content/news-drafts/{DAY}.json", edition)
+        result = desk.generate(self.root, NOW)
+        self.assertEqual(edition["summary"], result["summary"])
+        self.assertEqual(selected, result["items"][0])
+        for bad in ({"credit": "Unknown"}, {"sourceUrl": "https://example.org" + image["url"]},
+                    {"sourceUrl": "https://huamei.io/news-media/other.webp"}):
+            with self.assertRaises(ValueError):
+                desk.checked_photo({**image, **bad})
+
+    def test_buyer_question_precedes_general_bank_and_respects_remote_history(self):
+        buyer = question("How do I compare box quotes?")
+        save(self.bank, [self.stored, buyer])
+        self.assertEqual(buyer["title"], desk.generate(self.root, NOW)["title"])
+        history = [(DAY - timedelta(days=1), buyer)]
+        self.assertEqual(self.stored["title"], desk.generate(self.root, NOW, remote_history=history)["title"])
 
     def test_draft_with_news_translation_or_several_questions_falls_back(self):
         for wrong in ({**question(), "kind":"news"}, {**question(), "title":"Paper shipping statistics"},
@@ -169,8 +193,61 @@ class QuestionsTest(unittest.TestCase):
         early = NOW-timedelta(seconds=1)
         self.assertEqual("scheduled", cloud.publish_edition(self.store, early, self.root)["status"])
         self.store.history.assert_not_called()
+        self.store.scheduled.assert_not_called()
         self.store.create_once.assert_not_called()
         self.assertEqual("published",cloud.publish_edition(self.store,NOW,self.root)["status"])
+
+    def test_private_editions_follow_local_drafts_and_never_leak_queue_fields(self):
+        local = self.issue(question("What should I send with a paper box brief?"))
+        remote = {**local, "_id": cloud.queue_id(DAY), "_type": cloud.QUEUE_TYPE,
+                  "items": [{**question("How should a supplier check the box?"), "image": photo()}]}
+        remote["title"] = remote["items"][0]["title"]
+        self.store.scheduled.return_value = remote
+        cloud.publish_edition(self.store, NOW, self.root)
+        self.store.scheduled.assert_not_called()
+        self.assertEqual(local["title"], self.store.create_once.call_args.args[0]["title"])
+        (self.root / f"content/news-drafts/{DAY}.json").unlink()
+        cloud.publish_edition(self.store, NOW, self.root)
+        self.store.scheduled.assert_called_once_with(DAY)
+        public = self.store.create_once.call_args.args[0]
+        self.assertEqual("packagingNews-" + str(DAY), public["_id"])
+        self.assertEqual("packagingNewsEdition", public["_type"])
+        self.assertEqual(remote["title"], public["title"])
+        self.assertEqual("2026-11-26T11:00:00+08:00", public["publishedAt"])
+        self.store.history.return_value = [(DAY - timedelta(days=1), remote["items"][0])]
+        cloud.publish_edition(self.store, NOW, self.root)
+        self.assertEqual(self.stored["title"], self.store.create_once.call_args.args[0]["title"])
+        self.store.history.return_value = []
+        self.store.scheduled.return_value = {**remote, "date": str(DAY + timedelta(days=1))}
+        cloud.publish_edition(self.store, NOW, self.root)
+        self.assertEqual(self.stored["title"], self.store.create_once.call_args.args[0]["title"])
+
+    def test_unreachable_private_queue_does_not_consume_the_daily_slot(self):
+        self.store.scheduled.side_effect = TimeoutError()
+        with self.assertRaises(TimeoutError):
+            cloud.publish_edition(self.store, NOW, self.root)
+        self.store.create_once.assert_not_called()
+
+    def test_queue_preflight_create_only_and_read_back(self):
+        ed = self.issue({**question("How do I request a carton sample?"), "image": photo()})
+        del ed["publishedAt"]
+        save(self.root / f"content/news-drafts/{DAY}.json", ed)
+        image = self.root / "public" / photo()["url"].lstrip("/")
+        image.parent.mkdir(parents=True)
+        image.touch()
+        store = self.store
+        store.base, store.dataset = "https://example.org", "production"
+        doc = queue.check_edition(self.root, DAY, ed)
+        self.assertEqual("packagingNewsQueue.2026-11-26", doc["_id"])
+        self.assertNotIn("publishedAt", doc)
+        store.query.side_effect = [[], 0, [doc]]
+        self.assertEqual(1, queue.validate_queue(self.root, [DAY], store, True))
+        self.assertEqual({"mutations": [{"createIfNotExists": doc}]}, store.request.call_args.args[1])
+        store.query.side_effect = [[doc], [{**doc, "summary": "A different introduction."}]]
+        self.assertEqual(0, queue.validate_queue(self.root, [DAY], store, True))
+        with self.assertRaises(ValueError):
+            queue.validate_queue(self.root, [DAY], store, True)
+        store.request.assert_called_once()
 
     def test_reviewed_seed_date_and_nested_types_preserved(self):
         seed = self.issue({**question(), "image":photo("sample")}, "news")

@@ -33,7 +33,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 — the quality management standard governing Huamei's production and QC" }
 firstPartyData:
-  - "MOQ floor 200+ pieces"
+  - "MOQ floor 300+ pieces"
   - "Sample turnaround 7–10 days; production 15–20 days"
   - "Greyboard range: 1.5–3.0 mm; 2.0 mm base plus 2.5–3.0 mm lid for high-use formats"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -92,11 +92,11 @@ The strongest collector-edition presentation combines all three: matte wrap, scu
 
 ## How does MOQ work for a collectible board game packaging run?
 
-Collectible board game packaging starts at 200 pieces minimum, making limited-edition Kickstarter or launch-wave runs commercially viable; production samples arrive in 7–10 days and the full run ships within 15–20 days of sample approval.
+Collectible board game packaging starts at 300 pieces minimum, making limited-edition Kickstarter or launch-wave runs commercially viable; production samples arrive in 7–10 days and the full run ships within 15–20 days of sample approval.
 
-"A collector-edition board game box run at Huamei starts at 200 pieces — the same MOQ as all rigid box formats — making a Kickstarter backer-tier packaging run commercially viable without minimum commitments that exceed campaign pledges."
+"A collector-edition board game box run at Huamei starts at 300 pieces — the same MOQ as all rigid box formats — making a Kickstarter backer-tier packaging run commercially viable without minimum commitments that exceed campaign pledges."
 
-The 200-piece minimum applies to all rigid box formats, including collector-edition game boxes. For crowdfunding campaigns, a 200-piece run covers a collector tier of 150–180 backers with 20–50 pieces held for press, photography, and retail sample — with no excess inventory risk.
+The 300-piece minimum applies to all rigid box formats, including collector-edition game boxes. For crowdfunding campaigns, a 300-piece run covers a collector tier of 150–180 backers with 20–50 pieces held for press, photography, and retail sample — with no excess inventory risk.
 
 [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) quality management governs every production run. For collector-edition game boxes specifically, that means checking lid-to-base fit on every fifty-piece sample (the fit loosens as the run progresses if the greyboard shifts in humidity), verifying foil adhesion on the first and last fifty units, and confirming insert fit with actual game components, not substitute weights.
 

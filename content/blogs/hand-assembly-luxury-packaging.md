@@ -36,7 +36,7 @@ firstPartyData:
   - "Hand-assembly is the cost driver for true luxury rigid box packaging"
   - "Magnetic closure pull-force range: 6–50 g at 2,800 Gauss — set by hand per closure geometry"
   - "Sample lead time: 7–10 days; production: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Foam insert positional tolerance: ±1 mm, achieved by hand placement"
   - "Founded 1992; Heidelberg and KBA offset presses"
 featuredSnippetTarget:
@@ -69,7 +69,7 @@ Most high-end rigid box structures require hand-assembly at some stage. The prop
 
 **Clamshell with ribbon lift-tab.** The ribbon must be positioned, tensioned, and adhered before the lining goes in. Each ribbon placement is a four-second manual operation per box. The tension determines whether the reveal feels intentional or sloppy.
 
-**Shoulder-neck rigid box with interior sleeve.** The sleeve must be fitted, centred, and held while the adhesive sets. At 200-piece MOQ, no machine holds the sleeve geometry without tooling that would exceed the unit economics of a short run.
+**Shoulder-neck rigid box with interior sleeve.** The sleeve must be fitted, centred, and held while the adhesive sets. At 300-piece MOQ, no machine holds the sleeve geometry without tooling that would exceed the unit economics of a short run.
 
 **Book-style box with layered foam insert.** Foam insert placement requires ±1 mm positional accuracy relative to the cavity centre. At Huamei, this is always a hand operation — foam does not feed predictably through mechanical positioning systems at the thicknesses luxury packaging uses.
 
@@ -99,6 +99,6 @@ Include in the brief:
 
 The full brief template is in [how to write a packaging brief](/blogs/how-to-write-packaging-brief). For the underlying rigid box construction, see [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing).
 
-Huamei's minimum order floor is 200 pieces for hand-assembled rigid boxes. First samples clear in 7–10 days; production runs in 15–20 days. All production runs under [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) — the quality management standard that governs how hand-assembly processes are documented, checked, and audited at the factory level.
+Huamei's minimum order floor is 300 pieces for hand-assembled rigid boxes. First samples clear in 7–10 days; production runs in 15–20 days. All production runs under [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) — the quality management standard that governs how hand-assembly processes are documented, checked, and audited at the factory level.
 
 To start a brief, visit [/begin](/begin).

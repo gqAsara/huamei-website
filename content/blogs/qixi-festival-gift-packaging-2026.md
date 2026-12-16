@@ -1,6 +1,6 @@
 ---
 title: "Qixi Festival gift packaging 2026: rigid boxes and finishes for Chinese Valentine's Day"
-description: "How to brief and produce custom rigid gift boxes for China's Qixi Festival (七夕节, August 25, 2026) — the production calendar, structure choices for jewelry and cosmetic categories, colour language, and lead time planning from 200+ MOQ."
+description: "How to brief and produce custom rigid gift boxes for China's Qixi Festival (七夕节, August 25, 2026) — the production calendar, structure choices for jewelry and cosmetic categories, colour language, and lead time planning from 300+ MOQ."
 slug: "qixi-festival-gift-packaging-2026"
 section: "blogs"
 primaryKeyword: "Qixi Festival gift packaging 2026"
@@ -33,7 +33,7 @@ externalCitations:
 firstPartyData:
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Seventeen curated hot-foil colours in-house, including rose gold and pearl"
   - "Founded 1992, four factories in Henan, Zhejiang, Sichuan, Guizhou"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"

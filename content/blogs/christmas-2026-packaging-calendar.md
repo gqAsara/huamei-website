@@ -33,7 +33,7 @@ externalCitations:
 firstPartyData:
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Seventeen curated hot-foil colours in-house"
   - "Hot-foil registration held to ±0.1 mm"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
@@ -116,4 +116,4 @@ For brands that miss the 2026 window entirely, the 2027 Christmas brief should o
 
 - FSC Chain-of-Custody standard, https://fsc.org/en
 - ISO 9001:2015 — Quality management systems, https://www.iso.org/iso-9001-quality-management.html
-- Huamei production facts: 99 structures, 17 foils, 80 papers, 4 factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992, MOQ 200+, sample 7–10 days, production 15–20 days, magnetic pull-force 6–50 g at 2,800 Gauss, hot-foil registration ±0.1 mm
+- Huamei production facts: 99 structures, 17 foils, 80 papers, 4 factories (Henan, Zhejiang, Sichuan, Guizhou), founded 1992, MOQ 300+, sample 7–10 days, production 15–20 days, magnetic pull-force 6–50 g at 2,800 Gauss, hot-foil registration ±0.1 mm

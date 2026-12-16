@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://iccwbo.org/resources-for-business/incoterms-rules/", what: "ICC Incoterms 2020 — the international trade term standard governing shipping responsibility and cost allocation" }
   - { url: "https://www.ista.org/", what: "ISTA — International Safe Transit Association, publisher of transit test standards for packaged products" }
 firstPartyData:
-  - "Huamei MOQ: 200+ pieces across 99 structural formats"
+  - "Huamei MOQ: 300+ pieces across 99 structural formats"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Four factories: Henan, Zhejiang, Sichuan, Guizhou"
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, aging, compression"
@@ -72,7 +72,7 @@ International buyers sourcing rigid boxes from China face a consistent tension: 
 
 Freight cost from China to a US or EU destination operates under [ICC Incoterms 2020](https://iccwbo.org/resources-for-business/incoterms-rules/) on an ocean or air freight basis. For ocean LCL (less than container load) shipments — the standard mode for orders below a full 20-foot container — cost is calculated per cubic metre (CBM). The key variable is the ratio of box volume to carton volume.
 
-A magnetic folding box at its maximum assembled dimension is roughly 30–50% larger in volume than the same box shipped flat. On a 5,000-unit order of a 200mm × 200mm × 80mm gift box, the difference between flat-pack and pre-assembled shipping can amount to 1.5–2.5 CBM — a meaningful freight line on an LCL shipment.
+Compare the packed cartons for the same order quantity in each format. Multiply the outside carton length, width and height in metres by the number of cartons of that size, then add the results. Ask the forwarder to quote both totals for the same route and delivery terms. A difference in packed volume alone does not establish a freight saving.
 
 For true rigid boxes, the shipping carton already accounts for a proportion of the total volume, but the box cannot be further reduced. Carton design — internal cushioning, interleave, carton-to-box clearance — determines whether the rigid box arrives brand-grade, not whether it ships flat. Huamei's export transit testing (high 50 °C, low −30 °C, 24-hour vibration simulation, as tested against [ISTA](https://www.ista.org/) reference parameters) validates the carton design for the specific rigid structure before production.
 
@@ -100,7 +100,7 @@ The risk case is a brand that specifies a partially assembled rigid structure be
 
 ## What MOQ and lead time apply to flat pack rigid boxes?
 
-Huamei's MOQ floor of 200+ pieces applies equally to flat pack magnetic folding boxes and pre-assembled true rigid structures. The production lead time of 15–20 days covers the full manufacturing cycle; there is no meaningful time saving from flat pack because the assembly step is a small proportion of overall production time.
+Huamei's MOQ floor of 300+ pieces applies equally to flat pack magnetic folding boxes and pre-assembled true rigid structures. The production lead time of 15–20 days covers the full manufacturing cycle; there is no meaningful time saving from flat pack because the assembly step is a small proportion of overall production time.
 
 The decision to ship flat-pack versus pre-assembled should be made at the brief stage, before tooling. Changing between the two after tooling is complete typically requires a new die for the folding structure — a tooling cost of several hundred US dollars depending on box size. Specify the shipping format at brief.
 

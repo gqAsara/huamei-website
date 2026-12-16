@@ -1,4 +1,5 @@
 import { CatalogueLink } from "@/components/CatalogueLink";
+import { quoteForPage } from "@/lib/catalogue-quote";
 import Link from "next/link";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { breadcrumbList } from "@/lib/schema/breadcrumbs";
@@ -144,7 +145,7 @@ export default function BlogsPage() {
           <a href="mailto:info@huamei.io">info@huamei.io</a>.
         </p>
         <div className="actions">
-          <CatalogueLink className="buyer-action" href="/#quote?source=blogs">Request a quote ↗</CatalogueLink>
+          <CatalogueLink className="buyer-action" href={quoteForPage("/blogs")}>Request a quote ↗</CatalogueLink>
           <Link className="hm-plate" href="/house" style={{ background: "var(--paper)" }}>
             <span className="roman">→</span> Read the house
           </Link>

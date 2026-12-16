@@ -1,6 +1,6 @@
 ---
 title: "Packaging for sake and Japanese spirits: rigid box formats, minimalist foil, and the aesthetic codes that export"
-description: "How luxury rigid box packaging adapts to sake, Japanese whisky, and shochu briefs — sleeve-and-tray for bottle formats, minimalist foil registration, washi-adjacent papers, and MOQ from 200 pieces."
+description: "How luxury rigid box packaging adapts to sake, Japanese whisky, and shochu briefs — sleeve-and-tray for bottle formats, minimalist foil registration, washi-adjacent papers, and MOQ from 300 pieces."
 slug: "sake-japanese-spirits-packaging"
 section: "blogs"
 primaryKeyword: "sake packaging rigid box"
@@ -36,12 +36,12 @@ firstPartyData:
   - "Ninety-nine structures on file, including sleeve-and-tray for tall bottle formats and clamshell for wide-base bottles"
   - "Eighty specialty papers on file, including uncoated natural-texture and coated art sheets"
   - "Seventeen curated foil colours in-house, including silver, platinum, and warm white-gold"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "7–10 day samples, 15–20 day production runs"
   - "Transit testing: 50 °C / −30 °C environmental, 24-hour vibration simulation, drop test"
 featuredSnippetTarget:
   question: "What rigid box structure works best for a premium sake bottle?"
-  answer: "A premium sake bottle (720 ml tokkuri or 720 ml standard bottle, typically 70–80 mm diameter and 280–310 mm tall) fits best in a rigid sleeve-and-tray structure: a tall sleeve, 90–100 mm wide, that pulls up to reveal a foam-insert tray holding the bottle centred. Board weight 2.0–2.5 mm greyboard. MOQ from 200 pieces."
+  answer: "A premium sake bottle (720 ml tokkuri or 720 ml standard bottle, typically 70–80 mm diameter and 280–310 mm tall) fits best in a rigid sleeve-and-tray structure: a tall sleeve, 90–100 mm wide, that pulls up to reveal a foam-insert tray holding the bottle centred. Board weight 2.0–2.5 mm greyboard. MOQ from 300 pieces."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -57,7 +57,7 @@ Sake, Japanese whisky, and shochu briefs arrive with aesthetic constraints that 
 
 ## What rigid box structure works best for a premium sake bottle?
 
-> A premium sake bottle (720 ml tokkuri or 720 ml standard bottle, typically 70–80 mm diameter and 280–310 mm tall) fits best in a rigid sleeve-and-tray structure: a tall sleeve, 90–100 mm wide, that pulls up to reveal a foam-insert tray holding the bottle centred. Board weight 2.0–2.5 mm greyboard. MOQ from 200 pieces.
+> A premium sake bottle (720 ml tokkuri or 720 ml standard bottle, typically 70–80 mm diameter and 280–310 mm tall) fits best in a rigid sleeve-and-tray structure: a tall sleeve, 90–100 mm wide, that pulls up to reveal a foam-insert tray holding the bottle centred. Board weight 2.0–2.5 mm greyboard. MOQ from 300 pieces.
 
 The sleeve-and-tray is the dominant structure for tall, cylindrical bottle formats where the label on the bottle is part of the presentation and should be visible when the tray is exposed. The sleeve slides up vertically — the buyer holds the tray and lifts the sleeve — and the bottle in its foam insert is revealed as a centrepiece. For a tokkuri-format sake bottle (the wide-shoulder flask with a narrow neck), the sleeve interior can be cut to accommodate the shoulder flare while keeping the face flat and surface-printable.
 

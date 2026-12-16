@@ -1,6 +1,6 @@
 ---
-title: "MOQ realities for luxury packaging — what 200 pieces actually means"
-description: "Why luxury rigid box MOQs start at 200 pieces, what changes below that floor, and how to think about volume planning for a launch from sample round to production."
+title: "Luxury packaging MOQ and the cost of a 300-piece order"
+description: "Compare production quotes for 300, 500 and 1,000 luxury boxes, check tooling charges and confirm whether different designs can share a run."
 slug: "moq-realities-luxury-packaging"
 section: "blogs"
 primaryKeyword: "MOQ luxury packaging"
@@ -8,9 +8,9 @@ secondaryKeywords:
   - "minimum order quantity rigid box"
   - "luxury packaging low MOQ"
   - "small batch luxury packaging"
-  - "200 piece MOQ rigid box"
+  - "300 piece MOQ rigid box"
 intent: "investigative-commercial"
-wordCount: 990
+wordCount: 441
 author:
   name: "Sonia Sun"
   role: "Founder"
@@ -18,101 +18,54 @@ author:
   factory: "Henan"
   url: "/house/people"
 publishedAt: "2026-05-11T18:30:00+08:00"
-updatedAt: "2026-05-11T18:30:00+08:00"
+updatedAt: "2026-12-16T16:50:00+08:00"
 schema: "Article"
 internalLinks:
-  - "/craft"
-  - "/craft/rigid"
-  - "/craft/folding"
-  - "/craft/magnetic"
-  - "/volumes/wuliangye-68"
-  - "/volumes/collgene"
   - "/blogs/custom-luxury-rigid-box-manufacturing"
   - "/blogs/rigid-box-vs-folding-carton"
   - "/blogs/working-with-a-chinese-luxury-packaging-manufacturer"
   - "/begin"
-externalCitations:
-  - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "Public MOQ floor: 200+ pieces for rigid box construction"
-  - "Some structures run lower on per-project quote"
-  - "Sample round: one piece, free, 7–10 days"
-  - "Production: 15–20 days from approved sample"
-  - "Folding cartons: economic floor ~5,000 pieces"
-firstPartyDataSource: "Discovery interview, 2026-05-04"
+  - "Huamei minimum production order: 300 pieces"
+firstPartyDataSource: "Huamei order terms, 2026-12-16"
 featuredSnippetTarget:
-  question: "What is the minimum order quantity for luxury rigid boxes?"
-  answer: "The minimum order quantity for luxury rigid box construction starts at 200 pieces. Some structures run lower on a per-project quote. Below 200 the per-piece cost rises because the press setup, dies, and hand-assembly time stop amortizing. Sample rounds are one piece, free, with 7–10 day turnaround."
+  question: "What is the minimum order quantity for luxury rigid boxes at Huamei?"
+  answer: "Huamei’s minimum production order is 300 pieces. Supply quantities by design and ask for confirmation before combining different sizes, colours or artwork in one order."
 geo:
-  citablePassageCount: 5
   freshnessTarget: "annual"
 ---
 
-# MOQ realities for luxury packaging — what 200 pieces actually means
+# Luxury packaging MOQ and the cost of a 300-piece order
 
-By Sonia Sun, Founder, Huamei 華美 — since 1992. Updated 11 May 2026.
+By Sonia Sun, Founder, Huamei 華美 — since 1992. Updated 16 December 2026.
 
-The question every small luxury brand asks first is the same: what is the minimum order quantity? The answer in our published catalogue is 200+ pieces for rigid construction. The longer answer is that the number is a function of which part of the process you are willing to absorb the setup cost of, and that some projects can ship at lower volumes if a brand brings the right brief. This page is the working manual to MOQ — what the floor is, what changes below it, and how to think about volume planning for a launch. For the structural detail, see [how rigid box tooling costs work](/blogs/rigid-box-tooling-costs).
+## What is the minimum order quantity for luxury rigid boxes at Huamei?
 
-## The published floor
+> Huamei’s minimum production order is 300 pieces. Supply quantities by design and ask for confirmation before combining different sizes, colours or artwork in one order.
 
-> The minimum order quantity for luxury rigid box construction starts at 200 pieces. Some structures run lower on a per-project quote. Below 200 the per-piece cost rises because the press setup, dies, and hand-assembly time stop amortizing. Sample rounds are one piece, free, with 7–10 day turnaround.
+## Can three designs of 100 pieces each meet the minimum?
 
-200 pieces is the public Huamei floor across rigid box families — rigid lift-off, magnetic-flap, drawer, book-style, and bespoke. It is a deliberate number, not an arbitrary one.
+Three designs of 100 pieces add up to 300, but the total alone does not establish whether they can share a production run. The factory needs to check the dimensions, print files, tooling and finishes for each design. Ask the team to confirm the split in writing before committing to a launch quantity.
 
-Below 200, the four fixed costs of a luxury rigid project — **press setup, die-cutting, foil tooling, hand-assembly line setup** — start dominating the per-piece price. At 200 the four-piece-amortization math still produces a unit cost that fits a luxury launch ($8–15/piece on most beauty geometries, $15–35 on spirits). Below 100, the math inverts and a brand is paying setup-grade money for sample-grade volume.
+## How does quantity affect cost per box?
 
-This is also why 5,000 is the *folding carton* floor, not the rigid floor. The setup cost of an offset print run with a single die-cut form is in a different cost shape than a rigid build — the press time per unit at low volume dominates, and below 5,000 a folding carton ends up costing nearly as much per unit as a rigid box, at which point a brand should just buy the rigid box.
+Compare the same box at 300, 500 and 1,000 pieces. Keep the board, dimensions, artwork, foil coverage and delivery point unchanged.
 
-## What changes below 200
+**Tooling.** Ask for die and foil tooling charges separately. If each run needs the same die, divide the quoted charge by 300, 500 or 1,000 to find the tooling cost per box. At 1,000 pieces, each box absorbs three tenths of the tooling charge per box at 300 pieces. Check whether tooling is included in the unit price before adding a separate charge.
 
-We do quote sub-200 runs on a project-by-project basis. Three things move when we do:
+**Hand assembly.** Setting up the line takes time at every volume. Wrapping, folding and aligning each box still take work as the run grows. A lower tooling cost per box does not tell you the final price.
 
-**Tooling amortization.** The die cost ($80–250 per die) and the foil tooling get spread across fewer pieces. A 100-piece run with a magnetic-closure die that costs $180 puts $1.80/piece of tooling on the per-piece price. At 200 pieces it is $0.90. At 1,000 pieces it is $0.18. Tooling is the single biggest reason small runs cost more.
+**Press setup.** A change to artwork, foil position or paper may require another setup. Ask which costs repeat when you switch designs or reorder.
 
-**Hand-assembly setup.** A hand-assembly line takes 30–60 minutes to set up: dies on the bench, glue stations primed, the QC inspector briefed on the project. That setup time amortizes the same way die tooling does. A 100-piece run absorbs 30–60 seconds per piece of setup time; a 1,000-piece run absorbs 3–6 seconds.
+## How do sample rounds fit?
 
-**Press setup waste.** Calibrating temperature and dwell on the hot-foil press takes 50–150 test sheets per project. Below 200 pieces the test-sheet waste becomes a meaningful fraction of the run; above 1,000 it disappears.
+Ask for the cost and timing of a structural or printed sample separately. Check the fit with the actual product, confirm the finish and record any revisions before approving the production specification.
 
-Net result: a 100-piece run on a magnetic-flap rigid box is usually 35–50% more expensive per piece than a 1,000-piece run of the same design. We will quote it, but we will tell the brand the math first.
+## How to specify volume in a brief
 
-## When sub-100 is actually the right answer
+> Please quote 300, 500 and 1,000 pieces of the same design. Show sample, tooling and delivery charges separately. Confirm the cost of a repeat order with unchanged artwork.
 
-Some launches genuinely need to ship at very low volume:
-
-- **A founder validating a brand identity** before raising a round. Sample-grade 25-piece launches let the founder put boxes in the hands of investors, journalists, and the first ten customers without committing to 200 pieces of inventory.
-- **An award submission or trade-show edition** where the count is fixed by the event.
-- **A test launch for a flavour or SKU** before committing to production.
-
-For these, we run the project at sample-pricing — closer to $25–60/piece depending on structure — and ship in 10–15 days. The per-piece cost is higher, but the absolute total ($1,000–3,000 for a 25-piece run) is what the project actually needs.
-
-Sub-100 runs do not get the full QC and process discipline of a production run; the difference is two press calibrations versus one, and a less rigorous pre-shipment inspection. Brands using these for marketing-only purposes do not notice; brands using them for retail launch should not.
-
-## How sample rounds fit
-
-A sample round is **one piece**, free, with 7–10 day turnaround. It is not a 25-piece pre-production batch. The sample is the physical confirmation that the structure, the foil, the wrap, and the closure read the way the brand wants. It is the moment to confirm the registered emboss-and-foil alignment, the magnetic pull-force, the soft-touch laminate finish — all the haptic decisions a digital proof cannot show.
-
-After the sample is approved, production starts at the agreed MOQ. We do not require a brand to commit to production volume before the sample round; the sample is a no-strings step.
-
-## How to plan volume for a real launch
-
-Three approaches we see work:
-
-**Conservative launch — 200–500 pieces.** A brand committing the smallest possible inventory to test market response. Most US founder-led brands launching on Shopify with a wait-list start here.
-
-**Standard launch — 1,000–5,000 pieces.** Per-piece economics improve substantially. This is where most major-brand seasonal launches sit (CNY, holiday, mid-year refresh). [Wuliangye 68](/volumes/wuliangye-68) shipped at this volume; [Collgene](/volumes/collgene) at the upper end.
-
-**Volume launch — 10,000+ pieces.** Per-piece cost stabilizes at its floor. This is the volume at which a brand starts thinking about folding-carton hybrids or setup-style construction for the cheaper SKUs in the range.
-
-A buyer can spec any of these. We will quote against the chosen volume, run a sample round, and lock production once the sample is approved.
-
-## How to spec it on a brief
-
-Two sentences:
-
-> "Volume: 500 pieces. Sample first."
-
-The volume sets the cost shape; "sample first" tells us we will not produce-and-ship until the brand confirms a physical piece. Everything else gets dialled during the project.
+A smaller order can reduce unsold inventory. To compare the options, calculate the total spend at each quantity and check how many boxes you expect to use before the next artwork change.
 
 For context on how MOQ interacts with the rigid-vs-folding decision, read [rigid box vs folding carton](/blogs/rigid-box-vs-folding-carton). For the full build process behind the MOQ floor, read [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing). For sourcing context on small-batch luxury from China, read [working with a Chinese luxury packaging manufacturer](/blogs/working-with-a-chinese-luxury-packaging-manufacturer).
 

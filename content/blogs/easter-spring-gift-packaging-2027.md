@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council; chain-of-custody standard for paper-based packaging entering EU retail" }
 firstPartyData:
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Hot-foil palette: seventeen curated colours, in-house"
   - "Transit testing: high 50 °C / low -30 °C, 24-hour vibration simulation, drop, aging, empty-box compression"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
@@ -90,7 +90,7 @@ The calendar for a June 2026 brief targeting Easter 2027 (April 5, 2027):
 
 **September 2026:** Production order placed. Materials — board, wrap paper, inserts — sourced and staged at factory.
 
-**October 2026:** Production run begins (15–20 days for most formats at MOQ 200+). Finished goods quality-checked and palletised.
+**October 2026:** Production run begins (15–20 days for most formats at MOQ 300+). Finished goods quality-checked and palletised.
 
 **November 2026:** Ocean freight booked under [FOB or CIF Incoterms](https://iccwbo.org/business-solutions/incoterms-rules/) from Ningbo or Shanghai. Transit time to Northern European ports (Rotterdam, Hamburg): 25–30 days. Transit time to US West Coast (Los Angeles, Long Beach): 18–22 days.
 

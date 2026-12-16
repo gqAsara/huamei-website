@@ -35,7 +35,7 @@ firstPartyData:
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss across closure types and board weights"
   - "Hot-foil registration held to ±0.1 mm — three times tighter than industry-typical ±0.3 mm"
   - "Founded 1992, four factories in Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production 15–20 days"
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
   - "Seventeen curated hot-foil colours in-house"
@@ -71,7 +71,7 @@ Magnetic closure pull-force is the first physical signal in a luxury unboxing se
 
 A 6 g closure — on the low end — opens with almost no perceptible resistance. This is appropriate for a lightweight gifting box where ease of access is the priority: a tea sampler, a small cosmetic gift. A 40–50 g closure — on the high end — requires a deliberate two-finger pull and creates the kind of pause that signals high value. This range is used for presentation cases, collector editions, and bottle boxes where the closure itself is part of the ceremony.
 
-The pull-force is a function of magnet grade, magnet diameter, magnet spacing, and greyboard thickness between the magnet and the exterior surface. Because the closure magnets are embedded in the greyboard during assembly, the pull-force must be specified before production — it cannot be adjusted after the box is built. Sampling the closure pull-force on a physical prototype is the only reliable way to confirm the result before committing to a production run at 200+ MOQ.
+The pull-force is a function of magnet grade, magnet diameter, magnet spacing, and greyboard thickness between the magnet and the exterior surface. Because the closure magnets are embedded in the greyboard during assembly, the pull-force must be specified before production — it cannot be adjusted after the box is built. Sampling the closure pull-force on a physical prototype is the only reliable way to confirm the result before committing to a production run at 300+ MOQ.
 
 ## What surface finishes set the right expectations before the box is opened?
 

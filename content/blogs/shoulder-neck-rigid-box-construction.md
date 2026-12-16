@@ -32,7 +32,7 @@ firstPartyData:
   - "Greyboard range: 1.5–3.0 mm; neck boards typically 1.5–2.0 mm"
   - "Lid-to-neck fit tolerance: ±0.3 mm for smooth open, ±0.2 mm for friction-fit"
   - "Hot-foil registration: ±0.1 mm on wrapped surfaces"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
@@ -97,8 +97,8 @@ The wrap material adds its own dimensional contribution. Paper wrap at 100–130
 
 "Lid-to-neck clearance tighter than ±0.2 mm risks binding in humidity variation; looser than ±0.3 mm produces perceptible play — both register as quality failures at the luxury tier."
 
-"Huamei builds shoulder-and-neck rigid boxes with hot-foil registration held to ±0.1 mm across Heidelberg and KBA press lines, at a MOQ of 200+ pieces with 7–10 day samples."
+"Huamei builds shoulder-and-neck rigid boxes with hot-foil registration held to ±0.1 mm across Heidelberg and KBA press lines, at a MOQ of 300+ pieces with 7–10 day samples."
 
 "The shoulder-and-neck format is the default construction for luxury perfume outer packaging at the 100 ml flacon tier and above."
 
-Shoulder-and-neck construction adds one build step and modest material cost compared with a standard two-piece box. For brands where the opening moment is part of the product experience, the precision it delivers justifies the increment. Samples at 200-piece MOQ with 7–10 day turnaround. Begin a brief at [/begin](/begin).
+Shoulder-and-neck construction adds one build step and modest material cost compared with a standard two-piece box. For brands where the opening moment is part of the product experience, the precision it delivers justifies the increment. Samples at 300-piece MOQ with 7–10 day turnaround. Begin a brief at [/begin](/begin).

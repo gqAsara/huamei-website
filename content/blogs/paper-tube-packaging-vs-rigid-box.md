@@ -1,6 +1,6 @@
 ---
 title: "Paper tube packaging vs rigid box: when the cylinder format is right for luxury"
-description: "A craft guide comparing paper tube (cylinder canister) packaging with rigid setup boxes — when each format fits, wall construction, closure types, surface treatments, and MOQ from 200 pieces."
+description: "A craft guide comparing paper tube (cylinder canister) packaging with rigid setup boxes — when each format fits, wall construction, closure types, surface treatments, and MOQ from 300 pieces."
 slug: "paper-tube-packaging-vs-rigid-box"
 section: "blogs"
 primaryKeyword: "paper tube packaging vs rigid box"
@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://www.heidelberg.com/en/", what: "Heidelberg — offset press manufacturer" }
 firstPartyData:
   - "Eighty papers on file; seventeen curated hot-foil colours in-house"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Transit testing: high 50°C, low −30°C, 24-hour vibration, drop, empty-box compression"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
@@ -95,4 +95,4 @@ A rigid box outperforms a paper tube in four scenarios: multi-item interior conf
 
 "A luxury paper tube wall runs 3–5 mm total — wound paper core plus outer wrap — and requires a cylindrical foil die for hot-stamping, giving a ±0.3–0.5 mm registration versus the ±0.1 mm achievable on a flat rigid box lid face."
 
-For a production example of premium cylindrical packaging for a Chinese market tea brand, see the [DEEPURE case study](/volumes/deepure), which shows canister-format packaging in the premium tea category. For a brief covering either format, use [/begin](/begin). MOQ is 200+ pieces; sample lead time is 7–10 days.
+For a production example of premium cylindrical packaging for a Chinese market tea brand, see the [DEEPURE case study](/volumes/deepure), which shows canister-format packaging in the premium tea category. For a brief covering either format, use [/begin](/begin). MOQ is 300+ pieces; sample lead time is 7–10 days.

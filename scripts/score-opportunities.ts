@@ -320,7 +320,7 @@ function generateBrief(opp: Scored, rank: number, dateStamp: string): string {
   lines.push("");
   if (opp.intent === "commercial" || opp.intent === "transactional") {
     lines.push(
-      "Buyer-facing register. Lead the article with the load-bearing answer (MOQ, lead time, capability range). Tie to Huamei's published facts: 1992 founding, four-province footprint, 200+ MOQ floor, 7–10 day samples, 15–20 day production, BSCI/CE/EQS/FSC/SGS certifications, >80% solar share. End with a clear `/begin` CTA.",
+      "Buyer-facing register. Lead the article with the load-bearing answer (MOQ, lead time, capability range). Tie to Huamei's published facts: 1992 founding, four-province footprint, minimum production order of 300 pieces. Confirm any split by design. Do not promise lead times or certifications without project-specific evidence. End with a clear `/begin` CTA.",
     );
   } else {
     lines.push(

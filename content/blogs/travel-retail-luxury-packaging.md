@@ -34,7 +34,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.tfwa.com/", what: "TFWA — Tax Free World Association, the trade body for duty-free and travel retail operators globally" }
 firstPartyData:
-  - "MOQ floor 200+ pieces"
+  - "MOQ floor 300+ pieces"
   - "Sample turnaround 7–10 days; production 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
   - "Transit testing: 50 °C high / -30 °C low, 24-hour vibration, drop, aging, empty-box compression"

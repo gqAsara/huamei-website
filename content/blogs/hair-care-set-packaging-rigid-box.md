@@ -31,7 +31,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.mintel.com/global-new-products-database/", what: "Mintel GNPD — global new product database tracking premium hair care and personal care packaging launches" }
 firstPartyData:
-  - "Huamei's MOQ public floor is 200 pieces, with sample lead times of 7–10 days and production runs of 15–20 days."
+  - "Huamei's MOQ public floor is 300 pieces, with sample lead times of 7–10 days and production runs of 15–20 days."
   - "Huamei holds BSCI, CE, EQS, FSC, and SGS certifications — covering the social compliance and product quality audits most cosmetic and personal care buyers require."
   - "Over 80% of Huamei's factory energy comes from solar generation — a supply-chain sustainability credential relevant to personal care brands with ESG sourcing policies."
 featuredSnippetTarget:

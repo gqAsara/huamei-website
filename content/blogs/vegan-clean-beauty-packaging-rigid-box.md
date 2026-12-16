@@ -39,7 +39,7 @@ firstPartyData:
   - "Eighty wrapping papers on file, including FSC-certified stocks"
   - "Seventeen curated hot-foil colours in-house"
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
 featuredSnippetTarget:
   question: "What does vegan packaging mean for a luxury rigid box?"
@@ -111,4 +111,4 @@ The [Collgene case](/volumes/collgene) illustrates the documentation depth achie
 
 - The Vegan Society — Vegan Trademark standard and definition of vegan compliance for packaging materials, https://www.vegansociety.com/
 - FSC — Forest Stewardship Council chain-of-custody standard for paper, board, and packaging materials, https://fsc.org/en
-- Huamei production facts: soy-blend inks on file, FSC chain-of-custody certified, >80% solar energy, BSCI/CE/EQS/FSC/SGS certifications, 80 papers on file, 17 foils, Heidelberg and KBA presses, MOQ 200+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: soy-blend inks on file, FSC chain-of-custody certified, >80% solar energy, BSCI/CE/EQS/FSC/SGS certifications, 80 papers on file, 17 foils, Heidelberg and KBA presses, MOQ 300+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)

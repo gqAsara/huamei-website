@@ -34,7 +34,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody certification for paper and board" }
 firstPartyData:
   - "Ninety-nine structures on file across four factories"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
@@ -89,7 +89,7 @@ Embossing the wrap paper adds a tactile dimension to the foil mark — the brand
 
 The [Man Made Crayon](/volumes/man-made-crayon) puzzle book-style box uses a kraft wrap with screen-printed single-colour and a blind emboss — the kraft surface and craft aesthetic suit a DTC gifting brand that communicates values through material choice. The [Pink Food Sleeve](/volumes/pink-food-sleeve) demonstrates how a hot-pink food sleeve — a folding sleeve format over a tray — can signal category at retail without a full rigid box at every price point.
 
-"Huamei 華美 produces chocolate and confectionery gift boxes in rigid, clamshell, and folding carton formats from MOQ 200 pieces — with moulded pulp inserts available in FSC-certified paper fibre for brands with BRCGS food packaging audit requirements."
+"Huamei 華美 produces chocolate and confectionery gift boxes in rigid, clamshell, and folding carton formats from MOQ 300 pieces — with moulded pulp inserts available in FSC-certified paper fibre for brands with BRCGS food packaging audit requirements."
 
 "Transit testing for confectionery packaging at Huamei covers high 50 °C and low -30 °C environmental exposure — confirming that greyboard does not delaminate and insert trays do not shift position through the temperature swings of international container shipping."
 
@@ -101,4 +101,4 @@ The [Man Made Crayon](/volumes/man-made-crayon) puzzle book-style box uses a kra
 
 A complete confectionery packaging brief states: structure type (lift-off rigid / clamshell / folding carton), external dimensions (length × width × height in millimetres), number of chocolate cavities and individual piece dimensions, insert material (moulded pulp / thermoformed PET / flocked card), wrap paper type and colour, surface treatments (foil colour, emboss die reference, laminate), certification requirements (FSC, BSCI, BRCGS), and transit destination (domestic China / international air / international sea freight).
 
-Huamei's 7–10 day sample cycle delivers a fully assembled box with the specified insert, wrap paper, and foil mark for approval. Production of 200+ sets follows at 15–20 days from sample sign-off. Start a confectionery packaging brief at [/begin](/begin). For the seasonal calendar context, see [Valentine's Day packaging](/blogs/valentines-day-packaging-2027).
+Huamei's 7–10 day sample cycle delivers a fully assembled box with the specified insert, wrap paper, and foil mark for approval. Production of 300+ sets follows at 15–20 days from sample sign-off. Start a confectionery packaging brief at [/begin](/begin). For the seasonal calendar context, see [Valentine's Day packaging](/blogs/valentines-day-packaging-2027).

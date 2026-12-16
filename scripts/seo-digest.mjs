@@ -202,10 +202,10 @@ async function fetchGeoSummary() {
   if (!projectId || !token) return null;
   const since = new Date(Date.now() - 7 * 86400_000).toISOString();
   const query = `*[_type == "geoRun" && _createdAt > "${since}"]{
-    _id, _createdAt, runAt, promptText,
+    _id, _createdAt, runAt, promptText, error, responseText,
     prompt->{text, intent, stage, priority},
     engine, ourBrandMentioned, ourDomainCited, competitorsCited
-  } | order(_createdAt desc)[0...500]`;
+  } | order(_createdAt desc)`;
   const url = `https://${projectId}.api.sanity.io/v2025-01-01/data/query/${dataset}?query=${encodeURIComponent(query)}`;
   let result;
   try {
@@ -225,17 +225,29 @@ async function fetchGeoSummary() {
   const competitorCounts = {};
   const byDay = {};
   let huameiHits = 0;
+  let mentionOnly = 0;
+  let failed = 0;
+  let branded = 0;
 
   for (const r of result) {
+    if (r.error || !r.responseText?.trim()) {
+      failed++;
+      continue;
+    }
+    const pTxt = r.promptText ?? r.prompt?.text ?? "?";
+    if (/huamei|华美|華美/i.test(pTxt)) {
+      branded++;
+      continue;
+    }
     const eng = r.engine ?? "?";
     byEngine[eng] = byEngine[eng] ?? { runs: 0, huamei: 0 };
     byEngine[eng].runs++;
-    const huameiYes = r.ourBrandMentioned === true || r.ourDomainCited === true;
+    const huameiYes = r.ourDomainCited === true;
+    if (!huameiYes && r.ourBrandMentioned) mentionOnly++;
     if (huameiYes) {
       byEngine[eng].huamei++;
       huameiHits++;
     }
-    const pTxt = r.promptText ?? r.prompt?.text ?? "?";
     byPrompt[pTxt] = byPrompt[pTxt] ?? {
       runs: 0,
       huamei: 0,
@@ -255,6 +267,10 @@ async function fetchGeoSummary() {
 
   return {
     totalRuns: result.length,
+    validUnbranded: result.length - failed - branded,
+    failed,
+    branded,
+    mentionOnly,
     huameiHits,
     byEngine,
     byPrompt,
@@ -271,8 +287,13 @@ function renderGeoSection(geo) {
     lines.push(`<p style="color:#a33;font-family:system-ui">No GEO probe runs in the last 7 days. The Vercel cron may be stalled. Investigate: <code>/api/cron/geo-probe</code>.</p>`);
     return lines.join("\n");
   }
-  const rate = ((geo.huameiHits / geo.totalRuns) * 100).toFixed(1);
-  lines.push(`<p style="font-family:system-ui;line-height:1.6">Huamei cited on <strong>${geo.huameiHits} / ${geo.totalRuns}</strong> runs (<strong>${rate}%</strong>) across ${Object.keys(geo.byEngine).length} engines, ${Object.keys(geo.byPrompt).length} prompts, ${Object.keys(geo.byDay).length} days.</p>`);
+  lines.push(`<p style="font-family:system-ui">${geo.totalRuns} attempts, ${geo.failed} failed or empty, ${geo.branded} valid branded answers excluded.</p>`);
+  if (!geo.validUnbranded) {
+    lines.push(`<p style="color:#a33;font-family:system-ui">Citation rate unavailable. No valid non-branded answers in the last 7 days.</p>`);
+    return lines.join("\n");
+  }
+  const rate = ((geo.huameiHits / geo.validUnbranded) * 100).toFixed(1);
+  lines.push(`<p style="font-family:system-ui;line-height:1.6">huamei.io linked in <strong>${geo.huameiHits} / ${geo.validUnbranded}</strong> valid non-branded answers (<strong>${rate}%</strong>) across ${Object.keys(geo.byEngine).length} engines, ${Object.keys(geo.byPrompt).length} prompts, ${Object.keys(geo.byDay).length} days. ${geo.mentionOnly} additional answers mentioned the name without a link.</p>`);
 
   // Per-engine breakdown
   if (Object.keys(geo.byEngine).length > 0) {

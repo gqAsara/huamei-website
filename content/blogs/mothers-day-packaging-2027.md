@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody certification for paper and board" }
   - { url: "https://www.ista.org/", what: "ISTA — International Safe Transit Association, transit simulation standards for gift packaging" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen curated foil colours in-house"
@@ -111,6 +111,6 @@ BSCI social audit certification is required by many EU retail partners. Huamei h
 
 "Huamei has manufactured Mother's Day gift packaging since 1992 — cosmetic, skincare, tea, and wellness formats across four factories in Henan, Zhejiang, Sichuan, and Guizhou."
 
-"A custom Mother's Day rigid box at Huamei starts from a 200-piece MOQ, with a 7–10 day sample lead time and a 15–20 day production run — brief by late February 2027 for a May 9 in-store date."
+"A custom Mother's Day rigid box at Huamei starts from a 300-piece MOQ, with a 7–10 day sample lead time and a 15–20 day production run — brief by late February 2027 for a May 9 in-store date."
 
 "Hot-foil registration at Huamei is held to ±0.1 mm — the precision required on script and floral motifs common in Mother's Day packaging briefs.". For the seasonal calendar context, see [Father's Day gift packaging](/blogs/fathers-day-gift-packaging-2026).

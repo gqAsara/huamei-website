@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — international commercial terms governing risk and cost transfer on export shipments" }
 firstPartyData:
   - "Huamei's sample lead time is 7–10 days. Production runs complete in 15–20 days."
-  - "Huamei's MOQ public floor is 200 pieces — suitable for limited-edition National Day gift editions."
+  - "Huamei's MOQ public floor is 300 pieces — suitable for limited-edition National Day gift editions."
   - "Huamei has built National Day and premium gifting packaging for Wuliangye, Hetao Wang, Zhonghua, and other Chinese spirit brands."
 featuredSnippetTarget:
   question: "When should I order gift packaging for China National Day 2026?"

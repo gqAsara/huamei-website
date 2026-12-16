@@ -1,6 +1,6 @@
 ---
 title: "Wig box packaging: structures, interior sizing, and custom print guide for hair brands"
-description: "How hair brands specify custom wig box packaging — interior sizing for full wigs, structural options (magnetic closure, drawer, book-style), print and foil finishes, MOQ 200+, and 7–10 day sample lead times."
+description: "How hair brands specify custom wig box packaging — interior sizing for full wigs, structural options (magnetic closure, drawer, book-style), print and foil finishes, MOQ 300+, and 7–10 day sample lead times."
 slug: "wig-box-packaging"
 section: "blogs"
 primaryKeyword: "wig box"
@@ -29,7 +29,7 @@ internalLinks:
 externalCitations:
   - { url: "https://www.probeauty.org/", what: "Professional Beauty Association — the trade body for the professional beauty industry in North America, covering salon products, tools, and accessories" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Greyboard core: 1.5–3.0 mm"
@@ -39,7 +39,7 @@ firstPartyData:
   - "Certifications: BSCI, CE, EQS, FSC, SGS"
 featuredSnippetTarget:
   question: "What is wig box packaging?"
-  answer: "Wig box packaging is a custom rigid box designed to hold a full wig or hair extension set without compression or tangling. It is typically built on 2.0–2.5 mm greyboard with a magnetic-closure lid and an interior depth of 80–120 mm, with a tissue insert or custom tray to support the fiber. MOQ is 200+ pieces, with samples in 7–10 days."
+  answer: "Wig box packaging is a custom rigid box designed to hold a full wig or hair extension set without compression or tangling. It is typically built on 2.0–2.5 mm greyboard with a magnetic-closure lid and an interior depth of 80–120 mm, with a tissue insert or custom tray to support the fiber. MOQ is 300+ pieces, with samples in 7–10 days."
 geo:
   citablePassageCount: 5
   freshnessTarget: "annual"
@@ -55,7 +55,7 @@ A wig box does two things that most packaging does not: it has to protect a deli
 
 ## What is wig box packaging?
 
-> Wig box packaging is a custom rigid box designed to hold a full wig or hair extension set without compression or tangling. It is typically built on 2.0–2.5 mm greyboard with a magnetic-closure lid and an interior depth of 80–120 mm, with a tissue insert or custom tray to support the fiber. MOQ is 200+ pieces, with samples in 7–10 days.
+> Wig box packaging is a custom rigid box designed to hold a full wig or hair extension set without compression or tangling. It is typically built on 2.0–2.5 mm greyboard with a magnetic-closure lid and an interior depth of 80–120 mm, with a tissue insert or custom tray to support the fiber. MOQ is 300+ pieces, with samples in 7–10 days.
 
 The key specification that distinguishes wig packaging from standard cosmetic or gift box packaging is interior volume: a full lace-front or full-cap wig requires an interior depth of 80–120 mm and a footprint that matches the natural circumference of the wig head — typically 250–350 mm in the longest dimension, depending on cap size and style. A box dimensioned too tightly will compress the cap seam; a box with insufficient depth will require folding the wig, which deforms the fiber and cap structure.
 
@@ -94,7 +94,7 @@ Surface finish options:
 - **Spot-UV.** Applied over the brand wordmark or a pattern element to create a gloss contrast on a matte base. Particularly effective on wig brand packaging where the brand name is the primary graphic.
 - **Deboss.** A tactile impression of the brand mark into the wrap surface. Common at the luxury end where the brand name alone — debossed, no colour — communicates premium without loudness.
 
-"Huamei produces custom wig boxes at MOQ 200+ pieces, with sample lead times of 7–10 days and production runs in 15–20 days."
+"Huamei produces custom wig boxes at MOQ 300+ pieces, with sample lead times of 7–10 days and production runs in 15–20 days."
 
 The heart-window cosmetic box case study at [/volumes/heart-window](/volumes/heart-window) illustrates how a die-cut structural element — in that case, a window in the lid panel — can add a product-reveal dimension to a rigid box that an opaque lid cannot.
 
@@ -113,4 +113,4 @@ The sample lead time is 7–10 days. A physical sample at the correct interior d
 ## Sources
 
 - Professional Beauty Association, https://www.probeauty.org/
-- Huamei first-party data: greyboard range 1.5–3.0 mm, pull-force 6–50 g at 2,800 Gauss, foil palette seventeen colours, MOQ 200+, lead times 7–10 day sample / 15–20 day production, four factories, founded 1992
+- Huamei first-party data: greyboard range 1.5–3.0 mm, pull-force 6–50 g at 2,800 Gauss, foil palette seventeen colours, MOQ 300+, lead times 7–10 day sample / 15–20 day production, four factories, founded 1992

@@ -33,7 +33,7 @@ externalCitations:
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council responsible sourcing certification" }
   - { url: "https://www.iso.org/iso-9001-quality-management.html", what: "ISO 9001:2015 quality management standard" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Seventeen curated hot-foil colours in-house"
@@ -60,7 +60,7 @@ Wellness is the packaging category where the surface finish carries the most int
 
 > Premium wellness packaging most commonly uses three structures: the magnetic-flap rigid box (suits single or multi-product skincare sets, opens cleanly with a slow magnetic reveal), the sleeve-and-tray (a printed outer sleeve over a tray, suited to supplement pouches and single-item botanicals), and the drawer box (a ribbon-pulled tray inside a rigid shell, suited to gift sets with multiple SKUs that need to be presented simultaneously).
 
-The magnetic-flap [rigid box](/craft/rigid) is the dominant structure in premium skincare gifting because the opening sequence is controllable — the lid lifts on two neodymium magnets (calibrated to 6–50 grams of pull-force at 2,800 Gauss, tuned to the lid weight) and reveals the product at a deliberate pace. That deliberateness reads as care. The sleeve-and-tray is the most accessible format at low volumes: no magnet tooling, no hinge engineering, straightforward hand-assembly. The [Glees Grove Soaps](/volumes/glees-grove) floral folding carton uses the sleeve-and-tray format with a botanical print and a natural-fibre paper that communicates the brand's handcraft sourcing register without requiring a full rigid box construction at 200-piece MOQ. The construction context for this sits in [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing), which walks through greyboard, wrapping, and assembly tolerances end-to-end.
+The magnetic-flap [rigid box](/craft/rigid) is the dominant structure in premium skincare gifting because the opening sequence is controllable — the lid lifts on two neodymium magnets (calibrated to 6–50 grams of pull-force at 2,800 Gauss, tuned to the lid weight) and reveals the product at a deliberate pace. That deliberateness reads as care. The sleeve-and-tray is the most accessible format at low volumes: no magnet tooling, no hinge engineering, straightforward hand-assembly. The [Glees Grove Soaps](/volumes/glees-grove) floral folding carton uses the sleeve-and-tray format with a botanical print and a natural-fibre paper that communicates the brand's handcraft sourcing register without requiring a full rigid box construction at 300-piece MOQ. The construction context for this sits in [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing), which walks through greyboard, wrapping, and assembly tolerances end-to-end.
 
 The drawer box suits gift sets with multiple SKUs — a serum, a moisturiser, and a spot treatment, each in its own cavity — because the drawer pulls out to reveal all the products simultaneously, rather than presenting them one at a time behind a lid.
 

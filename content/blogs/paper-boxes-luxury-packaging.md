@@ -37,7 +37,7 @@ firstPartyData:
   - "Ninety-nine structures on file"
   - "Greyboard: 1.5–3.0 mm for rigid construction"
   - "Paper weights on file: 120–400 gsm"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Lead times: 7–10 day samples, 15–20 day production"
   - "Hand-assembly is the cost driver for true luxury"
   - "Four factories: Henan, Zhejiang, Sichuan, Guizhou. Founded 1992."
@@ -101,7 +101,7 @@ Three questions decide which paper box construction is right for a given product
 
 **What is the per-unit packaging budget?** Rigid is the most expensive per unit because of hand-assembly. Folding carton is the least. Collapsible sits between the two.
 
-Huamei's MOQ public floor is 200+ pieces across all three constructions. [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) quality management applies across the production run. All paper is [FSC](https://fsc.org/en) chain-of-custody certified.
+Huamei's MOQ public floor is 300+ pieces across all three constructions. [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html) quality management applies across the production run. All paper is [FSC](https://fsc.org/en) chain-of-custody certified.
 
 Sample lead time is 7–10 days; production runs 15–20 days from sample approval.
 
@@ -111,5 +111,5 @@ Sample lead time is 7–10 days; production runs 15–20 days from sample approv
 
 - [FSC — Forest Stewardship Council](https://fsc.org/en)
 - [ISO 9001:2015](https://www.iso.org/iso-9001-quality-management.html)
-- Huamei first-party data: ninety-nine structures; greyboard 1.5–3.0 mm; paper 120–400 gsm; MOQ 200+ pieces; sample 7–10 days; production 15–20 days (confirmed 2026-05-04)
+- Huamei first-party data: ninety-nine structures; greyboard 1.5–3.0 mm; paper 120–400 gsm; sample 7–10 days; production 15–20 days (confirmed 2026-05-04)
 - Huamei four-factory footprint: Henan, Zhejiang, Sichuan, Guizhou; founded 1992

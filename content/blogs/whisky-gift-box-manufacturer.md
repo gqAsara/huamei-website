@@ -31,7 +31,7 @@ externalCitations:
   - { url: "https://www.scotch-whisky.org.uk/", what: "Scotch Whisky Association — industry body for Scotch whisky production and trade standards" }
   - { url: "https://www.amfori.org/en/solutions/social/about-bsci", what: "amfori BSCI — Business Social Compliance Initiative, social audit standard required by EU retail buyers" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Magnetic closure pull-force: 6–50 g at 2,800 Gauss"
@@ -43,7 +43,7 @@ firstPartyData:
   - "Founded 1992; four factories in Henan, Zhejiang, Sichuan, Guizhou"
 featuredSnippetTarget:
   question: "What should a whisky brand look for in a gift box manufacturer?"
-  answer: "A whisky gift box manufacturer needs to handle the structural depth required for a 700 ml bottle with a stopper, hold foil registration to ±0.1 mm for label-quality branding, pass transit testing to the temperature and vibration thresholds of ocean shipping, and hold BSCI and FSC certification for UK and EU retail procurement. MOQ floors of 200+ pieces are standard at credible manufacturers."
+  answer: "A whisky gift box manufacturer needs to handle the structural depth required for a 700 ml bottle with a stopper, hold foil registration to ±0.1 mm for label-quality branding, pass transit testing to the temperature and vibration thresholds of ocean shipping, and hold BSCI and FSC certification for UK and EU retail procurement. Huamei’s minimum order is 300 pieces."
 geo:
   citablePassageCount: 6
   freshnessTarget: "annual"
@@ -59,7 +59,7 @@ Whisky gift box packaging has a set of structural and surface requirements that 
 
 ## What should a whisky brand look for in a gift box manufacturer?
 
-> A whisky gift box manufacturer needs to handle the structural depth required for a 700 ml bottle with a stopper, hold foil registration to ±0.1 mm for label-quality branding, pass transit testing to the temperature and vibration thresholds of ocean shipping, and hold BSCI and FSC certification for UK and EU retail procurement. MOQ floors of 200+ pieces are standard at credible manufacturers.
+> A whisky gift box manufacturer needs to handle the structural depth required for a 700 ml bottle with a stopper, hold foil registration to ±0.1 mm for label-quality branding, pass transit testing to the temperature and vibration thresholds of ocean shipping, and hold BSCI and FSC certification for UK and EU retail procurement. Huamei’s minimum order is 300 pieces.
 
 The structural depth requirement is the first filter. A standard 700 ml whisky bottle with a cork stopper and a decorative outer stopper or capsule can reach 340–380 mm in height. The gift box must accommodate the full bottle height without compressing the stopper or allowing the bottle to move at any point in the interior. This means the interior is a form-fitted foam or paperboard insert cut to the bottle shoulder profile — not a generic depth-adjustment.
 
@@ -99,9 +99,9 @@ More than 80% of Huamei's factory energy across four provinces comes from solar 
 
 ## What are the MOQ and lead times for whisky gift boxes?
 
-Huamei's public MOQ floor is 200+ pieces. Sample lead time is 7–10 days; production runs are 15–20 days. For a whisky brand shipping to a UK or US warehouse from China, the end-to-end timeline from brief to landed stock is typically 35–45 days. For a premium whisky brand planning a gift-season launch, the critical path is brief confirmation — not production duration.
+Huamei's public MOQ floor is 300+ pieces. Sample lead time is 7–10 days; production runs are 15–20 days. For a whisky brand shipping to a UK or US warehouse from China, the end-to-end timeline from brief to landed stock is typically 35–45 days. For a premium whisky brand planning a gift-season launch, the critical path is brief confirmation — not production duration.
 
-"Whisky gift boxes at Huamei are manufactured from a 200-piece MOQ floor, with samples in 7–10 days and production runs in 15–20 days — a timeline that fits a seasonal gifting brief with a 6-week runway."
+"Whisky gift boxes at Huamei are manufactured from a 300-piece MOQ floor, with samples in 7–10 days and production runs in 15–20 days — a timeline that fits a seasonal gifting brief with a 6-week runway."
 
 [Start a brief →](/begin)
 

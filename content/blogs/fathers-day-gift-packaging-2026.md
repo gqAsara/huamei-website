@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://iccwbo.org/business-solutions/incoterms-rules/", what: "ICC Incoterms 2020 — international commercial terms governing risk and cost transfer on export shipments" }
   - { url: "https://fsc.org/en", what: "FSC — Forest Stewardship Council, chain-of-custody certification for paper and board" }
 firstPartyData:
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days"
   - "Production lead time: 15–20 days"
   - "Transit testing: high 50 °C / low -30 °C environmental, 24-hour vibration, drop, aging, empty-box compression"
@@ -101,4 +101,4 @@ For brands shipping finished gift boxes to US or European retailers, three expor
 
 "A grooming-kit rigid box at Huamei holds cavity clearance to 1.0–2.0 mm per side, confirmed against actual product units during sampling, so every item in the set is secure through courier handling."
 
-Contact at [/begin](/begin) to commission Father's Day 2027 samples. MOQ 200+ pieces; sample production runs 7–10 days; production follows in 15–20 days. For the seasonal calendar context, see [Mother's Day gift packaging](/blogs/mothers-day-packaging-2027).
+Contact at [/begin](/begin) to commission Father's Day 2027 samples. MOQ 300+ pieces; sample production runs 7–10 days; production follows in 15–20 days. For the seasonal calendar context, see [Mother's Day gift packaging](/blogs/mothers-day-packaging-2027).

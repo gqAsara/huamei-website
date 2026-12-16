@@ -32,7 +32,7 @@ externalCitations:
   - { url: "https://www.iso.org/standard/39985.html", what: "ISO 534:2011 — Paper and board: determination of thickness, density, and specific volume; the measurement standard underlying greyboard caliper specification in rigid box construction" }
 firstPartyData:
   - "Founded 1992, four factories: Henan, Zhejiang, Sichuan, Guizhou"
-  - "MOQ public floor: 200+ pieces"
+  - "Huamei minimum order: 300 pieces"
   - "Sample lead time: 7–10 days; production lead time: 15–20 days"
   - "Greyboard cored rigid boxes with paper wrapping, hand-assembled at Huamei factories"
   - "Heidelberg and KBA offset presses on-site; board cutting and assembly in-house"
@@ -104,4 +104,4 @@ The [emboss registration](/craft/emboss) on the lid panel — if present — doe
 
 - TAPPI — Technical Association of the Pulp and Paper Industry; T411 caliper test for paperboard, https://www.tappi.org/
 - ISO 534:2011 — Paper and board: determination of thickness, density, and specific volume, https://www.iso.org/standard/39985.html
-- Huamei production facts: hand assembly, Heidelberg and KBA presses, greyboard-and-paper rigid box construction, MOQ 200+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
+- Huamei production facts: hand assembly, Heidelberg and KBA presses, greyboard-and-paper rigid box construction, MOQ 300+, sample 7–10 days, production 15–20 days, founded 1992, four factories (Henan, Zhejiang, Sichuan, Guizhou)
