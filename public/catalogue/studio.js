@@ -73,7 +73,6 @@ function formatTiles(){return grid(Object.entries(formats).map(([id,f])=>tile(f.
 const archivalSlides=['un-zPYro5uenhs','f52176619571','px-5477577','burst-gift-wrapped-with-bow'];
 const ar='<span aria-hidden="true">↗</span>';
 const head=(label,heading,tail='')=>'<div class="section-head"><div><span class="kicker tint">'+label+'</span><h2>'+heading+'</h2></div>'+tail+'</div>';
-const photograph=(file,alt,extra='')=>'<img src="'+imageUrl(own(file))+'" alt="'+h(alt)+'" decoding="async" '+extra+'>';
 const invitation=(title,body)=>'<div class="invitation"><div><h2>'+title+'</h2><p>'+body+'</p></div><a class="btn primary" href="#quote">Request a quote '+ar+'</a></div>';
 function heroFigure(){
  const r=byId.get(archivalSlides[slideIndex]), href=refUrl(r);
@@ -86,8 +85,40 @@ function fitHomePhotos(container){
   photo.style.transform='none';
  }
 }
+function openFilm(event){
+ if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||!window.HTMLDialogElement)return;
+ event.preventDefault();
+ const dialog=document.createElement('dialog');
+ dialog.className='film-view';
+ dialog.setAttribute('aria-label','Huamei company film');
+ dialog.innerHTML=`<div class="film-bar">
+   <span>Huamei · Company film</span>
+   <button type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+  </div>
+  <video controls playsinline preload="none" poster="/video/huamei-film-cover.jpg" aria-label="Huamei company film">
+   <track kind="captions" srclang="en" label="English" src="/video/huamei-film-en.vtt">
+   <track kind="subtitles" srclang="zh" label="中文" src="/video/huamei-film-zh.vtt">
+  </video>`;
+ const video=dialog.querySelector('video');
+ video.src=event.currentTarget.href;
+ dialog.querySelector('button').onclick=()=>dialog.close();
+ dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+ dialog.onclose=()=>{
+  video.pause();
+  video.removeAttribute('src');
+  video.load();
+  dialog.remove();
+ };
+ main.append(dialog);
+ dialog.showModal();
+ video.play().catch(()=>{/* Native controls remain available if playback needs a second tap. */});
+}
 function homeGallery(){
  const featured=document.querySelector('#feature');if(!featured)return;
+ for(const film of main.querySelectorAll('.film-link, .film-cover')){
+  film.setAttribute('aria-haspopup','dialog');
+  film.onclick=openFilm;
+ }
  fitHomePhotos(main);
  featured.onclick=e=>{const b=e.target.closest('button[data-step]');if(!b)return;slideIndex=(slideIndex+Number(b.dataset.step)+archivalSlides.length)%archivalSlides.length;featured.innerHTML=heroFigure();fitHomePhotos(featured);featured.querySelector('[data-step="'+b.dataset.step+'"]').focus({preventScroll:true})};
 }
@@ -124,9 +155,17 @@ function fieldStrip(){
  return `<section class="field-strip"><div class="wrap block">${head('Packaging in use','Beyond the sample room.','<a class="under" href="#field-notes">Read the field notes →</a>')}<div class="field-diptych">${lead}${scene('px-7289727','Ready for dispatch')}</div></div></section>`;
 }
 function home(){
- return `<div class="wrap"><section class="hero"><div class="hero-copy"><div class="kicker"><i></i> Paper packaging manufacturer <span>/</span> Est. 1992</div><h1>Custom paper<br><em>packaging.</em></h1><p>Custom boxes, paper bags and inserts for retail shelves, gift sets and online orders. Start with your product or a reference you like.</p><div class="actions"><a class="btn primary" href="#quote">Request a quote ${ar}</a><a class="under" href="#packaging">Explore packaging →</a></div></div><figure class="hero-feature" id="feature">${heroFigure()}</figure></section></div>
+ return `<div class="wrap"><section class="hero"><div class="hero-copy"><div class="kicker"><i></i> Paper packaging manufacturer <span>/</span> Est. 1992</div><h1>Custom paper<br><em>packaging.</em></h1><p>Custom boxes, paper bags and inserts for retail shelves, gift sets and online orders. Start with your product or a reference you like.</p><div class="actions"><a class="btn primary" href="#quote">Request a quote ${ar}</a><a class="under" href="#packaging">Explore packaging →</a>
+  <a class="film-link" href="/video/huamei-film-en.mp4" aria-label="Watch the Huamei film, 1 minute 36 seconds"><span class="film-play" aria-hidden="true"></span>Watch the film <time datetime="PT1M36S">01:36</time></a>
+ </div></div><figure class="hero-feature" id="feature">${heroFigure()}</figure></section></div>
  <section class="wrap block">${head("Packaging formats","Choose your packaging.",'<a class="under" href="#packaging">Compare structures →</a>')}<div class="pack-tiles">${formatCards()}</div></section>
- <section class="wrap block"><div class="visit-feature">${photograph("factory-visit","Visitors and Huamei staff at the company reception","loading=lazy")}<div><span class="kicker tint">At Huamei</span><h2>Meet the people behind your pack.</h2><p>From the sample room to the press floor, see where Huamei develops and produces paper packaging.</p><a class="under" href="#factory">Visit the factory →</a></div></div></section>
+ <section class="wrap block"><div class="visit-feature">
+   <a class="film-cover" href="/video/huamei-film-en.mp4" aria-label="Watch the Huamei film, 1 minute 36 seconds">
+    <img src="/video/huamei-film-cover.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="">
+    <span class="film-caption"><span class="film-play" aria-hidden="true"></span>Watch the film <time datetime="PT1M36S">01:36</time></span>
+   </a>
+   <div><span class="kicker tint">At Huamei</span><h2>Meet the people behind your pack.</h2><p>From the sample room to the press floor, see where Huamei develops and produces paper packaging.</p><a class="under" href="#factory">Visit the factory →</a></div>
+  </div></section>
  <section class="ref-section"><div class="wrap block">${head("International reference projects","Inside the box.",'<p>See how a structure opens, what holds the product in place and which details to specify for your own version.</p>')}<div class="projects">${['si-172','f52175590407','w3584033','px-10825661','px-11444898','w13676860'].map(archivalReference).join("")}</div><div class="section-end"><a class="under" href="#cases">Browse all ${boxRows(records).length} references →</a></div></div></section>
  <section class="wrap block">${head("Industries","Start with your market.")}<div class="market-tiles">${marketCards()}</div>${useLinks()}</section>
  ${fieldStrip()}
@@ -298,6 +337,7 @@ const detailStyles=document.querySelector('link[rel="stylesheet"][href$="studio.
  ||[...document.querySelectorAll('style')].find(style=>style.textContent.trimStart().startsWith(':root{--wine:'));
 
 function render(){
+ main.querySelector('.film-view[open]')?.close();
  const [route,p]=getRoute();if(route==='content'){main.focus();return}closeMenu();
  const [base,id]=route.split('/');let output,rfq='#quote',r=null;
  if(base==='industry'&&Object.hasOwn(industries,id)){output=industryPage(id);rfq=encode('quote',{industry:id})}
@@ -343,6 +383,7 @@ function render(){
  window.scrollTo(0,0);if(lastRoute)main.focus({preventScroll:true});lastRoute=location.hash||'#home';
  if(isHome&&p.get('view')==='uses')main.querySelector('.use-links')?.scrollIntoView();
  if(isHome&&p.get('view')==='formats')main.querySelector('.pack-tiles')?.closest('section')?.scrollIntoView();
+ if(isHome&&p.get('view')==='film')main.querySelector('.visit-feature')?.scrollIntoView({block:'center'});
  if(isHome&&p.get('view')==='field')main.querySelector('.field-strip')?.scrollIntoView();
  if(base==='ordering'&&p.get('view')==='faq')$('#faq')?.scrollIntoView();
 }
