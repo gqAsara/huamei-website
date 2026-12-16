@@ -53,6 +53,7 @@ const nextConfig: NextConfig = {
     // routes if needed.
     const csp = [
       "default-src 'self' https:",
+      "media-src 'self' blob: https:",
       "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://*.sanity.io https://va.vercel-scripts.com https://*.tawk.to https://cdn.jsdelivr.net",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://*.tawk.to https://cdn.jsdelivr.net",
       "img-src 'self' data: blob: https://cdn.sanity.io https://www.googletagmanager.com https://www.google-analytics.com https:",
