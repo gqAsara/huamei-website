@@ -85,40 +85,120 @@ function fitHomePhotos(container){
   photo.style.transform='none';
  }
 }
-function openFilm(event){
- if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||!window.HTMLDialogElement)return;
- event.preventDefault();
- const dialog=document.createElement('dialog');
- dialog.className='film-view';
- dialog.setAttribute('aria-label','Huamei company film');
- dialog.innerHTML=`<div class="film-bar">
-   <span>Huamei · Company film</span>
-   <button type="button" autofocus>Close <span aria-hidden="true">×</span></button>
-  </div>
-  <video controls playsinline preload="none" poster="/video/huamei-film-cover.jpg" aria-label="Huamei company film">
-   <track kind="captions" srclang="en" label="English" src="/video/huamei-film-en.vtt">
-   <track kind="subtitles" srclang="zh" label="中文" src="/video/huamei-film-zh.vtt">
-  </video>`;
- const video=dialog.querySelector('video');
- video.src=event.currentTarget.href;
- dialog.querySelector('button').onclick=()=>dialog.close();
- dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
- dialog.onclose=()=>{
+let disposeFilm;
+function setupFilm(){
+ const video=main.querySelector('#film');
+ const link=main.querySelector('.film-link');
+ const playlist='/video/huamei-v5/film.m3u8';
+ const fallback='/video/huamei-film-en.mp4';
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const automatic=!reduced&&!navigator.connection?.saveData;
+ let player,preload,visibility,projects;
+ let visible=false,active=false,ready=false,resume=automatic,disposed=false;
+ video.muted=true;
+
+ function play(){
+  if(active&&ready&&resume){
+   video.play().catch(()=>{/* The native play button is available if autoplay is blocked. */});
+  }
+ }
+ function sync(){
+  active=visible&&!document.hidden;
+  if(active)play();
+  else video.pause();
+ }
+ function useMp4(){
+  if(disposed)return;
+  const position=video.currentTime;
+  player?.destroy();
+  player=null;
+  video.onerror=null;
+  video.src=fallback;
+  if(position)video.currentTime=position;
+  ready=true;
+  play();
+ }
+ async function prepare(){
+  preload.disconnect();
+  // Prefer bounded byte ranges on MSE browsers. Safari can stream natively.
+  if((!window.MediaSource||window.ManagedMediaSource)&&video.canPlayType('application/vnd.apple.mpegurl')){
+   video.onerror=useMp4;
+   video.src=playlist;
+   video.preload='auto';
+  }else{
+   try{
+    await import('/vendor/hls-1.6.16/hls.light.min.js');
+    if(disposed)return;
+    const Hls=window.Hls;
+    if(!Hls.isSupported())return useMp4();
+    player=new Hls({maxBufferLength:9,maxMaxBufferLength:12,backBufferLength:12});
+    player.on(Hls.Events.ERROR,(_,error)=>{if(error.fatal)useMp4()});
+    player.loadSource(playlist);
+    player.attachMedia(video);
+   }catch{
+    return useMp4();
+   }
+  }
+  ready=true;
+  play();
+ }
+
+ link.onclick=event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  video.scrollIntoView({block:'center',behavior:reduced?'instant':'smooth'});
+  video.focus({preventScroll:true});
+  resume=true;
+  play();
+ };
+ // Only resume after a visibility pause. Respect pauses made by the visitor.
+ video.onpause=()=>{if(active)resume=false};
+ video.onplay=()=>{resume=true};
+ video.onvolumechange=()=>{video.loop=video.muted};
+ if('IntersectionObserver' in window){
+  // The browser's lazy-loading window otherwise fetches all six projects
+  // ahead of the first video segment on a slow connection.
+  projects=new IntersectionObserver(entries=>{
+   for(const {isIntersecting,target} of entries){
+    if(!isIntersecting)continue;
+    target.src=target.dataset.src;
+    projects.unobserve(target);
+   }
+  },{rootMargin:'72px 0px'});
+  main.querySelectorAll('.ref-section img[data-src]').forEach(img=>projects.observe(img));
+  visibility=new IntersectionObserver(([entry])=>{
+   visible=entry.intersectionRatio>=0.35||entry.intersectionRect.height>=innerHeight*0.6;
+   sync();
+  },{threshold:[0,0.15,0.35,0.6]});
+  visibility.observe(video);
+  if(automatic){
+   preload=new IntersectionObserver(([entry])=>{
+    if(entry.isIntersecting)prepare();
+   },{rootMargin:'600px 0px'});
+   preload.observe(video);
+  }else useMp4();
+ }else{
+  visible=true;
+  resume=false;
+  useMp4();
+  sync();
+ }
+ document.addEventListener('visibilitychange',sync);
+ disposeFilm=()=>{
+  disposed=true;
+  projects?.disconnect();
+  preload?.disconnect();
+  visibility?.disconnect();
+  document.removeEventListener('visibilitychange',sync);
   video.pause();
+  player?.destroy();
   video.removeAttribute('src');
   video.load();
-  dialog.remove();
  };
- main.append(dialog);
- dialog.showModal();
- video.play().catch(()=>{/* Native controls remain available if playback needs a second tap. */});
 }
 function homeGallery(){
  const featured=document.querySelector('#feature');if(!featured)return;
- for(const film of main.querySelectorAll('.film-link, .film-cover')){
-  film.setAttribute('aria-haspopup','dialog');
-  film.onclick=openFilm;
- }
+ setupFilm();
  fitHomePhotos(main);
  featured.onclick=e=>{const b=e.target.closest('button[data-step]');if(!b)return;slideIndex=(slideIndex+Number(b.dataset.step)+archivalSlides.length)%archivalSlides.length;featured.innerHTML=heroFigure();fitHomePhotos(featured);featured.querySelector('[data-step="'+b.dataset.step+'"]').focus({preventScroll:true})};
 }
@@ -146,7 +226,8 @@ const referenceCaptions={
 function archivalReference(id){
  const [title,caption,credit]=referenceCaptions[id];
  const r=byId.get(id), meta=industries[r.sectors[0]].name+(r.formats[0]?' · '+formats[r.formats[0]].name:'');
- return `<a class="project-card" href="${h(refUrl(r))}"><div class="card-img">${img(r.photo,r.title)}</div><div class="card-body"><span class="card-meta">${h(meta)}</span><h3>${h(title)}<span aria-hidden="true">↗</span></h3><p>${h(caption)}</p><small>Photo · ${h(credit||r.author)}</small></div></a>`;
+ const photo='IntersectionObserver' in window?'<img data-src="'+h(imageUrl(r.photo))+'" alt="'+h(r.title)+'" decoding="async">':img(r.photo,r.title);
+ return `<a class="project-card" href="${h(refUrl(r))}"><div class="card-img">${photo}</div><div class="card-body"><span class="card-meta">${h(meta)}</span><h3>${h(title)}<span aria-hidden="true">↗</span></h3><p>${h(caption)}</p><small>Photo · ${h(credit||r.author)}</small></div></a>`;
 }
 function useLinks(){return '<div class="use-links"><b>Shop by use</b>'+[['Retail display',{format:'carton'}],['Gifting',{q:'gift'}],['E-commerce delivery',{format:'mailer'}],['Product launches',{q:'sample'}]].map(([name,filters])=>`<a href="${h(encode('cases',{type:'boxes',...filters}))}">${name} <span>→</span></a>`).join('')+'</div>'}
 function fieldStrip(){
@@ -156,14 +237,15 @@ function fieldStrip(){
 }
 function home(){
  return `<div class="wrap"><section class="hero"><div class="hero-copy"><div class="kicker"><i></i> Paper packaging manufacturer <span>/</span> Est. 1992</div><h1>Custom paper<br><em>packaging.</em></h1><p>Custom boxes, paper bags and inserts for retail shelves, gift sets and online orders. Start with your product or a reference you like.</p><div class="actions"><a class="btn primary" href="#quote">Request a quote ${ar}</a><a class="under" href="#packaging">Explore packaging →</a>
-  <a class="film-link" href="/video/huamei-film-en.mp4" aria-label="Watch the Huamei film, 1 minute 36 seconds"><span class="film-play" aria-hidden="true"></span>Watch the film <time datetime="PT1M36S">01:36</time></a>
+  <a class="film-link" href="#film" aria-label="Watch the Huamei film, 1 minute 36 seconds"><span class="film-play" aria-hidden="true"></span>Watch the film <time datetime="PT1M36S">01:36</time></a>
  </div></div><figure class="hero-feature" id="feature">${heroFigure()}</figure></section></div>
  <section class="wrap block">${head("Packaging formats","Choose your packaging.",'<a class="under" href="#packaging">Compare structures →</a>')}<div class="pack-tiles">${formatCards()}</div></section>
  <section class="wrap block"><div class="visit-feature">
-   <a class="film-cover" href="/video/huamei-film-en.mp4" aria-label="Watch the Huamei film, 1 minute 36 seconds">
-    <img src="/video/huamei-film-cover.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="">
-    <span class="film-caption"><span class="film-play" aria-hidden="true"></span>Watch the film <time datetime="PT1M36S">01:36</time></span>
-   </a>
+   <video id="film" controls muted playsinline loop preload="none" width="1920" height="1080" poster="/video/huamei-film-cover.jpg" aria-label="Huamei company film">
+    <track kind="captions" srclang="en" label="English" src="/video/huamei-film-en.vtt">
+    <track kind="subtitles" srclang="zh" label="中文" src="/video/huamei-film-zh.vtt">
+    <a href="/video/huamei-film-en.mp4">Watch the Huamei film</a>
+   </video>
    <div><span class="kicker tint">At Huamei</span><h2>Meet the people behind your pack.</h2><p>From the sample room to the press floor, see where Huamei develops and produces paper packaging.</p><a class="under" href="#factory">Visit the factory →</a></div>
   </div></section>
  <section class="ref-section"><div class="wrap block">${head("International reference projects","Inside the box.",'<p>See how a structure opens, what holds the product in place and which details to specify for your own version.</p>')}<div class="projects">${['si-172','f52175590407','w3584033','px-10825661','px-11444898','w13676860'].map(archivalReference).join("")}</div><div class="section-end"><a class="under" href="#cases">Browse all ${boxRows(records).length} references →</a></div></div></section>
@@ -337,7 +419,6 @@ const detailStyles=document.querySelector('link[rel="stylesheet"][href$="studio.
  ||[...document.querySelectorAll('style')].find(style=>style.textContent.trimStart().startsWith(':root{--wine:'));
 
 function render(){
- main.querySelector('.film-view[open]')?.close();
  const [route,p]=getRoute();if(route==='content'){main.focus();return}closeMenu();
  const [base,id]=route.split('/');let output,rfq='#quote',r=null;
  if(base==='industry'&&Object.hasOwn(industries,id)){output=industryPage(id);rfq=encode('quote',{industry:id})}
@@ -354,6 +435,8 @@ function render(){
  else if(base==='saved')output=receipt();
  else if(['privacy','factory','contact','credits','finishes','field-notes','ordering'].includes(base))output=staticPage(base,p);
  else output=home();
+ disposeFilm?.();
+ disposeFilm=undefined;
  main.innerHTML=output;
  const isHome=Boolean(main.querySelector('#feature'));
  if(detailStyles)detailStyles.media=isHome?'not all':'all';
@@ -383,12 +466,12 @@ function render(){
  window.scrollTo(0,0);if(lastRoute)main.focus({preventScroll:true});lastRoute=location.hash||'#home';
  if(isHome&&p.get('view')==='uses')main.querySelector('.use-links')?.scrollIntoView();
  if(isHome&&p.get('view')==='formats')main.querySelector('.pack-tiles')?.closest('section')?.scrollIntoView();
- if(isHome&&p.get('view')==='film')main.querySelector('.visit-feature')?.scrollIntoView({block:'center'});
+ if(isHome&&(base==='film'||p.get('view')==='film'))main.querySelector('#film').scrollIntoView({block:'center'});
  if(isHome&&p.get('view')==='field')main.querySelector('.field-strip')?.scrollIntoView();
  if(base==='ordering'&&p.get('view')==='faq')$('#faq')?.scrollIntoView();
 }
 menu.onclick=()=>{if(!mobile.hidden){closeMenu();return}mobile.hidden=false;menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label','Close navigation')};
-document.addEventListener('click',e=>{document.querySelectorAll('.nav-group[open]').forEach(g=>{if(!g.contains(e.target)||e.target.closest('a'))g.open=false});const a=e.target.closest('a[href^="#"]');if(a?.hash===location.hash){closeMenu();window.scrollTo(0,0)}});
+document.addEventListener('click',e=>{document.querySelectorAll('.nav-group[open]').forEach(g=>{if(!g.contains(e.target)||e.target.closest('a'))g.open=false});const a=e.target.closest('a[href^="#"]');if(!e.defaultPrevented&&a?.hash===location.hash){closeMenu();window.scrollTo(0,0)}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!mobile.hidden){closeMenu();menu.focus()}else{const opened=document.querySelector('.nav-group[open]');if(opened){opened.open=false;opened.querySelector('summary').focus()}}}});
 window.matchMedia('(min-width:761px)').addEventListener('change',e=>{if(e.matches)closeMenu()});
 $('.skip').onclick=e=>{e.preventDefault();main.focus()};window.addEventListener('hashchange',render);render();
