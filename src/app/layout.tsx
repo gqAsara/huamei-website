@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { fontDisplay, fontBody, fontLabel, fontCN } from "./fonts";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { organizationGraph } from "@/lib/schema/organization";
 import "./globals.css";
@@ -37,10 +36,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html
-      lang="en"
-      className={`${fontDisplay.variable} ${fontBody.variable} ${fontLabel.variable} ${fontCN.variable}`}
-    >
+    <html lang="en">
       <body>
         <JsonLd data={organizationGraph} />
         {children}

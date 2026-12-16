@@ -76,6 +76,13 @@ export function buildConfig({ basePath = "/studio" }: { basePath?: string } = {}
                     .initialValueTemplates([])
                     .defaultOrdering([{ field: "date", direction: "desc" }])
                 ),
+              S.listItem()
+                .title("Company updates · 公司动态")
+                .child(
+                  S.documentTypeList("companyUpdate")
+                    .title("Company updates · 公司动态")
+                    .defaultOrdering([{ field: "date", direction: "desc" }])
+                ),
               // GEO monitoring — buyer prompts tracked across AI engines.
               S.listItem()
                 .title("🤖 GEO prompts")

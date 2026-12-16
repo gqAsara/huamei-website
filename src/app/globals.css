@@ -112,7 +112,7 @@
 
 /* ============================================================
    TAILWIND v4 @theme — exposes tokens as utilities
-   Font *-family vars are populated by next/font in app/layout.tsx
+   System fonts keep all public and local layouts self-contained.
    ============================================================ */
 @theme inline {
   /* Colors → bg-*, text-*, border-* utilities */
@@ -137,11 +137,10 @@
   --color-sand:         var(--sand);
   --color-ink-blue:     var(--ink-blue);
 
-  /* Fonts (set via next/font in app/layout.tsx) */
-  --font-display: var(--font-display-family), 'Cormorant Garamond', Georgia, serif;
-  --font-body:    var(--font-body-family), Montserrat, Arial, sans-serif;
-  --font-label:   var(--font-label-family), Montserrat, Arial, sans-serif;
-  --font-cn:      var(--font-cn-family), 'Songti SC', serif;
+  --font-display: Georgia, "Times New Roman", "Songti SC", SimSun, serif;
+  --font-body: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --font-label: var(--font-body);
+  --font-cn: "Songti SC", SimSun, "Noto Serif CJK SC", serif;
 
   /* Type scale → text-* utilities */
   --text-hero:     var(--fs-hero);

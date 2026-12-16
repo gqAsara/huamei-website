@@ -1,3 +1,4 @@
+import { quoteTerms } from "@/lib/quote-terms";
 import Link from "next/link";
 import "./begin.css";
 import { AttachmentInput, BeginForm, SubmitButton } from "./BeginForm";
@@ -5,7 +6,7 @@ import { AttachmentInput, BeginForm, SubmitButton } from "./BeginForm";
 export const metadata = {
   title: "Begin a project",
   description:
-    "A short, considered intake form. Our team will reply asap. 300 piece minimum, 2–4 weeks lead time on demand.",
+    "Send your packaging brief, quantities and artwork to Huamei for a project quotation.",
   alternates: { canonical: "/begin" },
 };
 
@@ -15,11 +16,11 @@ export default function BeginPage() {
       {/* Masthead */}
       <section className="bg-mast">
         <div>
-          <div className="rn">i. &middot; Project intake</div>
+          <div className="rn">Project inquiry</div>
           <h1>
-            Begin a <em>project.</em>
+            Share your <em>brief.</em>
           </h1>
-          <div className="cn">開 始 一 件</div>
+          <p>Only your name, email and project description are required.</p>
         </div>
       </section>
 
@@ -35,23 +36,8 @@ export default function BeginPage() {
             tabIndex={-1}
             autoComplete="off"
             aria-hidden="true"
-            style={{
-              position: "absolute",
-              left: "-9999px",
-              width: 1,
-              height: 1,
-              opacity: 0,
-            }}
+            className="bg-trap"
           />
-
-          {/* Progress rail */}
-          <div className="bg-steps">
-            <div className="step on"><span className="n">i.</span><span className="t">You</span></div>
-            <div className="step on"><span className="n">ii.</span><span className="t">Project</span></div>
-            <div className="step on"><span className="n">iii.</span><span className="t">Specification</span></div>
-            <div className="step on"><span className="n">iv.</span><span className="t">Attachments</span></div>
-            <div className="step on"><span className="n">v.</span><span className="t">Submit</span></div>
-          </div>
 
           {/* I. Who */}
           <fieldset
@@ -60,32 +46,32 @@ export default function BeginPage() {
           >
             <div className="head">
               <div className="rn">i.</div>
-              <h3>Who is <em>writing.</em></h3>
+              <h3>Contact details</h3>
               <p>How to address the reply, and where to send it.</p>
             </div>
             <div>
               <div className="bg-row">
                 <div className="bg-field">
-                  <label htmlFor="f-name">Your name</label>
-                  <input id="f-name" name="name" type="text" placeholder="Ex. Mei Zhang" required />
+                  <label htmlFor="f-name">Your name *</label>
+                  <input id="f-name" name="name" type="text" placeholder="Your name" required />
                 </div>
                 <div className="bg-field">
                   <label htmlFor="f-role">Role <span className="opt">· optional</span></label>
-                  <input id="f-role" name="role" type="text" placeholder="Ex. Founder · Creative director" />
+                  <input id="f-role" name="role" type="text" placeholder="e.g. Packaging buyer" />
                 </div>
               </div>
               <div className="bg-row">
                 <div className="bg-field">
-                  <label htmlFor="f-email">Email</label>
-                  <input id="f-email" name="email" type="email" placeholder="mei@house.com" required />
+                  <label htmlFor="f-email">Email *</label>
+                  <input id="f-email" name="email" type="email" placeholder="you@company.com" required />
                 </div>
                 <div className="bg-field">
                   <label htmlFor="f-brand">Brand <span className="opt">· optional</span></label>
-                  <input id="f-brand" name="brand" type="text" placeholder="Ex. Souverain" />
+                  <input id="f-brand" name="brand" type="text" placeholder="Company or brand" />
                 </div>
               </div>
               <div className="bg-field">
-                <label htmlFor="f-site">Website <span className="opt">· optional — helps us read your voice</span></label>
+                <label htmlFor="f-site">Website <span className="opt">· optional</span></label>
                 <input id="f-site" name="website" type="url" placeholder="https://" />
               </div>
             </div>
@@ -95,12 +81,12 @@ export default function BeginPage() {
           <fieldset className="bg-group">
             <div className="head">
               <div className="rn">ii.</div>
-              <h3>What <em>kind</em> of work.</h3>
+              <h3>Industry</h3>
               <p>Pick the closest. A project rarely fits only one, but this tells us who on the floor to send your brief to first.</p>
             </div>
             <div className="bg-cards" role="radiogroup">
               <label className="bg-card">
-                <input type="radio" name="industry" value="cosmetic" defaultChecked />
+                <input type="radio" name="industry" value="cosmetic" />
                 <span className="f"><span className="rn">i.</span><span className="t"><em>Cosmetic</em></span><span className="d">Skincare · make-up</span></span>
               </label>
               <label className="bg-card">
@@ -126,38 +112,31 @@ export default function BeginPage() {
           <fieldset className="bg-group">
             <div className="head">
               <div className="rn">iii.</div>
-              <h3>The <em>brief.</em></h3>
+              <h3>Your product</h3>
               <p>A paragraph is enough. Tell us what it is, who it is for, and when it needs to ship.</p>
             </div>
             <div>
               <div className="bg-field">
-                <label htmlFor="f-brief">In plain words</label>
+                <label htmlFor="f-brief">What are you packing? *</label>
                 <textarea
                   id="f-brief"
                   name="brief"
                   placeholder="Ex. A rigid coffret for the launch of a new EDP, cream Gmund stock, champagne foil. Velvet insert for a 100ml flacon. Launch September."
                   required
                 />
-                <div className="hint">No decks required. Plain words are read most carefully.</div>
+                <div className="hint">Include product dimensions, delivery country and target date if known.</div>
               </div>
 
               <div className="bg-row">
                 <div className="bg-field">
-                  <label>Quantity</label>
-                  <div className="bg-chips">
-                    <label className="bg-chip"><input type="radio" name="qty" value="300-1k" defaultChecked /><span className="f"><span className="rn">i.</span>300 – 1k</span></label>
-                    <label className="bg-chip"><input type="radio" name="qty" value="1k-5k" /><span className="f"><span className="rn">ii.</span>1k – 5k</span></label>
-                    <label className="bg-chip"><input type="radio" name="qty" value="5k-25k" /><span className="f"><span className="rn">iii.</span>5k – 25k</span></label>
-                    <label className="bg-chip"><input type="radio" name="qty" value="25k-100k" /><span className="f"><span className="rn">iv.</span>25k – 100k</span></label>
-                    <label className="bg-chip"><input type="radio" name="qty" value="100k-500k" /><span className="f"><span className="rn">v.</span>100k – 500k</span></label>
-                    <label className="bg-chip"><input type="radio" name="qty" value="500k+" /><span className="f"><span className="rn">vi.</span>500k +</span></label>
-                  </div>
+                  <label htmlFor="f-qty">Estimated quantity</label>
+                  <input id="f-qty" name="qty" type="number" min={1} step={1} inputMode="numeric" placeholder="Units per design" />
                 </div>
                 <div className="bg-field">
                   <label>Need by</label>
                   <div className="bg-chips">
                     <label className="bg-chip"><input type="radio" name="ship" value="lt4" /><span className="f"><span className="rn">i.</span>Under 4 wks</span></label>
-                    <label className="bg-chip"><input type="radio" name="ship" value="4-8" defaultChecked /><span className="f"><span className="rn">ii.</span>4 – 8 wks</span></label>
+                    <label className="bg-chip"><input type="radio" name="ship" value="4-8" /><span className="f"><span className="rn">ii.</span>4 – 8 wks</span></label>
                     <label className="bg-chip"><input type="radio" name="ship" value="8+" /><span className="f"><span className="rn">iii.</span>8 wks +</span></label>
                     <label className="bg-chip"><input type="radio" name="ship" value="exploratory" /><span className="f"><span className="rn">iv.</span>Exploratory</span></label>
                   </div>
@@ -170,7 +149,7 @@ export default function BeginPage() {
           <fieldset className="bg-group">
             <div className="head">
               <div className="rn">iv.</div>
-              <h3>A first <em>spec.</em></h3>
+              <h3>Box and finish</h3>
               <p>Rough is fine. We will firm these up on a call — nothing here is binding.</p>
             </div>
             <div>
@@ -204,10 +183,10 @@ export default function BeginPage() {
           </fieldset>
 
           {/* V. Attachments */}
-          <fieldset className="bg-group" style={{ borderBottom: 0 }}>
+          <fieldset id="samples" className="bg-group" style={{ borderBottom: 0 }}>
             <div className="head">
               <div className="rn">v.</div>
-              <h3>Attach <em>anything.</em></h3>
+              <h3>Artwork and references</h3>
               <p>Design files, dielines, similar boxes for reference, ideas. Up to five files, 3 MiB total. For larger files, add a download link in the notes.</p>
             </div>
             <div>
@@ -239,7 +218,6 @@ export default function BeginPage() {
               </span>
             </label>
             <div className="actions">
-              <a className="save" href="#">Save &amp; finish later</a>
               <SubmitButton />
             </div>
           </div>
@@ -250,21 +228,19 @@ export default function BeginPage() {
           <div className="card">
             <h5>What to expect <span className="rn">i.</span></h5>
             <div className="t">
-              Our team will <em>reply</em> asap.
+              A project review by email.
             </div>
             <p>
-              Every brief is read carefully. We respond with an initial thought
-              and, usually, one or two sample requests.
+              Our team will check the details and clarify any open questions before quoting.
             </p>
           </div>
 
           <div className="card">
-            <h5>House minimums <span className="rn">ii.</span></h5>
+            <h5>Quotation details <span className="rn">ii.</span></h5>
             <dl>
-              <div className="r"><dt>Run</dt><dd><em>300</em> pieces</dd></div>
-              <div className="r"><dt>Lead time</dt><dd><em>2 — 4</em> wks on demand</dd></div>
-              <div className="r"><dt>Samples</dt><dd>Free on large quantities</dd></div>
-              <div className="r"><dt>Studio fee</dt><dd>None</dd></div>
+              {quoteTerms.map(({ label, value }) => (
+                <div key={label} className="r"><dt>{label}</dt><dd>{value}</dd></div>
+              ))}
             </dl>
           </div>
 
@@ -272,11 +248,11 @@ export default function BeginPage() {
             <h5>Or write <em>directly</em> <span className="rn">iii.</span></h5>
             <div className="direct">
               <a href="mailto:jackychan@huamei.io">jackychan@huamei.io</a>
-              <span className="sub">All projects &middot; reads every email</span>
+              <span className="sub">Project enquiries</span>
             </div>
             <div className="direct" style={{ marginTop: 6 }}>
               <a href="tel:+13108966923">+1 310 896 6923</a>
-              <span className="sub">24 / 7</span>
+              <span className="sub">Office</span>
             </div>
           </div>
         </aside>
@@ -290,27 +266,27 @@ export default function BeginPage() {
         <div className="steps">
           <div className="s">
             <span className="n">i.</span>
-            <span className="d">Day 1 — 2</span>
+            <span className="d">Brief</span>
             <span className="h"><em>Read</em> &amp; reply</span>
-            <p>Our team reads the brief and replies asap with an initial thought and any clarifying questions.</p>
+            <p>Confirm the product, dimensions, quantity and delivery destination.</p>
           </div>
           <div className="s">
             <span className="n">ii.</span>
-            <span className="d">Week 1</span>
-            <span className="h">A <em>call</em></span>
-            <p>Thirty minutes with the design lead. We agree structure, foil, and a rough price band.</p>
+            <span className="d">Review</span>
+            <span className="h">Agree on a spec</span>
+            <p>Check structure, finishing options and pricing.</p>
           </div>
           <div className="s">
             <span className="n">iii.</span>
-            <span className="d">Week 2 — 3</span>
-            <span className="h"><em>Samples</em> posted</span>
-            <p>Dielines, foil swatches, and a mock-up sent by courier. First round is free of charge.</p>
+            <span className="d">Sampling</span>
+            <span className="h">Review a sample</span>
+            <p>Choose a plain or printed sample and confirm charges before dispatch.</p>
           </div>
           <div className="s">
             <span className="n">iv.</span>
-            <span className="d">Week 4 +</span>
-            <span className="h"><em>Floor</em> begins</span>
-            <p>On contract, your job is scheduled on the press floor. You receive a weekly note from production.</p>
+            <span className="d">Production</span>
+            <span className="h">Approve the run</span>
+            <p>Approve artwork and samples, then agree on production and shipping dates.</p>
           </div>
         </div>
       </section>

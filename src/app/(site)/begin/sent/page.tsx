@@ -1,10 +1,11 @@
+import { CatalogueLink } from "@/components/CatalogueLink";
 import Link from "next/link";
 import "./sent.css";
 
 export const metadata = {
   title: "Brief received",
   description:
-    "Your brief reached the Huamei studio. A founder-led reply lands within 48 hours, often sooner.",
+    "Your packaging brief has reached Huamei.",
   robots: { index: false, follow: false },
   alternates: { canonical: "/begin/sent" },
 };
@@ -26,15 +27,7 @@ export default function SentPage() {
         </div>
 
         <p className="lede">
-          We read every brief by hand, the day it lands. A founder-led reply
-          arrives within <em>forty-eight hours</em>, often sooner.
-        </p>
-
-        <p className="prose">
-          If you sent dielines, references, or a budget band, our studio walks
-          them to the press floor before we write back — so the response you
-          receive is grounded in what your project actually needs, not a
-          template.
+          Our team will review your project and respond by email.
         </p>
 
         <p className="prose">
@@ -48,7 +41,7 @@ export default function SentPage() {
             <span className="k">Read.</span>
             <span className="v">
               We circulate your brief to the relevant atelier — rigid, magnetic,
-              folding — within hours.
+              folding.
             </span>
           </li>
           <li>
@@ -64,7 +57,7 @@ export default function SentPage() {
             <span className="k">Refine.</span>
             <span className="v">
               If we are a fit, we move to dielines, materials, and a first round
-              of corrections — free of charge.
+              of corrections.
             </span>
           </li>
         </ol>
@@ -76,9 +69,9 @@ export default function SentPage() {
         </div>
 
         <div className="sent-links">
-          <Link href="/volumes">Read recent volumes</Link>
+          <CatalogueLink href="/#work">See our work</CatalogueLink>
           <span className="sep">&middot;</span>
-          <Link href="/craft">Browse the catalogue</Link>
+          <CatalogueLink href="/#packaging">Browse the catalogue</CatalogueLink>
           <span className="sep">&middot;</span>
           <Link href="/">Return home</Link>
         </div>

@@ -261,3 +261,7 @@
   .st-cert { border-right: 0; }
   .st-cert:nth-last-child(2) { border-bottom: .5px solid var(--rule-soft); }
 }
+
+@media (max-width: 960px) {
+  .st-wrap .st-cta { margin-inline: calc(-1 * var(--edge)); padding-inline: var(--edge); }
+}

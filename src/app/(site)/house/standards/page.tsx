@@ -1,3 +1,4 @@
+import { CatalogueLink } from "@/components/CatalogueLink";
 import Link from "next/link";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { breadcrumbList } from "@/lib/schema/breadcrumbs";
@@ -504,12 +505,11 @@ export default function StandardsPage() {
           ships internationally.
         </h4>
         <p>
-          Founder-led reply within 48 hours. Samples in 7 – 10 days, production
-          in 15 – 20. MOQ 200+ pieces.
+          Include the test requirements, quantity per design and delivery destination in your brief.
         </p>
-        <Link href="/begin" className="st-cta-link">
-          Begin a project →
-        </Link>
+        <CatalogueLink href="/#quote?source=house" className="st-cta-link">
+          Request a quote →
+        </CatalogueLink>
       </section>
     </main>
   );

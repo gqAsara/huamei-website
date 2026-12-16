@@ -1,0 +1,61 @@
+/* Quote and confirmation pages. Keep controls large enough to avoid zoom on mobile. */
+.brief-split > * { min-width: 0; }
+.brief-split .side-brief { padding-top: clamp(0px, 3vw, 46px); }
+.brief-split .side-brief > p { max-width: 35ch; }
+.brief-split .side-brief .inquiry-email { margin-top: 24px; font-size: 14px; }
+.brief-split .side-brief .selection { border-top: 1px solid var(--line); padding-top: 24px; }
+.brief-split .selection img { height: auto; max-height: 125px; }
+.brief-split .selection > div, .inquiry-receipt dd { min-width: 0; overflow-wrap: anywhere; }
+.brief-split #inquiry .field-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#inquiry .inquiry-size { display: grid; grid-template-columns: minmax(0, 1fr) 92px; gap: 12px; }
+#inquiry .inquiry-specs { border-block: 1px solid var(--line); margin: 2px 0 16px; }
+#inquiry .inquiry-specs summary { cursor: pointer; color: var(--accent); font-weight: 550; padding: 13px 0; list-style: none; font-size: 14px; }
+#inquiry .inquiry-specs summary::-webkit-details-marker { display: none; }
+#inquiry .inquiry-specs summary::before { content: '+'; margin-right: 8px; }
+#inquiry .inquiry-specs[open] summary::before { content: '−'; }
+#inquiry .inquiry-specs summary:focus-visible { outline: 2px solid var(--accent); }
+.brief-split #inquiry :is(input, select, textarea) { font-size: 16px; min-width: 0; }
+.brief-split #inquiry input[type=hidden] { display: none; }
+#inquiry .inquiry-files { margin: 18px 0 14px; }
+#inquiry .file-picker {
+  position: relative;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  padding: 18px 12px;
+  text-align: center;
+  color: var(--accent);
+  border: 1px dashed #a0907f;
+  background: var(--sheet);
+}
+#inquiry .file-picker:hover { border-color: var(--accent); }
+#inquiry .file-picker:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+#inquiry .file-picker span::before { content: '+'; margin-right: 7px; }
+#inquiry .file-picker input { position: absolute; inset: 0; opacity: 0; height: 100%; cursor: pointer; }
+#inquiry .file-picker small, #attachment-list small { font-size: 13px; font-weight: 400; color: var(--muted); }
+#attachment-error:not(:empty), #form-error:not(:empty) { margin-top: 12px; font-size: 14px; color: var(--accent); }
+#attachment-list { padding: 0; margin: 0; }
+#attachment-list li { display: flex; align-items: center; gap: 10px; padding: 4px 0; font-size: 14px; border-bottom: 1px solid var(--line); }
+#attachment-list span { flex: 1; overflow-wrap: anywhere; }
+#inquiry .inquiry-files button { padding: 9px 2px; color: var(--accent); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+#inquiry .form-end { flex-wrap: wrap; }
+#inquiry .form-end small { max-width: 30ch; }
+#inquiry .btn.primary { background: #85332d; }
+#inquiry .btn.primary:hover { background: #67251f; }
+#inquiry .btn.primary:disabled { opacity: .7; }
+.inquiry-receipt .actions { margin-top: 28px; flex-wrap: wrap; }
+@media (min-width: 930px) and (min-height: 685px) {
+  .brief-split .side-brief { position: sticky; top: 90px; }
+}
+@media (max-width: 760px) {
+  .brief-split .side-brief { padding-top: 0; }
+  .brief-split .side-brief .inquiry-email { margin-top: 12px; }
+  .brief-split .side-brief > p { max-width: 50ch; }
+}
+@media (max-width: 530px) {
+  .brief-split #inquiry .field-pair { grid-template-columns: 1fr; gap: 0; }
+  #inquiry .inquiry-size { grid-template-columns: minmax(0, 1fr) 72px; gap: 8px; }
+  #inquiry .form-end .btn { width: 100%; }
+  #inquiry .form-end small { max-width: none; }
+  .inquiry-receipt .specset > div { grid-template-columns: 1fr; gap: 2px; }
+}

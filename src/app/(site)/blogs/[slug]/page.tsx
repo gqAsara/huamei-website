@@ -1,3 +1,5 @@
+import { CatalogueLink } from "@/components/CatalogueLink";
+import { quoteForPage } from "@/lib/catalogue-quote";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -52,6 +54,9 @@ export default async function BlogPostPage({
   const post = getBlogPost(slug);
   if (!post) notFound();
 
+  // Most source posts include a title and byline that the page already renders.
+  const body = post.html.replace(/^<h1>[^\n]+<\/h1>\s*/, "")
+    .replace(/^<p>By [^<]+<\/p>\s*/, (line) => line.includes(post.author.name) ? "" : line);
   const crumbs = breadcrumbList([
     { name: "Home", path: "/" },
     { name: "Blogs", path: "/blogs" },
@@ -82,6 +87,11 @@ export default async function BlogPostPage({
           </div>
         </header>
 
+        <aside className="mp-terms">
+          Any example quantities, costs and timelines in this guide are for planning.
+          Ask for a quotation for your structure, finish and delivery date.
+        </aside>
+
         {post.hero ? (
           <figure className="mp-hero">
             <div className="img">
@@ -99,8 +109,13 @@ export default async function BlogPostPage({
 
         <div
           className="mp-prose"
-          dangerouslySetInnerHTML={{ __html: post.html }}
+          dangerouslySetInnerHTML={{ __html: body }}
         />
+
+        <div className="mp-inquiry">
+          <a className="buyer-action" href={quoteForPage("/blogs/" + slug)}>Request a quote ↗</a>
+          <CatalogueLink href="/#work">Explore our work →</CatalogueLink>
+        </div>
 
         {post.externalCitations?.length ? (
           <aside className="mp-cites" aria-label="External citations">

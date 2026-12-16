@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import cataloguePaths from "@/lib/catalogue-paths.json";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { navCategories } from "@/lib/nav";
@@ -35,10 +36,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
 
   const staticPaths = [
+    ...cataloguePaths,
     "",
     "/craft",
     "/industry",
     "/blogs",
+    "/company-updates",
     "/house",
     "/house/philosophy",
     "/house/factory",

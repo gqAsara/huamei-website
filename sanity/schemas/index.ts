@@ -5,6 +5,7 @@ import { geoPrompt } from "./geoPrompt";
 import { geoCompetitor } from "./geoCompetitor";
 import { geoRun } from "./geoRun";
 import { packagingNewsEdition } from "./packagingNewsEdition";
+import { companyUpdate } from "./companyUpdate";
 
 export const schemaTypes = [
   caseStudySubmission,
@@ -14,4 +15,5 @@ export const schemaTypes = [
   geoCompetitor,
   geoRun,
   packagingNewsEdition,
+  companyUpdate,
 ];

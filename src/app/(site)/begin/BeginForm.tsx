@@ -10,6 +10,8 @@ import {
   type FormEvent,
   type ReactNode,
 } from "react";
+import { PreviewNotice, useFormReady } from "@/components/PreviewNotice";
+import { isLocalPreview } from "@/lib/local-preview";
 import { ATTACHMENT_ACCEPT, validateAttachments } from "@/lib/commission";
 
 const PendingContext = createContext(false);
@@ -23,6 +25,7 @@ declare global {
 }
 
 export function BeginForm({ children }: { children: ReactNode }) {
+  const [previewed, setPreviewed] = useState(false);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const inFlight = useRef(false);
@@ -47,6 +50,7 @@ export function BeginForm({ children }: { children: ReactNode }) {
   }
 
   function startFromField(event: ChangeEvent<HTMLFormElement>) {
+    setPreviewed(false);
     const field = event.target;
     if (!(field instanceof HTMLInputElement || field instanceof HTMLSelectElement || field instanceof HTMLTextAreaElement)) return;
     if (!field.name || field.name === "company_website" || field.type === "hidden") return;
@@ -57,6 +61,7 @@ export function BeginForm({ children }: { children: ReactNode }) {
     event.preventDefault();
     if (inFlight.current) return;
 
+    setPreviewed(false);
     const formData = new FormData(event.currentTarget);
     const files = formData.getAll("attachments").filter(
       (value): value is File => value instanceof File && (value.size > 0 || value.name.length > 0),
@@ -68,6 +73,10 @@ export function BeginForm({ children }: { children: ReactNode }) {
     }
 
     setError(null);
+    if (isLocalPreview(window.location.hostname)) {
+      setPreviewed(true);
+      return;
+    }
     inFlight.current = true;
     setPending(true);
     try {
@@ -105,11 +114,14 @@ export function BeginForm({ children }: { children: ReactNode }) {
         aria-busy={pending}
         onChange={startFromField}
         onDrop={(event) => {
+          setPreviewed(false);
           if (event.dataTransfer.files.length && event.target instanceof Element && event.target.closest(".bg-drop")) start();
         }}
         onSubmit={submit}
       >
+        <PreviewNotice />
         {children}
+        {previewed && <PreviewNotice checked />}
         {pending && <p role="status">Sending your project…</p>}
         {error && (
           <p
@@ -189,8 +201,9 @@ export function AttachmentInput() {
 
 export function SubmitButton() {
   const pending = useContext(PendingContext);
+  const ready = useFormReady();
   return (
-    <button className="hm-plate" type="submit" disabled={pending}>
+    <button className="hm-plate" type="submit" disabled={pending || (!ready && process.env.NODE_ENV === "development")}>
       <span className="roman">→</span> {pending ? "Sending…" : "Send project"}
     </button>
   );

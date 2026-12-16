@@ -278,8 +278,7 @@ export default function HouseAboutPage() {
           </h2>
           <p>
             For projects, samples, and trade enquiries, use the{" "}
-            <Link href="/begin">project intake form</Link>. Founder-led replies
-            arrive within 48 hours. The project email is{" "}
+            <Link href="/begin">project intake form</Link>. The project email is{" "}
             <a href="mailto:jackychan@huamei.io">jackychan@huamei.io</a>. For corporate, registration, and editorial
             correspondence, the{" "}
             <Link href="/imprint">imprint</Link> carries the registered office,

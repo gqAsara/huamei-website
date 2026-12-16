@@ -1,3 +1,7 @@
+import Image from "next/image";
+import { CatalogueLink } from "@/components/CatalogueLink";
+import { quoteForPage } from "@/lib/catalogue-quote";
+import { quoteTerms } from "@/lib/quote-terms";
 import Link from "next/link";
 import type { Topic } from "@/lib/topics";
 import "./topic.css";
@@ -12,68 +16,66 @@ function renderProse(line: string) {
   });
 }
 
-const sectorFilters: Record<string, string> = {
-  cosmetic: "beauty", wellness: "beauty", spirits: "drinks", seasonal: "lifestyle",
-};
-const formatFilters: Record<string, string> = {
-  rigid: "rigid", drawer: "drawer", folding: "carton", inserts: "inserts", shoppers: "bag",
+// Only use studies with visible evidence of the material, format or finish.
+const work: Record<string, [string, number, string]> = {
+  "hot-foil": ["nocturne", 3, "Metallic linework on a fragrance sleeve"],
+  deboss: ["navy", 3, "Recessed mark on a navy sleeve"],
+  offset: ["botanical", 3, "Botanical illustration on a serum carton"],
+  wraps: ["amber", 3, "Wrapped corner on a fragrance box"],
+  rigid: ["tide", 0, "Lift-off perfume box with a fitted insert"],
+  drawer: ["olive", 0, "Sliding jewellery trays with ribbon pulls"],
+  inserts: ["cell", 0, "Honeycomb insert for a pair of bottles"],
+  shoppers: ["ribbon", 0, "Kraft retail bags with ribbon handles"],
+  folding: ["botanical", 0, "Folded carton with printed inner panels"],
+  cosmetic: ["clay", 0, "Skincare set in a drawer box"],
+  spirits: ["cradle", 0, "Folded bottle carrier"],
+  seasonal: ["winter", 0, "Gift set with numbered drawers"],
 };
 
 export function TopicTemplate({ topic }: { topic: Topic }) {
-  const sector = topic.category === "industry" ? sectorFilters[topic.slug] : undefined;
-  const format = topic.category === "craft" ? formatFilters[topic.slug] : undefined;
-  const filters = new URLSearchParams({ type: "boxes" });
-  const quote = new URLSearchParams();
-  if (sector) {
-    filters.set("industry", sector);
-    quote.set("industry", sector);
-  }
-  if (format) {
-    filters.set("format", format);
-    quote.set("format", format);
-  }
-  const quoteUrl = quote.size ? `/#quote?${quote}` : "/#quote";
+  const study = Object.hasOwn(work, topic.slug) ? work[topic.slug] : null;
+  const quoteUrl = quoteForPage("/" + topic.category + "/" + topic.slug);
+  const filters = new URLSearchParams(quoteUrl.split("?")[1]);
+  filters.delete("source");
+  filters.delete("finish");
+  filters.delete("structure");
+  filters.set("type", "boxes");
   return (
     <main className="tp-wrap">
       {/* Masthead */}
-      <section className="tp-mast">
+      <section className={study ? "tp-mast tp-feature" : "tp-mast"}>
         <div>
           <div className="crumbs">
-            <Link href={topic.parentHref}>{topic.categoryLabel}</Link>
-            <span className="sep">&middot;</span>
-            <Link href={topic.parentHref}>{topic.parentLabel}</Link>
-            <span className="sep">&middot;</span>
-            {/* Final crumb is the topic itself */}
+            <a href={topic.category === "industry" ? "/#industries" : topic.parentLabel === "By Surface" ? "/#finishes" : "/#packaging"}>
+              {topic.category === "industry" ? "Industries" : topic.parentLabel === "By Surface" ? "Materials & finishes" : "Packaging"}
+            </a>
+            <span className="sep">/</span>
             {topic.title.replace(/\.$/, "")}
             {topic.italic ? topic.italic.replace(/\.$/, "") : ""}
           </div>
-          <div className="rn">{topic.rn}</div>
           <h1>
             {topic.title}
             {topic.italic ? <em>{topic.italic}</em> : null}
           </h1>
-          <div className="cn">{topic.cn}</div>
-        </div>
-        <div>
           <p className="lede">{topic.lede}</p>
           <div className="meta">
-            {topic.meta.map((m, i) => (
-              <span key={i}>
-                {i > 0 ? <span className="dot">&middot;</span> : null}
-                <span style={{ marginLeft: i > 0 ? 18 : 0 }}>{m}</span>
-              </span>
-            ))}
+            {topic.meta.map((item) => <span key={item}>{item}</span>)}
           </div>
+          <a className="buyer-action" href={quoteUrl}>Request a quote ↗</a>
         </div>
+        {study && (
+          <CatalogueLink className="tp-study" href={`/#work/${study[0]}`}>
+            <Image unoptimized src={`/catalogue/collection/${study[0]}-${study[1]}.webp`} alt={study[2]} width={1254} height={1254} loading="eager" />
+            <span>View packaging details ↗</span>
+          </CatalogueLink>
+        )}
       </section>
 
       {/* I. Prose */}
       <div className="tp-sec-head">
         <h2><em>What</em> it is.</h2>
-        <span className="roman">i.</span>
       </div>
       <section className="tp-prose">
-        <div className="tp-prose-side">i. Philosophy</div>
         <div className="tp-prose-body">
           {topic.prose.map((p, i) => (
             <p key={i}>{renderProse(p)}</p>
@@ -88,8 +90,13 @@ export function TopicTemplate({ topic }: { topic: Topic }) {
         <h2>Packaging <em>references.</em></h2>
       </div>
       <section className="tp-readmore">
+        <CatalogueLink className="tp-readmore-row" href="/#work">
+          <span className="tp-readmore-title">Our work</span>
+          <span className="tp-readmore-desc">Explore Huamei packaging and sample details.</span>
+          <span className="tp-readmore-arr" aria-hidden="true">→</span>
+        </CatalogueLink>
         <a className="tp-readmore-row" href={`/#cases?${filters}`}>
-          <span className="tp-readmore-title">Browse packaging photographs</span>
+          <span className="tp-readmore-title">Design references</span>
           <span className="tp-readmore-desc">Choose a reference to include in your quotation request.</span>
           <span className="tp-readmore-arr" aria-hidden="true">→</span>
         </a>
@@ -97,11 +104,10 @@ export function TopicTemplate({ topic }: { topic: Topic }) {
 
       {/* V. Specs */}
       <div className="tp-sec-head">
-        <h2><em>Specification.</em></h2>
-        <span className="stamp">Huamei &middot; Archive</span>
+        <h2>{topic.specs.length ? "Specifications and quotation" : "Quotation details"}</h2>
       </div>
       <dl className="tp-specs">
-        {topic.specs.map((s) => (
+        {[...topic.specs, ...quoteTerms].map((s) => (
           <div className="row" key={s.label}>
             <dt>{s.label}</dt>
             <dd>{s.value}</dd>
@@ -156,8 +162,8 @@ export function TopicTemplate({ topic }: { topic: Topic }) {
         <h3>{topic.ctaTitle}</h3>
         <p>{topic.ctaDesc}</p>
         <div className="actions">
-          <a className="hm-plate" href={quoteUrl}>
-            <span className="roman">→</span> Request a quote
+          <a className="buyer-action" href={quoteUrl}>
+            Request a quote ↗
           </a>
           <a className="alt" href="mailto:jackychan@huamei.io">jackychan@huamei.io</a>
         </div>

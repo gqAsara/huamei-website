@@ -325,3 +325,61 @@
   .bg-cards { grid-template-columns: repeat(2, 1fr); }
   .bg-aside { position: static; }
 }
+
+/* A project can include large filenames and custom dimensions. All tracks must shrink. */
+.bg-wrap { padding-inline: clamp(16px,4.5vw,48px); }
+.bg-body, .bg-group, .bg-group > *, .bg-row > *, .bg-next > * { min-width: 0; }
+.bg-mast { padding: clamp(32px,5vw,56px) 0 26px; }
+.bg-mast .rn, .bg-field > label, .bg-aside .card h5 {
+  font: 600 14px/1.5 var(--font-body); text-transform: none; letter-spacing: normal;
+}
+.bg-mast h1 { font-size: clamp(42px,5vw,72px); line-height: 1.08; letter-spacing: -.045em; }
+.bg-mast p { margin: 14px 0 0; color: var(--ink-3); }
+.bg-group { scroll-margin-top: 96px; gap: 24px; }
+.bg-group .head h3 { font-size: 24px; letter-spacing: -.03em; }
+.bg-group .head p, .bg-aside .card p, .bg-next .s p { font-size: 14px; }
+.bg-group .head .rn, .bg-card .rn, .bg-chip .rn, .bg-aside h5 .rn, .bg-next .n { display: none; }
+.bg-field > label { color: var(--ink); gap: 8px; flex-wrap: wrap; }
+.bg-field > label .opt, .bg-field .hint { font: 400 13px/1.5 var(--font-body); letter-spacing: 0; }
+.bg-wrap .bg-field :is(input,textarea) {
+  width: 100%; min-width: 0; padding: 10px 12px; background: white; min-height: 45px;
+  border: 1px solid var(--ink-5); border-radius: 2px; font: 16px/1.4 var(--font-body);
+}
+.bg-wrap .bg-field :is(input,textarea):focus { outline: 2px solid var(--foil-gold-2); outline-offset: 1px; }
+.bg-row { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.bg-card input:focus-visible + .f, .bg-chip input:focus-visible + .f, .bg-drop .r:focus-visible { outline: 2px solid var(--foil-gold-2); outline-offset: 2px; }
+.bg-card .f { height: 100%; min-width: 0; overflow-wrap: anywhere; }
+.bg-drop { flex-wrap: wrap; gap: 14px; cursor: default; }
+.bg-drop .r { font: 600 14px/1.5 var(--font-body); letter-spacing: 0; text-transform: none; padding: 11px 16px; }
+.bg-submit { flex-wrap: wrap; gap: 15px; margin-bottom: 16px; }
+.bg-submit .agree { max-width: 50ch; font-size: 14px; }
+.bg-submit .hm-plate { min-height: 48px; background: var(--foil-gold-2); border: none; font: 600 15px/1.4 var(--font-body); letter-spacing: normal; text-transform: none; justify-content: center; }
+.bg-submit .hm-plate:hover { background: #66231e; color: white; }
+.bg-aside { top: 98px; gap: 16px; }
+.bg-aside .card dl .r { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; }
+.bg-aside .card dl dt { font: 500 13px/1.45 var(--font-body); letter-spacing: normal; text-transform: none; }
+.bg-aside .direct a { overflow-wrap: anywhere; }
+.bg-next { gap: 28px; }
+.bg-next .steps { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.bg-next .s .h { font-size: 20px; }
+@media (max-width: 1180px) {
+  .bg-body { gap: 30px; }
+  .bg-group { grid-template-columns: minmax(0,1fr); }
+  .bg-next { grid-template-columns: 1fr; }
+}
+@media (max-width: 840px) {
+  .bg-next .steps { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px; }
+  .bg-next .s { padding: 0; border-right: 0; }
+}
+@media (max-width: 630px) {
+  .bg-wrap { padding-bottom: 24px; }
+  .bg-body { margin-top: 28px; grid-template-columns: minmax(0,1fr); }
+  .bg-group { gap: 14px; padding-block: 28px; }
+  .bg-cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .bg-row, .bg-next .steps { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .bg-next .steps { gap: 26px; }
+  .bg-next { margin-top: 38px; padding: 28px 0; }
+  .bg-next h3 { font-size: 29px; }
+  .bg-submit .actions, .bg-submit .hm-plate { width: 100%; }
+}
+.bg-form .bg-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }

@@ -18,8 +18,9 @@
   tag('js', new Date());
   tag('config', measurementId);
 
-  window.huameiTrackInquiry = (event, entry) => {
+  window.huameiTrackInquiry = (event, entry, context = {}) => {
     tag('event', event, {
+      ...context,
       send_to: measurementId,
       page_location: window.location.origin + window.location.pathname,
       form_name: entry,

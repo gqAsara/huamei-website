@@ -91,7 +91,7 @@ function validDay(value: string): boolean {
   return Number.isFinite(timestamp) && new Date(timestamp).toISOString().slice(0, 10) === value;
 }
 
-function isPublic(summary: NewsSummary, now: Date): boolean {
+export function isPublic(summary: NewsSummary, now: Date): boolean {
   if (!summary || !validDay(summary.date) || summary.date > shanghaiDate.format(now) ||
       typeof summary.title !== "string" || !summary.title.trim() ||
       typeof summary.summary !== "string" || !summary.summary.trim()) return false;
@@ -128,13 +128,13 @@ export function localNewsDates(): string[] {
     .map((file) => file.slice(0, 10));
 }
 
-async function querySanity<T>(query: string, params: Record<string, string>): Promise<T | null> {
+export async function querySanity<T>(query: string, params: Record<string, string>, tag = "packaging-news"): Promise<T | null> {
   const project = process.env.NEXT_PUBLIC_SANITY_PROJECT_ID;
   if (!project) return null;
   const dataset = process.env.NEXT_PUBLIC_SANITY_DATASET || "production";
   const version = process.env.NEXT_PUBLIC_SANITY_API_VERSION || "2025-01-01";
   if (!/^[a-z0-9-]+$/.test(project) || !/^[a-z0-9_-]+$/.test(dataset) || !isoDay.test(version)) {
-    console.warn("[packaging-news] Invalid public CMS configuration; serving checked-in editions.");
+    console.warn(`[${tag}] Invalid public CMS configuration; serving local content.`);
     return null;
   }
   const url = new URL(`https://${project}.api.sanity.io/v${version}/data/query/${dataset}`);
@@ -142,15 +142,26 @@ async function querySanity<T>(query: string, params: Record<string, string>): Pr
   url.searchParams.set("perspective", "published");
   url.searchParams.set("returnQuery", "false");
   for (const [key, value] of Object.entries(params)) url.searchParams.set("$" + key, JSON.stringify(value));
-  try {
-    const response = await fetch(url, { signal: AbortSignal.timeout(4500), next: { revalidate: 60, tags: ["packaging-news"] } });
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    const payload = await response.json() as { result?: T };
-    return payload.result ?? null;
-  } catch (error) {
-    console.warn("[packaging-news] Public CMS read unavailable; serving checked-in editions.", error instanceof Error ? error.name + ": " + error.message : "Read failed");
-    return null;
+  // Only repeat a failed public GET. Each attempt needs its own timeout signal.
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const response = await fetch(url, { signal: AbortSignal.timeout(4500), next: { revalidate: 60, tags: [tag] } });
+      if (attempt === 0 && response.status >= 500) {
+        await response.body?.cancel();
+        continue;
+      }
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const payload = await response.json() as { result?: T };
+      return payload.result ?? null;
+    } catch (error) {
+      const transient = error instanceof TypeError ||
+        (error instanceof Error && (error.name === "TimeoutError" || error.name === "AbortError"));
+      if (attempt === 0 && transient) continue;
+      console.warn(`[${tag}] Public CMS read unavailable; serving local content.`, error instanceof Error ? error.name + ": " + error.message : "Read failed");
+      break;
+    }
   }
+  return null;
 }
 
 export async function getNewsIssue(date: string, now = new Date()): Promise<NewsIssue | null> {
