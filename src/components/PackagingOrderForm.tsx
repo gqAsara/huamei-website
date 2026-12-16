@@ -2,10 +2,14 @@
 
 import { useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
+import { PreviewNotice, useFormReady } from "@/components/PreviewNotice";
+import { isLocalPreview } from "@/lib/local-preview";
 import BoxOutline from "./BoxOutline";
 import { BOX_TYPES, FINISHES, MAX_DESIGN_BYTES } from "@/lib/order-request";
 
 export default function PackagingOrderForm({initialBox="mailer"}:{initialBox?:string}) {
+  const ready = useFormReady();
+  const [previewed, setPreviewed] = useState(false);
   const [reference, setReference] = useState("");
   const [box, setBox] = useState(initialBox);
   const [pending, setPending] = useState(false);
@@ -21,6 +25,11 @@ export default function PackagingOrderForm({initialBox="mailer"}:{initialBox?:st
     const data = new FormData(form);
     const files = data.getAll("designFiles").filter((f): f is File => f instanceof File && f.size > 0);
     if (files.length > 2 || files.reduce((n,f) => n+f.size,0) > MAX_DESIGN_BYTES) { setError("Please upload up to 2 files, maximum 3 MiB combined. You can also submit without a file."); return; }
+    if (isLocalPreview(window.location.hostname)) {
+      setError("");
+      setPreviewed(true);
+      return;
+    }
     key.current ??= crypto.randomUUID();
     data.set("requestKey", key.current);
     lock.current = true; setPending(true); setError("");
@@ -46,7 +55,8 @@ export default function PackagingOrderForm({initialBox="mailer"}:{initialBox?:st
     <div className="pack-order-actions"><Link href="/">Return to homepage ↗</Link><Link href="/order" onClick={()=>{setReference("");setPending(false);lock.current=false;key.current=null;setFileNames([]);setBox("mailer");}}>Start another request</Link></div>
   </section>;
 
-  return <form className="pack-order-form" onSubmit={submit} aria-busy={pending}>
+  return <form className="pack-order-form" method="post" encType="multipart/form-data" action="/api/orders" onChange={() => setPreviewed(false)} onSubmit={submit} aria-busy={pending}>
+    <PreviewNotice />
     <fieldset disabled={pending}>
       <legend><span>01</span> Choose your box</legend>
       <div className="pack-order-types">
@@ -99,8 +109,9 @@ export default function PackagingOrderForm({initialBox="mailer"}:{initialBox?:st
     </fieldset>
     <div className="pack-order-submit">
       <div><strong>No payment required now.</strong><p>Your specification and design files are emailed to our team. Our team will confirm the quotation and payment arrangements by email.</p></div>
-      <button type="submit" disabled={pending}>{pending ? "Sending your request…" : "Submit order request"}<span aria-hidden="true">↗</span></button>
+      <button type="submit" disabled={pending || !ready}>{pending ? "Sending your request…" : "Submit order request"}<span aria-hidden="true">↗</span></button>
     </div>
+    {previewed && <PreviewNotice checked />}
     {error && <p className="pack-order-error" role="alert">{error}</p>}
   </form>;
 }

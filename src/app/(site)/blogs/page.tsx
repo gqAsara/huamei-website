@@ -1,3 +1,4 @@
+import { CatalogueLink } from "@/components/CatalogueLink";
 import Link from "next/link";
 import { JsonLd } from "@/lib/schema/JsonLd";
 import { breadcrumbList } from "@/lib/schema/breadcrumbs";
@@ -85,26 +86,11 @@ export default function BlogsPage() {
       {/* Masthead */}
       <section className="su-mast">
         <div>
-          <div className="k">
-            <span className="rn">Blogs</span> &middot; <span className="rn">Huamei</span>
-          </div>
-          <h1>
-            From <em>the floor.</em>
-          </h1>
-          <span className="cn">邊 · 紙</span>
+          <div className="k">Huamei journal</div>
+          <h1>Packaging <em>guides.</em></h1>
         </div>
         <div className="aside">
-          <p>
-            Our <em>blogs</em> are where the press floor speaks — production and
-            process, materials and structures, the people we work with, the
-            projects we ship, sustainability with receipts, and the news from the
-            four floors. {posts.length} entries, newest first.
-          </p>
-          <p style={{ marginTop: 12 }}>
-            Want it in your inbox? Posts are emailed when finished. To be added
-            to the mailing list, write to{" "}
-            <a href="mailto:info@huamei.io">info@huamei.io</a>.
-          </p>
+          <p>Materials, box structures, print techniques and production planning. {posts.length} guides, newest first.</p>
         </div>
       </section>
 
@@ -158,9 +144,7 @@ export default function BlogsPage() {
           <a href="mailto:info@huamei.io">info@huamei.io</a>.
         </p>
         <div className="actions">
-          <Link className="hm-plate" href="/begin">
-            <span className="roman">→</span> Begin a project
-          </Link>
+          <CatalogueLink className="buyer-action" href="/#quote?source=blogs">Request a quote ↗</CatalogueLink>
           <Link className="hm-plate" href="/house" style={{ background: "var(--paper)" }}>
             <span className="roman">→</span> Read the house
           </Link>

@@ -1,0 +1,316 @@
+'use strict';
+// Curated Huamei studies. Artwork is illustrative. No client or test claims.
+const studioCollection = (() => {
+ const studies = {
+  amber: ['Amber fragrance box','rigid','beauty','Wrapped board','wraps',
+   'A warm paper wrap frames a single glass bottle. The cream insert leaves room for the cap and keeps the label facing up.',
+   'Bottle length with cap, widest point and filled weight','Check the fit at the shoulders and lift the bottle out with one hand.','Wrapped corner','Glass and insert'],
+  olive: ['Olive jewellery set','drawer','jewellery','Foil & ribbon pull','hot-foil',
+   'Two sliding trays share one paper colour and gold mark. A dark insert keeps the chain separate from the earrings.',
+   'Chain length, pendant depth and earring back height','Check that the chain stays in its slot as the drawer opens.','Foil on textured paper','Woven pull tab'],
+  nocturne: ['Fragrance discovery set','drawer','beauty','Fine foil detail','hot-foil',
+   'Six individual slots keep glass vials apart. Fine metallic lines run across the dark sleeve and around the lid artwork.',
+   'Vial diameter, length, cap shape and number of scents','Check the foil proof for broken lines, then test removal of the two middle vials.','Metallic linework','Vial spacing'],
+  clay: ['Terracotta skincare set','drawer','beauty','Printed sleeve','offset',
+   'A fitted tray brings a jar, bottle and spatula together. A ribbon pull opens the illustrated sleeve in one movement.',
+   'Jar diameter, bottle height and spatula length','Check the recesses with the filled products and pull the drawer open on a flat surface.','Sleeve artwork','Tray clearance'],
+  tide: ['Coastal perfume box','rigid','beauty','Fine line print','offset',
+   'A pale blue tray picks up the printed line across the lid. The lid lifts away to reveal the bottle in a single recess.',
+   'Bottle footprint, filled weight and colour target','Compare line sharpness and paper colour on a folded proof.','Contour artwork','Printed lid edge'],
+  botanical: ['Botanical serum carton','carton','beauty','Inside print','offset',
+   'The carton unfolds into an illustrated guide. Two folded paper supports hold the bottle clear of the outer panels.',
+   'Bottle diameter, cap profile and artwork in reading order','Check that creases miss the small type and supports do not rub the label.','Botanical illustration','Flap artwork'],
+  cradle: ['Folded bottle carrier','inserts','drinks','Folded paper support','',
+   'A single folded structure wraps around a bottle. The end panels locate the neck and base while side folds close around the glass.',
+   'Filled bottle weight, shoulder profile and neck diameter','Check the neck opening and lock the base around a full bottle before transit trials.','Folded end panel','Corner lock'],
+  cell: ['Honeycomb bottle insert','inserts','drinks','Die-cut honeycomb','',
+   'A honeycomb paper core creates a deep recess for two bottles. The cut edge follows the body and neck of each bottle.',
+   'Width across both bottles, height and individual filled weights','Confirm separation between the glass bodies and check clearance above the caps.','Neck cutout','Honeycomb edge'],
+  ribbon: ['Kraft retail bags','bag','fashion','Ribbon handles','',
+   'A family of kraft bags shares a ribbon handle and folded top edge. The base width changes with the product inside.',
+   'Largest packed item, loaded weight and preferred handle drop','Test the handle anchors with a full bag and check the base stays flat.','Handle anchor','Side gusset'],
+  radial: ['Kraft locking insert','inserts','lifestyle','Radial die cut','',
+   'Flexible paper tabs form a circular opening in a fitted tray. A compact mailer folds around the whole assembly.',
+   'Diameter at the support point, container height and weight','Test the tabs for scuffing and make sure the product clears the lid.','Radial cuts','Tray corner'],
+  marble: ['Marbled mailer','mailer','lifestyle','Printed corrugated board','offset',
+   'A deep green interior meets a printed outer wall. The rolling side panels fold over the exposed corrugated edges.',
+   'Packed size, shipping method and space for cushioning','Choose the board with a packed sample, then check the locks and corners after a transit trial.','Printed outer wall','Folded edge'],
+  forest: ['Forest shirt box','rigid','fashion','Paper wrap & tissue','wraps',
+   'A two-piece presentation box leaves room for a folded collar. Matching tissue keeps the garment separate from the board.',
+   'Folded garment dimensions, collar height and number of layers','Check the lid closes without flattening the collar or catching the tissue.','Lid lining','Garment clearance'],
+  gilt: ['Geometric gift box','rigid','food','Patterned foil','hot-foil',
+   'Metallic lines carry a repeat across the lid and sides. A two-piece construction leaves the base available for a divided tray.',
+   'Wrapped piece count, tray layout and artwork repeat','Check the pattern over the corners and verify the fit with wrapped sweets.','Pattern repeat','Wrapped foil corner'],
+  navy: ['Navy presentation sleeve','carton','lifestyle','Die cut & deboss','deboss',
+   'A curved cut lifts away from the sleeve to reveal a metallic layer. A recessed mark sits low on the textured stock.',
+   'Contents, opening direction and artwork position','Check the cut for tearing and the recessed mark for legibility under side light.','Recessed mark','Cutaway detail'],
+  fold: ['Folding presentation box','collapsible','fashion','Foil & hinged corners','hot-foil',
+   'Contrast lining continues across the hinged lid. Folded corners let the rigid walls lie flat before the box is assembled.',
+   'Assembled dimensions, packed weight and flat storage space','Assemble a sample on the packing bench and check all four corners before closing the lid.','Inside lid foil','Corner hinge'],
+  winter: ['Advent drawers','drawer','lifestyle','Numbered foil','hot-foil',
+   'Each compartment has a numbered front and a discreet thumb notch. The drawer openings follow the size of each gift.',
+   'Number of gifts, individual dimensions and preferred opening order','Load all drawers and check that each opens independently without shifting the others.','Foil numerals','Thumb notch'],
+  citrus: ['Citrus fragrance case','rigid','beauty','Illustrated inner lid','offset',
+   'The inner lid opens to an illustrated citrus print. A continuous orange frame surrounds the glass bottle.',
+   'Bottle shape, label position and inner lid artwork','Check colour against the printed proof and inspect the hinge after repeated opening.','Inside illustration','Hinge and tray'],
+  linen: ['Gift box with paper band','rigid','food','Printed band & tie','offset',
+   'A printed band wraps a neutral lift-off box. Seasonal artwork can change on the band while the inner construction stays the same.',
+   'Wrapped product size, tray layout and finished band width','Check that the band slides freely without marking the paper or catching the lid.','Kraft band print','Tie and tag'],
+ };
+ const all=Object.keys(studies);
+ const items=Object.fromEntries(all.map(id=>{
+  const [name,format,industry,detail,finish,copy,need,check,close,edge]=studies[id];
+  return [id,{id,name,format,industry,detail,finish,copy,need,check,views:['Overview','Second view','Construction',close,edge]}];
+ }));
+ const drawingData={
+  insert:['Radial insert','Cut tabs flex around a round container. Check its diameter at the point of contact.','inserts'],
+  'paper-bag':['Paper bag','The side gussets set the depth. Position the handle holes above the loaded centre of gravity.','bag'],
+  'tuck-carton':['Tuck-end carton','Check the tuck flap, thumb cut and side seam against the artwork.','carton'],
+  'jewel-tray':['Folded tray','Side walls turn up around the product. Leave room for a finger to lift it out.','inserts'],
+  'bottle-carton':['Bottle carton','Plan the upper closure around the cap and test the base with a filled bottle.','carton'],
+  gable:['Handled carton','The two top panels fold together to form a carry handle. Check it under load.','carton'],
+ };
+ const byFormat={rigid:'tide',collapsible:'fold',drawer:'olive',carton:'botanical',bag:'ribbon',mailer:'marble',inserts:'cell'};
+ const byIndustry={beauty:'clay',jewellery:'olive',fashion:'forest',drinks:'cradle',food:'linen',lifestyle:'winter'};
+ const path=(id,n=0,small=false)=>`/catalogue/collection/${id}-${n}${small?'-sm':''}.webp`;
+ function photo(id,n=0,large=false,priority=false){
+  const a=items[id];
+  return `<img alt="${h(a.name+' · '+a.views[n])}" width="1254" height="1254" src="${path(id,n,!large)}" ${large?`srcset="${path(id,n,true)} ${n?440:660}w, ${path(id,n)} 1254w" sizes="(max-width: 760px) 100vw, 54vw"`:''} ${priority?'fetchpriority="high"':'loading="lazy"'} decoding="async">`;
+ }
+ const eyebrow=t=>`<span class="hm-label">${t}</span>`;
+ const arrow='<span aria-hidden="true">↗</span>';
+ const sectionTitle=(label,title,tail='')=>`<div class="hm-section-head"><div>${eyebrow(label)}<h2>${title}</h2></div>${tail}</div>`;
+ const button=(title,href)=>link(title,href,'btn primary');
+ const workUrl=id=>'/work/'+id;
+ const ask=(a,source='work')=>encode('quote',{project:a.name,format:a.format,industry:a.industry,finish:a.finish,source});
+ const tile=(id,caption,sub,href,n=0)=>`<a href="${h(href||workUrl(id))}" class="hm-tile"><div>${photo(id,n,n!==0)}</div><h3>${h(caption||items[id].name)} ${arrow}</h3><p>${h(sub||items[id].detail)}</p></a>`;
+ const tiles=(ids,cls='')=>`<div class="hm-grid ${cls}">${ids.map(id=>tile(id)).join('')}</div>`;
+ const slides=[['navy',0],['olive',2],['linen',0],['amber',2]];
+ function slide(index){
+  const [id,n]=slides[index],a=items[id];
+  return `<div class="feature-photo"><a class="hm-cover" href="${workUrl(id)}">${photo(id,n,true,true)}</a></div>
+   <figcaption class="feature-bar"><a href="${workUrl(id)}"><small>${h(a.detail)}</small><strong>${h(a.name)} ${arrow}</strong></a>
+   <div class="arrows"><button data-step="-1" aria-label="Previous design">←</button><span class="mono">${index+1} / ${slides.length}</span><button data-step="1" aria-label="Next design">→</button></div></figcaption>`
+ }
+ const formatNotes={rigid:'Lift-off lids and wrapped board',drawer:'Sliding trays and ribbon pulls',collapsible:'Flat storage, rigid walls',carton:'Printed panels and locking flaps',bag:'Paper, gussets and handles',mailer:'Board strength and transit fit',inserts:'Recesses shaped to the product'};
+ const formatList=()=>Object.entries(byFormat).map(([f,id])=>tile(id,formats[f].name,formatNotes[f],'#packaging/'+f)).join('');
+ const industryList=()=>Object.entries(byIndustry).map(([s,id])=>tile(id,industries[s].name,industries[s].options.join(' · '),'#industry/'+s)).join('');
+ function application(id,title,alt){
+  const r=byId.get(id);
+  return `<a href="${h(refUrl(r))}" class="hm-tile"><div>${img(r.photo,alt)}</div><h3>${h(title)} ${arrow}</h3><p>Industry reference · ${h(r.author)}</p></a>`
+ }
+ function opening(index){
+  return `<div class="wrap"><section class="hero">
+   <div class="hero-copy"><div class="kicker"><i></i> Paper packaging manufacturer <span>/</span> Est. 1992</div>
+   <h1>Custom paper<br><em>packaging.</em></h1>
+   <p>We design and make boxes, paper bags and inserts for retail, gifting and delivery. Start with a product or a sample you like.</p>
+   <div class="actions"><a class="btn primary" href="#quote?source=hero">Request a quote ${arrow}</a>${link('Explore packaging →','#packaging')}
+    <a class="film-link" href="#film" aria-label="Watch the Huamei film, 1 minute 36 seconds"><span class="film-play" aria-hidden="true"></span>Watch the film <time datetime="PT1M36S">01:36</time></a>
+   </div></div><figure class="hero-feature" id="feature" aria-live="polite">${slide(index)}</figure></section></div>
+   <section class="wrap hm-section" id="hm-selection">
+    ${sectionTitle('Packaging in use','From counter to doorstep.',link('Explore our work →','/work'))}
+    <div class="hm-grid hm-three">
+     ${application('px-6969967','At the counter','A shop assistant passing a kraft paper bag to a customer')}
+     ${tile('amber','A fitted fragrance box','Huamei · Paper-wrapped rigid box',null,2)}
+     ${application('px-6958425','Opening a mailer','Hands opening a corrugated mailer with a glass bottle in paper cushioning')}
+    </div>
+   </section>`
+ }
+ function foldout(){
+  return `<section class="wrap hm-section hm-foldout"><a href="/drawings" class="hm-diagram"><img src="/catalogue/drawings/insert.svg" alt="Cut lines and folds on a radial insert" loading="lazy"><small>01 / 06 &nbsp; &nbsp; PAPER INSERT</small></a>
+   <a href="/work/radial" class="hm-close">${photo('radial',3,true)}</a><div>${eyebrow('Structural design')}<h2>From a flat sheet <br>to a fitted insert.</h2><p>Here, a ring of cut tabs bends around a round product. Explore the drawings and see what we check on a paper sample.</p>${link('See structural drawings →','/drawings')}</div></section>`
+ }
+ function fieldStories(){
+  const packing=byId.get('px-7289727');
+  return `<section class="field-strip" id="hm-field"><div class="wrap hm-section">
+   ${sectionTitle('People & process','Beyond the sample room.',link('Read the field notes →','#field-notes'))}
+   <div class="hm-stories">
+    <a href="#factory"><figure>${img(own('sample-review'),'Huamei colleagues discussing a packaging sample by the display shelves')}
+     <figcaption><h3>Reviewing a sample ${arrow}</h3><p>Inside the Huamei factory</p></figcaption></figure></a>
+    <a href="${h(refUrl(packing))}"><figure>${img(packing.photo,'A shop owner attaching a label to a parcel at her packing table')}
+     <figcaption><h3>Ready for dispatch ${arrow}</h3><p>Industry reference · ${h(packing.author)}</p></figcaption></figure></a>
+   </div></div></section>`
+ }
+ // These links remain available in the static page, including when the CMS is offline.
+ function information(){
+  return `<section id="hm-information" class="wrap hm-information" aria-label="News and packaging questions">
+   <article data-channel="question">
+    <div class="hm-channel"><h2><a href="/news">Packaging Q&amp;A</a></h2>${link('All questions →','/news')}</div>
+    <time datetime="2026-11-25">25 November 2026</time>
+    <h3><a href="/news/2026-11-25">How do I measure a box to fit my product?</a></h3>
+    <p>Measure the space inside the assembled box, then compare it with the product in its insert or wrapping.</p>
+    ${link('Read the answer →','/news/2026-11-25')}
+   </article>
+   <article data-channel="company">
+    <div class="hm-channel"><h2><a href="/company-updates">Company updates</a></h2>${link('All updates →','/company-updates')}</div>
+    <span class="hm-film-duration">Company film &nbsp; · &nbsp; 01:36</span>
+    <h3><a href="#film">A visit to the Huamei factory</a></h3>
+    <p>Follow a pack from the sample room to the press floor and meet the people who make it.</p>
+    ${link('Watch the film →','#film')}
+   </article>
+  </section>`
+ }
+ async function loadInformation(section){
+  if(!section)return;
+  let latest;
+  try{
+   const response=await fetch('/api/home-updates',{priority:'low'});
+   if(!response.ok)return;
+   latest=await response.json();
+  }catch{return}
+  if(!section.isConnected)return;
+  for(const article of section.querySelectorAll('[data-channel]')){
+   const channel=article.dataset.channel,entry=latest?.[channel];
+   if(!entry||typeof entry.title!=='string'||!entry.title.trim()||
+      typeof entry.summary!=='string'||!entry.summary.trim()||!/^\d{4}-\d{2}-\d{2}$/.test(entry.date))continue;
+   const date=new Date(entry.date+'T00:00:00Z');
+   if(!Number.isFinite(date.valueOf()))continue;
+   const company=channel==='company';
+   if(company&&!/^\/company-updates[#/][a-z0-9-]+$/.test(entry.href))continue;
+   const url=company?entry.href:'/news/'+entry.date;
+   const time=document.createElement('time');
+   time.dateTime=entry.date;
+   time.textContent=date.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+   article.querySelector('time,.hm-film-duration').replaceWith(time);
+   const title=article.querySelector('h3 a'),action=article.querySelector(':scope > a');
+   title.href=action.href=url;
+   title.textContent=entry.title;
+   article.querySelector('p').textContent=entry.summary;
+   if(company)action.textContent='Read the update →';
+  }
+ }
+ function afterFilm(){
+  return `<section class="wrap hm-section" id="hm-formats">${sectionTitle('By structure','Choose your packaging.',link('Compare all formats →','#packaging'))}
+   <div class="hm-formats">${Object.entries(byFormat).map(([f,id])=>`<a href="#packaging/${f}">${photo(id)}<span>${formats[f].name}</span>${arrow}</a>`).join('')}<a class="hm-extra" href="#finishes">Materials & finishes ${arrow}</a></div>
+   </section>
+   <section class="hm-finishes"><div class="wrap hm-section">${sectionTitle('Materials & finishes','A closer look.',link('All materials & finishes →','#finishes'))}
+   <div class="hm-grid hm-three">${tile('navy','Blind deboss','A recessed mark on navy stock','/work/navy',3)}${tile('gilt','Foil stamping','A repeating pattern across the corner','/work/gilt',4)}${tile('citrus','Inside print','Illustration on the inner lid','/work/citrus',3)}</div></div></section>
+   <section class="wrap hm-section" id="hm-markets">${sectionTitle('Industries','What are you packing?')}
+   <div class="hm-markets">${Object.entries(byIndustry).map(([s,id])=>`<a href="#industry/${s}">${industries[s].name} ${arrow}</a>`).join('')}</div></section>
+   <section class="wrap hm-section hm-process"><a href="#factory">${img(own('print-inspection'),'Huamei technicians checking a paper sheet on the sample cutting table')}</a><div>${eyebrow('Sampling & production')}<h2>Start with a sample.</h2>
+   <ol><li><b>Send your brief</b><p>Share a photo, approximate quantity and destination.</p></li><li><b>Check the fit</b><p>Review a structural sample before signing off artwork and finishes.</p></li><li><b>Approve production</b><p>Agree on the signed sample, inspection points and delivery schedule.</p></li></ol>${link('How to order →','#ordering')}</div></section>
+   ${fieldStories()}
+   ${information()}
+   <section class="wrap final-rfq">${invitation('Have a project in mind?','A reference image and a rough quantity are enough to start.')}</section>`
+ }
+
+ function page(title,lead,content,parent='',tail=''){
+  const trail=[['Home','#home']];
+  if(parent)trail.push(parent);
+  trail.push([title]);
+  return `<div class="wrap hm-inner">${bread(trail)}<div class="hm-intro"><div><h1>${h(title)}</h1><p>${h(lead)}</p></div>${tail}</div>${content}</div>`
+ }
+ const list=(market)=>page(market?'Industries':'Packaging formats',market?
+ 'Start with the product you need to protect. See the details to check on a physical sample.':
+ 'Compare how the pack opens, how it ships and what holds the product in place.',
+ `<section class="hm-grid">${market?industryList():formatList()}</section>${articleLinks()}`);
+ function articleLinks(){
+  return `<div class="hm-links">${link('Structural drawings →','/drawings')}${link('Materials & finishes →','#finishes')}${link('Sampling & production →','#ordering')}</div>`
+ }
+ const drawingFor={carton:'tuck-carton',bag:'paper-bag',inserts:'insert',drawer:'jewel-tray'};
+ function technical(id){
+  const [title,copy,format]=drawingData[id];
+  return `<a href="/drawings/${id}" class="hm-tile hm-pattern"><div><img src="/catalogue/drawings/${id}.svg" loading="lazy" alt="${title} structural drawing"></div><h3>${title} ${arrow}</h3><p>${copy}</p></a>`
+ }
+ function askDrawing(id){
+  if(!Object.hasOwn(drawingData,id))return '#quote';
+  const [project,,format]=drawingData[id];
+  return encode('quote',{format,project,source:'product'});
+ }
+ function drawings(id){
+  if(!Object.hasOwn(drawingData,id))return page('Structural drawings','Explore six reference dielines from the Huamei design archive. These drawings show a folding principle. Production dimensions depend on your product and paper stock.',
+     `<div class="hm-grid">${Object.keys(drawingData).map(technical).join('')}</div>${articleLinks()}`);
+  const [title,copy,format]=drawingData[id];
+  return page(title,copy,`<div class="hm-drawing-detail"><img src="/catalogue/drawings/${id}.svg" alt="${title} unfolded"><p>Reference drawing &nbsp; / &nbsp; Not to scale &nbsp; / &nbsp; For discussion only</p></div>${sectionTitle('Product design','Related samples') }${tiles(byFamily(format).slice(0,3))}`,['Structural drawings','/drawings'],button('Discuss this structure',askDrawing(id)));
+ }
+ function gallery(a){
+  const {id,name,format,industry,copy,need,detail,check,views}=a;
+  const src=ask(a);
+  const diagram=({botanical:'bottle-carton',olive:'jewel-tray',radial:'insert',ribbon:'paper-bag',navy:'tuck-carton'})[id];
+  const more=all.filter(k=>k!==id&&(items[k].industry===industry||items[k].format===format));
+  const related=[...new Set([...more,'clay','nocturne','tide'].filter(k=>k!==id))].slice(0,3);
+  return `<div class="wrap hm-inner">
+  ${bread([['Home','#home'],['Our work','/work'],[name]])}
+  <section class="hm-study"><div class="hm-views">
+   <div id="hm-main-view">${photo(id,0,true,true)}</div>
+   <div class="hm-thumbs">${views.map((view,n)=>`<button type="button" data-photo="${n}" aria-pressed="${!n}" aria-label="${h(view)}">${photo(id,n)}</button>`).join('')}</div>
+   <small id="hm-caption" aria-live="polite">01 / 05 &nbsp; · &nbsp; Overview</small>
+  </div><div class="hm-info">${eyebrow('Huamei design collection')}<h1>${name}</h1><p>${copy}</p>
+   <dl><div><dt>Structure</dt><dd>${link(formats[format].name,'#packaging/'+format)}</dd></div><div><dt>Detail</dt><dd>${h(detail)}</dd></div><div><dt>To get a quote</dt><dd>${need}</dd></div><div><dt>Sample check</dt><dd>${check}</dd></div></dl>
+   <div class="hm-actions">${button('Quote a similar design',src)}${link('How to order →','#ordering')}</div>
+  </div></section>
+  <section class="hm-pair">${[3,4].map(n=>`<figure>${photo(id,n,true)}<figcaption>${h(views[n])}</figcaption></figure>`).join('')}</section>
+  ${diagram?`<section class="hm-note"><img src="/catalogue/drawings/${diagram}.svg" alt="" loading="lazy"><div>${eyebrow('Related drawing · Not to scale')}<h2>${drawingData[diagram][0]}</h2><p>A reference construction from our archive. Your sample will have its own measurements and dieline.</p>${link('View drawing →','/drawings/'+diagram)}</div></section>`:''}
+  ${sectionTitle('Our work','More designs',link('All designs →','/work'))}${tiles(related)}
+  </div>`
+ }
+ function bind(id){
+  if(!Object.hasOwn(items,id))return;
+  main.querySelectorAll('[data-photo]').forEach(b=>b.onclick=()=>{
+    const n=Number(b.dataset.photo);
+    main.querySelector('#hm-main-view').innerHTML=photo(id,n,true,true);
+    main.querySelector('#hm-caption').textContent='0'+(n+1)+' / 05   ·   '+items[id].views[n];
+    main.querySelectorAll('[data-photo]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
+  });
+ }
+ const matches=(id,f,s)=>(!f||items[id].format===f||({olive:['bag','inserts'],radial:['mailer'],nocturne:['inserts'],clay:['inserts'],cradle:['carton'],amber:['inserts']}[id]||[]).includes(f))&&(!s||items[id].industry===s);
+ const byFamily=f=>all.filter(id=>matches(id,f));
+ function collection(f,s){
+  if(!Object.hasOwn(formats,f))f='';
+  if(!Object.hasOwn(industries,s))s='';
+  const filter=(label,current,opts,param)=>`<label>${label}<select name="${param}"><option value="">All</option>${Object.entries(opts).map(([id,item])=>`<option value="${id}" ${current===id?'selected':''}>${h(item.name)}</option>`).join('')}</select></label>`;
+  const ids=all.filter(id=>matches(id,f,s));
+  return page('Our work','Explore the Huamei design collection. Open any sample to see its construction, paper details and what to check before production.',
+    `<form id="hm-filter">${filter('Packaging',f,formats,'format')}${filter('Industry',s,industries,'industry')}<button class="under">Apply</button><a href="/work">Reset</a></form>
+    ${ids.length?tiles(ids):'<p>No matching designs. <a class="under" href="/work">See all designs →</a></p>'}
+    <div class="hm-links">${link('Structural drawings →','/drawings')}${link('External design references →','#cases')}</div>`);
+ }
+ function group(id,market){
+  const set=market?industries:formats,record=set[id],primary=(market?byIndustry:byFormat)[id];
+  const href=encode('quote',{[market?'industry':'format']:id,source:market?'industry':'product'});
+  const designs=all.filter(k=>matches(k,market?'':id,market?id:''));
+  const more=designs.filter(k=>k!==primary);
+  const alt=market?record.prompt:record.prompt.replace(/\.$/,'');
+  const where=market?['Industries','#industries']:['Packaging','#packaging'];
+  return `<div class="wrap hm-inner">
+    ${bread([['Home','#home'],where,[record.name]])}
+    <section class="hm-category">
+    <div>${eyebrow(market?'By industry':'By structure')}<h1>${record.name}</h1><p>${h(record.intro)}</p>
+    <div class="hm-callout"><b>${market?'What to send':'For your sample'}</b><p>${h(alt)}.</p></div>
+    ${button(market?'Discuss your project':'Quote this format',href)}</div>
+    <a href="${workUrl(primary)}">${photo(primary,0,true,true)}<span>${h(items[primary].name)} ${arrow}</span></a></section>
+    ${sectionTitle('Huamei collection','Construction & details',link('Our work →','/work'))}
+    <div class="hm-grid">${more.map(k=>tile(k)).join('')}${tile(primary,items[primary].views[4],items[primary].detail,null,4)}
+    ${!market&&drawingFor[id]?technical(drawingFor[id]):tile(primary,items[primary].views[3],items[primary].name,null,3)}</div>
+    ${articleLinks()}
+    ${quoteStrip('Planning a production run?','Minimums and timing depend on the structure, artwork and quantity. We confirm sample costs, production and shipping separately.',href)}
+   </div>`
+ }
+ const finishes=[
+  ['hot-foil','Hot foil stamping','nocturne',3,'Check fine lines and gaps with a foil strike on the chosen wrap.'],
+  ['deboss','Blind debossing','navy',3,'Review impression depth under side light and inspect the reverse of the sheet.'],
+  ['offset','Inside printing','citrus',3,'Proof the artwork on the open panel and check clearance along the hinge.'],
+  ['wraps','Wrapped board','amber',4,'Check turn-ins, paper grain and how the corners meet.'],
+  ['','Honeycomb paper','cell',4,'Check crush resistance and the fit around the product with a packed sample.'],
+  ['','Ribbon handles','ribbon',3,'Match handle colour, length and reinforcement to the loaded bag.']
+ ];
+ function finishPage(){
+  return page('Materials & finishes','See how paper, print and surface details behave at the edges and folds. Open a design for close-ups or request a sample of the detail.',
+   `<section class="hm-grid">${finishes.map(([key,title,id,n,tip])=>`<div>${tile(id,title,tip,null,n)}<div class="hm-links slim">
+   ${key?link('Process →','/craft/'+key):''}${link('Request a sample →',encode('quote',{source:'finishes',finish:key,project:title,format:items[id].format}))}</div></div>`).join('')}</section>
+    <div class="hm-links">${link('Embossing →','/craft/emboss')}${link('Spot UV →','/craft/spot-uv')}${link('Soft-touch laminate →','/craft/soft-touch')}</div>`)
+ }
+ function factory(){
+  const rows=[
+   ['showroom','Sample room','Compare opening styles and check the dimensions against your product.','/drawings','Structural drawings'],
+   ['press-room','Print production','Review colour targets and artwork on the selected stock.','/house/factory','Production equipment'],
+   ['quality-lab','Quality control','Agree on fit, cosmetic limits and inspection records before the run.','/house/standards','Quality standards'],
+   ['design-team','Design coordination','Share product dimensions and dielines with the team.','#quote?source=factory','Send a brief'],
+   ['sample-review','Sample approval','Keep a signed reference to compare with production.','#ordering','Sampling & production'],
+   ['dispatch','Packing & dispatch','Check outer carton markings and documentation for your destination.','/house/certifications','Review certifications']
+  ];
+  return page('Our factory','Huamei has made paper packaging in China since 1992. Follow the work from a structural sample to a packed carton.',
+   `<div class="hm-grid factory-pictures">${rows.map(([id,title,body,href,action])=>`<div><a href="${href}" class="hm-tile"><div>${img(own(id),title)}</div><h3>${title}</h3><p>${body}</p></a>${link(action+' →',href)}</div>`).join('')}</div>${articleLinks()}`);
+ }
+ return {drawingData,opening,foldout,afterFilm,loadInformation,slide,count:slides.length,gallery,collection,items,group,list,drawings,finishPage,factory,bind,ask,askDrawing};
+})();

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { UtilityBar } from "@/components/UtilityBar";
 import { PrimaryNav } from "@/components/PrimaryNav";
 import { Footer } from "@/components/Footer";
 import "./not-found.css";
@@ -7,7 +6,6 @@ import "./not-found.css";
 export default function NotFound() {
   return (
     <>
-      <UtilityBar />
       <PrimaryNav />
       <main className="nf-wrap">
         <section className="nf-plate">

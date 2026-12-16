@@ -1,46 +1,11 @@
 "use client";
 
 import Image from "next/image";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useGalleryPages } from "./useGalleryPages";
 import type { Certification } from "@/lib/certifications";
 
-const PER_PAGE = 4;
-
 export default function CertificationCarousel({ items }: { items: Certification[] }) {
-  const trackRef = useRef<HTMLDivElement>(null);
-  const [page, setPage] = useState(0);
-  const totalPages = Math.ceil(items.length / PER_PAGE);
-
-  const scrollToPage = useCallback((p: number) => {
-    const track = trackRef.current;
-    if (!track) return;
-    const child = track.children[p * PER_PAGE] as HTMLElement | undefined;
-    if (!child) return;
-    track.scrollTo({ left: child.offsetLeft - track.offsetLeft, behavior: "smooth" });
-  }, []);
-
-  const next = () => {
-    const p = Math.min(page + 1, totalPages - 1);
-    setPage(p);
-    scrollToPage(p);
-  };
-  const prev = () => {
-    const p = Math.max(page - 1, 0);
-    setPage(p);
-    scrollToPage(p);
-  };
-
-  useEffect(() => {
-    const track = trackRef.current;
-    if (!track) return;
-    const onScroll = () => {
-      const w = track.clientWidth;
-      const p = Math.round(track.scrollLeft / w);
-      setPage(Math.max(0, Math.min(totalPages - 1, p)));
-    };
-    track.addEventListener("scroll", onScroll, { passive: true });
-    return () => track.removeEventListener("scroll", onScroll);
-  }, [totalPages]);
+  const { trackRef, page, totalPages, next, prev } = useGalleryPages(items.length, 4);
 
   return (
     <div className="cert-carousel">

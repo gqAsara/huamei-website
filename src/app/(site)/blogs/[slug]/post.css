@@ -224,3 +224,14 @@
   .mp-prose { font-size: 16px; }
   .mp-prose p:first-of-type::first-letter { font-size: 52px; }
 }
+
+.mp-terms { margin: -12px 0 30px; color: var(--ink-3); font: 400 14px/1.5 var(--font-body); padding-left: 16px; border-left: 2px solid var(--foil-gold); }
+.mp-inquiry { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; padding-top: 26px; margin-top: 36px; border-top: 1px solid var(--ink-5); }
+.mp-byline, .mp-byline strong, .mp-kicker, .mp-back { font-size: 13px; letter-spacing: 0; text-transform: none; }
+.mp-wrap { padding-inline: clamp(16px,4.5vw,48px); overflow-wrap: anywhere; }
+.mp-h1 { font-size: clamp(32px,4.3vw,54px); letter-spacing: -.04em; }
+@media (max-width: 680px) {
+  .mp-article { margin-top: 34px; }
+  .mp-prose table { display: block; max-width: 100%; overflow-x: auto; }
+  .mp-prose td, .mp-prose th { min-width: 120px; }
+}

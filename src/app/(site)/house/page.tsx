@@ -1,3 +1,4 @@
+import { CatalogueLink } from "@/components/CatalogueLink";
 import Link from "next/link";
 import { LiveChatButton } from "@/components/LiveChat";
 import { getLiveChatConfig } from "@/lib/live-chat";
@@ -121,12 +122,12 @@ export default function HousePage() {
         <div className="tile">
           <div className="k">Founder &amp; projects</div>
           <div className="v"><a href="mailto:jackychan@huamei.io">jackychan@huamei.io</a></div>
-          <div className="sub">Sonia Sun &middot; reads every email</div>
+          <div className="sub">Project enquiries</div>
         </div>
         <div className="tile">
           <div className="k">Office</div>
           <div className="v">+1 310 896 6923</div>
-          <div className="sub">24 / 7</div>
+          <div className="sub">Telephone</div>
         </div>
         <div className="tile">
           <div className="k">Showrooms</div>
@@ -136,9 +137,9 @@ export default function HousePage() {
         <div className="tile cta">
           <div className="k">Or simply</div>
           <div className="v">
-            <Link href="/begin">Begin a project →</Link>
+            <CatalogueLink href="/#quote?source=house">Request a quote →</CatalogueLink>
           </div>
-          <div className="sub">300 pcs minimum &middot; 2 — 4 weeks on demand</div>
+          <div className="sub">Include quantity and target date</div>
         </div>
       </section>
     </main>

@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
+import cataloguePaths from "./src/lib/catalogue-paths.json";
 
 const nextConfig: NextConfig = {
+  devIndicators: false,
   trailingSlash: false,
 
   images: {
@@ -13,7 +15,12 @@ const nextConfig: NextConfig = {
     return [
       // Enforce no trailing slash on every URL.
       { source: "/:path+/", destination: "/:path+", permanent: true },
-      { source: "/volumes/:slug", destination: "/volumes", permanent: true },
+      // Historical article aliases. Keep each reference's own gallery and query string.
+      { source: "/volumes/deepure", destination: "/volumes/heritage-tea", permanent: true },
+      { source: "/volumes/hetao-wang", destination: "/volumes/hetaowang", permanent: true },
+      { source: "/volumes/t2-true-brews", destination: "/volumes/t2-tea", permanent: true },
+      { source: "/volumes/wuliangye", destination: "/volumes/wuliangye-68", permanent: true },
+      { source: "/volumes/zhonghua", destination: "/volumes/zhonghua-dragon", permanent: true },
       // /margin → /blogs (URL renamed 2026-05-04). Permanent (301) so any
       // crawlers that picked up the original /margin URLs migrate cleanly.
       { source: "/margin", destination: "/blogs", permanent: true },
@@ -21,10 +28,14 @@ const nextConfig: NextConfig = {
     ];
   },
 
-  // Only these four buyer entry points serve the approved catalogue.
+  // Keep each design and drawing independently shareable.
   // Studio uses its existing host-based rewrite and the remaining routes stay in Next.
   async rewrites() {
     const entryPoints = [
+      ...cataloguePaths.map(source => ({
+        source,
+        destination: '/catalogue/pages/' + source.slice(1).replace('/', '-') + '.html',
+      })),
       { source: "/", destination: "/catalogue/index.html" },
       { source: "/industry", destination: "/catalogue/industries.html" },
       { source: "/craft", destination: "/catalogue/packaging.html" },

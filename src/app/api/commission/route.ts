@@ -1,3 +1,4 @@
+import { isLocalPreview } from "@/lib/local-preview";
 import { NextResponse } from "next/server";
 import { MAX_BODY_CHARS, validateAttachments } from "@/lib/commission";
 
@@ -95,6 +96,11 @@ export async function POST(request: Request) {
     return failure("A valid email is required.");
   }
   if (!brief) return failure("Please describe your project.");
+
+  // Prevent accidental delivery in local development, including no-JS form posts.
+  if (isLocalPreview(new URL(request.url).hostname)) {
+    return failure("Local preview. No email was sent.", 403);
+  }
 
   const key = process.env.RESEND_API_KEY;
   if (!key) {
