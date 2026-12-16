@@ -58,6 +58,7 @@
 .hm-links.slim{margin-top:14px;padding-top:0;gap:12px 20px;border:0}
 #hm-filter{display:flex;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:32px;padding-block:17px;border-block:1px solid var(--line)}
 #hm-filter label{font-weight:600;font-size:14px;min-width:175px}
+#hm-filter output{font-size:14px;color:var(--muted);margin-left:auto;padding-block:11px;font-variant-numeric:tabular-nums}
 #hm-filter select{display:block;font:400 16px/1.3 var(--sans);width:100%;border:1px solid #bbb6ac;padding:10px 24px 10px 10px;margin-top:6px;border-radius:0;background:transparent;color:var(--ink)}
 #hm-filter button,#hm-filter a{border:0;background:transparent;font:500 15px/1.4 var(--sans);padding:10px 0;color:var(--brand);cursor:pointer}
 .hm-study,.hm-category{display:grid;grid-template-columns:1.08fr .92fr;gap:5%;align-items:center;margin-bottom:var(--space)}
@@ -118,6 +119,9 @@
  .hm-info{margin-top:28px}.hm-info dl div{grid-template-columns:28% 1fr}.hm-note{padding:22px}.hm-note img{margin-bottom:18px}
  .hm-pair{gap:12px}.hm-pair img{aspect-ratio:1}.hm-pair figcaption{font-size:13px}.hm-links{gap:14px 18px}
  #hm-filter{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px}#hm-filter label{min-width:0}#hm-filter select{padding:10px 5px}#hm-filter a{text-align:right}
+ #hm-filter output{grid-column:1/-1;grid-row:2;margin-inline:auto;pointer-events:none;font-size:13px}
+ #hm-filter button,#hm-filter a{grid-row:2;justify-self:start}
+ #hm-filter button{grid-column:1}#hm-filter a{grid-column:2;justify-self:end}
 }
 @media(max-width:510px){
  .hm-inner .hm-grid:not(#hm-filter+.hm-grid){grid-template-columns:1fr}

@@ -2,60 +2,141 @@
 // Curated Huamei studies. Artwork is illustrative. No client or test claims.
 const studioCollection = (() => {
  const studies = {
+  mist: ['Mist blue gift set','rigid','jewellery','Foil edge & woven handles','hot-foil',
+   'A pale blue box sits inside a matching carrier. A narrow gold line marks the join between lid and base, and a drawstring pouch holds the piece.',
+   'Pouch size, closed box dimensions and handle length','Slide the box through the bag opening and check that the handles clear the lid.','Gold mark on blue paper','Lid and base reveal'],
+  shoppers: ['Cord-handle shoppers','bag','fashion','Cord handles & side gussets','',
+   'Deep side folds open out to take a stack of garments. The black and white bags pair the cord colour with the paper.',
+   'Folded garment size, largest stack and preferred handle drop','Lift the full bag by both handles and look for creasing around the cord holes.','Side fold','Cord attachment'],
   amber: ['Amber fragrance box','rigid','beauty','Wrapped board','wraps',
    'A warm paper wrap frames a single glass bottle. The cream insert leaves room for the cap and keeps the label facing up.',
    'Bottle length with cap, widest point and filled weight','Check the fit at the shoulders and lift the bottle out with one hand.','Wrapped corner','Glass and insert'],
+  cutout: ['Die-cut handle bags','bag','lifestyle','Folded top & hand slot','',
+   'A long hand slot runs across the folded top of each carrier. The side panels taper from a broad base to a narrow grip.',
+   'Packed width, depth, height and weight','Lift a loaded sample. Check that the slots line up and leave room for fingers above the product.','Gold lettering','Folded handle edge'],
+  lattice: ['Folded lattice insert','inserts','lifestyle','Triangular paper folds','',
+   'Fluted paper folds inwards from each corner of a square tray. The folds meet in the centre and leave a series of triangular pockets.',
+   'Item profile, quantity per tray and pocket depth','Load the pockets and slide the tray into its sleeve. Check that the folds stay in place.','Sleeve opening','Fluted folds'],
+  twins: ['Arched bottle box','carton','drinks','Shaped window','',
+   'An arched window frames a pair of bottles. The lower edge sits beneath the labels, leaving the front panel visible around the base.',
+   'Bottle height and diameter, filled weight and label position','Stand both bottles in the sample. Check that the window shows each label in full when viewed from the front.','Window arch','Base corner'],
   olive: ['Olive jewellery set','drawer','jewellery','Foil & ribbon pull','hot-foil',
    'Two sliding trays share one paper colour and gold mark. A dark insert keeps the chain separate from the earrings.',
    'Chain length, pendant depth and earring back height','Check that the chain stays in its slot as the drawer opens.','Foil on textured paper','Woven pull tab'],
-  nocturne: ['Fragrance discovery set','drawer','beauty','Fine foil detail','hot-foil',
-   'Six individual slots keep glass vials apart. Fine metallic lines run across the dark sleeve and around the lid artwork.',
-   'Vial diameter, length, cap shape and number of scents','Check the foil proof for broken lines, then test removal of the two middle vials.','Metallic linework','Vial spacing'],
-  clay: ['Terracotta skincare set','drawer','beauty','Printed sleeve','offset',
-   'A fitted tray brings a jar, bottle and spatula together. A ribbon pull opens the illustrated sleeve in one movement.',
-   'Jar diameter, bottle height and spatula length','Check the recesses with the filled products and pull the drawer open on a flat surface.','Sleeve artwork','Tray clearance'],
-  tide: ['Coastal perfume box','rigid','beauty','Fine line print','offset',
-   'A pale blue tray picks up the printed line across the lid. The lid lifts away to reveal the bottle in a single recess.',
-   'Bottle footprint, filled weight and colour target','Compare line sharpness and paper colour on a folded proof.','Contour artwork','Printed lid edge'],
-  botanical: ['Botanical serum carton','carton','beauty','Inside print','offset',
-   'The carton unfolds into an illustrated guide. Two folded paper supports hold the bottle clear of the outer panels.',
-   'Bottle diameter, cap profile and artwork in reading order','Check that creases miss the small type and supports do not rub the label.','Botanical illustration','Flap artwork'],
-  cradle: ['Folded bottle carrier','inserts','drinks','Folded paper support','',
-   'A single folded structure wraps around a bottle. The end panels locate the neck and base while side folds close around the glass.',
-   'Filled bottle weight, shoulder profile and neck diameter','Check the neck opening and lock the base around a full bottle before transit trials.','Folded end panel','Corner lock'],
+  cap: ['Printed cap box','rigid','fashion','Inside lid artwork','offset',
+   'The crown of the cap sits inside a deep square base. An orange and navy print runs from the outer walls to the inside of the hinged lid.',
+   'Crown height, brim length and width across the brim','Close the lid over a full sample and look for pressure marks on the crown.','Inner lid print','Print across a corner'],
+  voyage: ['Travel skincare mailer','mailer','beauty','Five shaped openings','',
+   'A blue tray brings three small bottles, a jar and a tube up to the same display level. Each opening follows the shape of its container.',
+   'A filled sample of each container and the intended order','Lift the jar and tube out separately and check the space between each cap and the lid.','Corrugated lid edge','Tray depth'],
+  coral: ['Coral folding gift box','collapsible','lifestyle','Two-tone paper wrap','wraps',
+   'A coral cover folds over a black inner frame. The corner panels fold inwards so the box can travel flat before assembly.',
+   'Product height, finished footprint and lining colour','Assemble the sample and check that the front flap sits level against the black side walls.','Wrapped lid edge','Contrast side wall'],
+  knot: ['Blue ring drawer','drawer','jewellery','Foil linework & pull tab','hot-foil',
+   'A pair of rings sits upright in a navy tray. The fine line on the pale blue sleeve follows a knot across the top.',
+   'Ring sizes, stone height and spacing between bands','Close the sleeve over the tallest setting and check that both rings stay upright.','Knot illustration','Woven drawer pull'],
+  duo: ['Bottle insert set','inserts','drinks','Shaped bottle recesses','',
+   'Two bottle-shaped openings follow the shoulders and narrow at the neck. A strip of the insert separates the bottle bodies.',
+   'Bottle outline with cap, shoulder height and filled weight','Fit the bottles side by side and check for pressure at each shoulder. Lift one out without moving the other.','Inside lid illustration','Insert corner'],
+  candle: ['Candle drawer box','drawer','lifestyle','Kraft sleeve & fitted tray','',
+   'A white tray slides out of a kraft sleeve. The candle jar sits in a wide recess beside smaller cut-outs for accessories.',
+   'Jar diameter, height with lid and accessory dimensions','Slide the loaded tray shut. Check that the lid clears the sleeve and the jar lifts out easily.','Sleeve lettering','Jar recess'],
+  graphite: ['Graphite folding case','collapsible','fashion','Folding corner panels','wraps',
+   'Four triangular folds let the side panels rise from a flat sheet. The wrap continues across the lid and front flap.',
+   'Flat storage space, assembled height and wrap colour','Raise all four corners on the packing bench and look for any gap where the panels meet.','Corner liner','Hinged side panel'],
+  patisserie: ['Pastel bakery bag','bag','food','Printed pastry motifs','offset',
+   'Pastry illustrations wrap around a light green carrier. The folded side panels open out to take a boxed dessert.',
+   'Largest dessert box, loaded weight and preferred handle drop','Carry the filled bag by both handles and check that the dessert box stays level.','Pastry illustration','Bottom fold'],
   cell: ['Honeycomb bottle insert','inserts','drinks','Die-cut honeycomb','',
    'A honeycomb paper core creates a deep recess for two bottles. The cut edge follows the body and neck of each bottle.',
    'Width across both bottles, height and individual filled weights','Confirm separation between the glass bodies and check clearance above the caps.','Neck cutout','Honeycomb edge'],
-  ribbon: ['Kraft retail bags','bag','fashion','Ribbon handles','',
-   'A family of kraft bags shares a ribbon handle and folded top edge. The base width changes with the product inside.',
-   'Largest packed item, loaded weight and preferred handle drop','Test the handle anchors with a full bag and check the base stays flat.','Handle anchor','Side gusset'],
-  radial: ['Kraft locking insert','inserts','lifestyle','Radial die cut','',
-   'Flexible paper tabs form a circular opening in a fitted tray. A compact mailer folds around the whole assembly.',
-   'Diameter at the support point, container height and weight','Test the tabs for scuffing and make sure the product clears the lid.','Radial cuts','Tray corner'],
-  marble: ['Marbled mailer','mailer','lifestyle','Printed corrugated board','offset',
-   'A deep green interior meets a printed outer wall. The rolling side panels fold over the exposed corrugated edges.',
-   'Packed size, shipping method and space for cushioning','Choose the board with a packed sample, then check the locks and corners after a transit trial.','Printed outer wall','Folded edge'],
-  forest: ['Forest shirt box','rigid','fashion','Paper wrap & tissue','wraps',
-   'A two-piece presentation box leaves room for a folded collar. Matching tissue keeps the garment separate from the board.',
-   'Folded garment dimensions, collar height and number of layers','Check the lid closes without flattening the collar or catching the tissue.','Lid lining','Garment clearance'],
-  gilt: ['Geometric gift box','rigid','food','Patterned foil','hot-foil',
-   'Metallic lines carry a repeat across the lid and sides. A two-piece construction leaves the base available for a divided tray.',
-   'Wrapped piece count, tray layout and artwork repeat','Check the pattern over the corners and verify the fit with wrapped sweets.','Pattern repeat','Wrapped foil corner'],
+  mint: ['Mint and blush mailer','mailer','fashion','Two-colour board','offset',
+   'Wide wings tuck inside the pink walls as the mint lid closes. The folded front edge gives the lid a continuous strip of colour.',
+   'Folded product size, filled weight and inside colour','Load the mailer, close the wings and check for rubbing along the coloured folds.','Lid crease','Folded corner'],
   navy: ['Navy presentation sleeve','carton','lifestyle','Die cut & deboss','deboss',
    'A curved cut lifts away from the sleeve to reveal a metallic layer. A recessed mark sits low on the textured stock.',
    'Contents, opening direction and artwork position','Check the cut for tearing and the recessed mark for legibility under side light.','Recessed mark','Cutaway detail'],
+  chalet: ['House-shaped gift drawers','drawer','food','Divided drawers & pulls','hot-foil',
+   'A pitched roof sits above several pull-out trays. The smaller compartments can hold individually wrapped sweets or gifts of different sizes.',
+   'Wrapped piece sizes, total count and preferred assortment','Fill each drawer with the intended wrapped pieces and slide it past the tray above.','Decorative roof panel','Drawer knob and thumb cut'],
+  divider: ['Divided sock tray','inserts','fashion','Central paper divider','',
+   'A single white partition sets two pairs of rolled socks side by side. The low walls leave the two colours visible when the lid lifts off.',
+   'Roll diameter, length and number of rolls per side','Load the tray and check that the divider stands straight without squeezing the fabric.','Wrapped tray wall','Divider edge'],
+  botanical: ['Botanical serum carton','carton','beauty','Inside print','offset',
+   'The carton unfolds into an illustrated guide. Two folded paper supports hold the bottle clear of the outer panels.',
+   'Bottle diameter, cap profile and artwork in reading order','Check that creases miss the small type and supports do not rub the label.','Botanical illustration','Flap artwork'],
+  marble: ['Marbled mailer','mailer','lifestyle','Printed corrugated board','offset',
+   'A deep green interior meets a printed outer wall. The rolling side panels fold over the exposed corrugated edges.',
+   'Packed size, shipping method and space for cushioning','Choose the board with a packed sample, then check the locks and corners after a transit trial.','Printed outer wall','Folded edge'],
+  watch: ['Kraft watch display','rigid','jewellery','Raised display block','wraps',
+   'A black display block sits above the shallow kraft base. The watch face stays visible as soon as the lid lifts off.',
+   'Case width, strap length and crown projection','Measure the clearance above the glass and check that the strap wraps around the support.','Mark on kraft paper','Stepped display base'],
+  keepsake: ['Baby gift mailer','mailer','lifestyle','Divided tray','',
+   'A straight divider separates the folded fabric from a knitted bear. Both gifts sit side by side beneath a tuck-in lid.',
+   'Folded fabric size, toy dimensions and space for a gift card','Close the lid over the bear and check that its ears clear the side flaps.','Inside lid','Tray divider'],
+  ribbon: ['Kraft retail bags','bag','fashion','Ribbon handles','',
+   'A family of kraft bags shares a ribbon handle and folded top edge. The base width changes with the product inside.',
+   'Largest packed item, loaded weight and preferred handle drop','Test the handle anchors with a full bag and check the base stays flat.','Handle anchor','Side gusset'],
+  nocturne: ['Fragrance discovery set','drawer','beauty','Fine foil detail','hot-foil',
+   'Six individual slots keep glass vials apart. Fine metallic lines run across the dark sleeve and around the lid artwork.',
+   'Vial diameter, length, cap shape and number of scents','Check the foil proof for broken lines, then test removal of the two middle vials.','Metallic linework','Vial spacing'],
+  seal: ['Slim folding carton','carton','beauty','Centre seam & round seal','',
+   'A round gold seal bridges the centre seam. The side panels fold back to reveal a narrow insert with a finger opening above the product.',
+   'Product length, widest point and seal diameter','Bring the panels together over a loaded insert. Check that the seam runs through the centre of the seal.','Round seal','Folded side panel'],
+  silver: ['Silver cutlery case','rigid','lifestyle','Fabric lining & printed wrap','wraps',
+   'A silver patterned cover opens over a blue fabric lining. Folds in the fabric follow the length of the cutlery.',
+   'Length, weight and count of the pieces in the set','Check that the pieces stay apart and that the lid closes without catching the lining.','Wrapped hinge','Fabric at the corner'],
+  radial: ['Kraft locking insert','inserts','lifestyle','Radial die cut','',
+   'Flexible paper tabs form a circular opening in a fitted tray. A compact mailer folds around the whole assembly.',
+   'Diameter at the support point, container height and weight','Test the tabs for scuffing and make sure the product clears the lid.','Radial cuts','Tray corner'],
+  clay: ['Terracotta skincare set','drawer','beauty','Printed sleeve','offset',
+   'A fitted tray brings a jar, bottle and spatula together. A ribbon pull opens the illustrated sleeve in one movement.',
+   'Jar diameter, bottle height and spatula length','Check the recesses with the filled products and pull the drawer open on a flat surface.','Sleeve artwork','Tray clearance'],
   fold: ['Folding presentation box','collapsible','fashion','Foil & hinged corners','hot-foil',
    'Contrast lining continues across the hinged lid. Folded corners let the rigid walls lie flat before the box is assembled.',
    'Assembled dimensions, packed weight and flat storage space','Assemble a sample on the packing bench and check all four corners before closing the lid.','Inside lid foil','Corner hinge'],
+  hours: ['Double-ended drawer box','drawer','fashion','Twin ribbon pulls','offset',
+   'Two trays slide out from opposite ends of a long sleeve. A contrasting ribbon on each end gives the customer a place to pull.',
+   'Size of each folded accessory and the preferred tray travel','Open one side at a time to check that the other tray stays in place.','Sleeve typography','Ribbon and tray'],
+  pine: ['Pine green gift box','rigid','food','Ribbon with metallic edges','wraps',
+   'A green ribbon crosses the lid and sides of a textured box. Its narrow metallic edges frame the bow on top.',
+   'Size of the wrapped assortment, ribbon width and bow height','Tie the bow on a packed sample and check the headroom inside the shipping carton.','Ribbon weave','Lid seam and wrap'],
+  trio: ['Three-piece display set','rigid','beauty','Angled sides & foil','hot-foil',
+   'The removable cover meets the base along a sloping edge. With the cover off, three small cartons stand side by side in a contrasting liner.',
+   'Carton dimensions, row width and amount of label to show','Lift off the cover and check that the centre carton comes out without disturbing the other two.','Fine foil outline','Sloping side edge'],
+  pair: ['Twin bottle mailer','mailer','drinks','Honeycomb paper wrap','',
+   'Each bottle sits in its own channel, wrapped in an open mesh of paper. A central divider runs the length of the box.',
+   'Bottle length, diameter, filled weight and thickness of the wrap','Pack both bottles and close the flap. Check the gap between the necks and the end wall.','Locking tab','Honeycomb wrap'],
+  tide: ['Coastal perfume box','rigid','beauty','Fine line print','offset',
+   'A pale blue tray picks up the printed line across the lid. The lid lifts away to reveal the bottle in a single recess.',
+   'Bottle footprint, filled weight and colour target','Compare line sharpness and paper colour on a folded proof.','Contour artwork','Printed lid edge'],
+  gilt: ['Geometric gift box','rigid','food','Patterned foil','hot-foil',
+   'Metallic lines carry a repeat across the lid and sides. A two-piece construction leaves the base available for a divided tray.',
+   'Wrapped piece count, tray layout and artwork repeat','Check the pattern over the corners and verify the fit with wrapped sweets.','Pattern repeat','Wrapped foil corner'],
+  cube: ['Vermilion cube','collapsible','lifestyle','Fold-in gussets','wraps',
+   'A square lid closes over four deep sides. Diagonal folds inside the corners keep the outside faces clear for artwork.',
+   'Item width and height, weight and lid clearance','Check that the folds sit against the walls without pressing on the product.','Lid overhang','Inside corner fold'],
+  vials: ['Kraft vial wallet','carton','beauty','Paper slots & blind mark','deboss',
+   'A folding kraft cover opens around a row of small vials. Narrow slots keep each sample visible and give the labels room to face upwards.',
+   'Vial length, cap diameter and number of samples','Check that the slots hold each vial when the wallet is tilted and still allow easy removal.','Recessed lettering','Folded spine'],
+  cradle: ['Folded bottle carrier','inserts','drinks','Folded paper support','',
+   'A single folded structure wraps around a bottle. The end panels locate the neck and base while side folds close around the glass.',
+   'Filled bottle weight, shoulder profile and neck diameter','Check the neck opening and lock the base around a full bottle before transit trials.','Folded end panel','Corner lock'],
   winter: ['Advent drawers','drawer','lifestyle','Numbered foil','hot-foil',
    'Each compartment has a numbered front and a discreet thumb notch. The drawer openings follow the size of each gift.',
    'Number of gifts, individual dimensions and preferred opening order','Load all drawers and check that each opens independently without shifting the others.','Foil numerals','Thumb notch'],
-  citrus: ['Citrus fragrance case','rigid','beauty','Illustrated inner lid','offset',
-   'The inner lid opens to an illustrated citrus print. A continuous orange frame surrounds the glass bottle.',
-   'Bottle shape, label position and inner lid artwork','Check colour against the printed proof and inspect the hinge after repeated opening.','Inside illustration','Hinge and tray'],
+  forest: ['Forest shirt box','rigid','fashion','Paper wrap & tissue','wraps',
+   'A two-piece presentation box leaves room for a folded collar. Matching tissue keeps the garment separate from the board.',
+   'Folded garment dimensions, collar height and number of layers','Check the lid closes without flattening the collar or catching the tissue.','Lid lining','Garment clearance'],
+  nightfall: ['Halloween sweet drawer','drawer','food','Illustrated sleeve','offset',
+   'A black drawer carries wrapped sweets beneath a violet sleeve. A short pull tab keeps the opening edge clear of the illustration.',
+   'Wrapped sweet dimensions, number per tray and print artwork','Check how the illustration meets the fold and slide out the loaded tray using the tab.','Sleeve illustration','Drawer lip'],
   linen: ['Gift box with paper band','rigid','food','Printed band & tie','offset',
    'A printed band wraps a neutral lift-off box. Seasonal artwork can change on the band while the inner construction stays the same.',
    'Wrapped product size, tray layout and finished band width','Check that the band slides freely without marking the paper or catching the lid.','Kraft band print','Tie and tag'],
+  citrus: ['Citrus fragrance case','rigid','beauty','Illustrated inner lid','offset',
+   'The inner lid opens to an illustrated citrus print. A continuous orange frame surrounds the glass bottle.',
+   'Bottle shape, label position and inner lid artwork','Check colour against the printed proof and inspect the hinge after repeated opening.','Inside illustration','Hinge and tray'],
  };
  const all=Object.keys(studies);
  const items=Object.fromEntries(all.map(id=>{
@@ -226,9 +307,13 @@ const studioCollection = (() => {
  function gallery(a){
   const {id,name,format,industry,copy,need,detail,check,views}=a;
   const src=ask(a);
-  const diagram=({botanical:'bottle-carton',olive:'jewel-tray',radial:'insert',ribbon:'paper-bag',navy:'tuck-carton'})[id];
-  const more=all.filter(k=>k!==id&&(items[k].industry===industry||items[k].format===format));
-  const related=[...new Set([...more,'clay','nocturne','tide'].filter(k=>k!==id))].slice(0,3);
+  const diagram=({botanical:'bottle-carton',olive:'jewel-tray',radial:'insert',ribbon:'paper-bag',navy:'tuck-carton',
+   mist:'paper-bag',shoppers:'paper-bag',patisserie:'paper-bag',knot:'jewel-tray',twins:'bottle-carton'})[id];
+  // Rotate ties so neighbouring products lead to different examples in the same family.
+  const index=all.indexOf(id);
+  const neighbours=all.slice(index+1).concat(all.slice(0,index));
+  const relevance=k=>(items[k].industry===industry?3:0)+(items[k].format===format?2:0);
+  const related=neighbours.filter(relevance).sort((a,b)=>relevance(b)-relevance(a)).slice(0,3);
   return `<div class="wrap hm-inner">
   ${bread([['Home','#home'],['Our work','/work'],[name]])}
   <section class="hm-study"><div class="hm-views">
@@ -253,7 +338,12 @@ const studioCollection = (() => {
     main.querySelectorAll('[data-photo]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
   });
  }
- const matches=(id,f,s)=>(!f||items[id].format===f||({olive:['bag','inserts'],radial:['mailer'],nocturne:['inserts'],clay:['inserts'],cradle:['carton'],amber:['inserts']}[id]||[]).includes(f))&&(!s||items[id].industry===s);
+ const otherFormats={
+  olive:['bag','inserts'],radial:['mailer'],nocturne:['inserts'],clay:['inserts'],cradle:['carton'],amber:['inserts'],
+  mist:['bag'],candle:['inserts'],keepsake:['inserts'],voyage:['inserts'],pair:['inserts'],duo:['rigid'],
+  vials:['inserts'],divider:['rigid'],chalet:['inserts'],watch:['inserts'],knot:['inserts']
+ };
+ const matches=(id,f,s)=>(!f||items[id].format===f||otherFormats[id]?.includes(f))&&(!s||items[id].industry===s);
  const byFamily=f=>all.filter(id=>matches(id,f));
  function collection(f,s){
   if(!Object.hasOwn(formats,f))f='';
@@ -261,7 +351,8 @@ const studioCollection = (() => {
   const filter=(label,current,opts,param)=>`<label>${label}<select name="${param}"><option value="">All</option>${Object.entries(opts).map(([id,item])=>`<option value="${id}" ${current===id?'selected':''}>${h(item.name)}</option>`).join('')}</select></label>`;
   const ids=all.filter(id=>matches(id,f,s));
   return page('Our work','Explore the Huamei design collection. Open any sample to see its construction, paper details and what to check before production.',
-    `<form id="hm-filter">${filter('Packaging',f,formats,'format')}${filter('Industry',s,industries,'industry')}<button class="under">Apply</button><a href="/work">Reset</a></form>
+    `<form id="hm-filter">${filter('Packaging',f,formats,'format')}${filter('Industry',s,industries,'industry')}<button class="under">Apply</button><a href="/work">Reset</a>
+     <output>${ids.length===all.length?all.length:ids.length+' of '+all.length} designs</output></form>
     ${ids.length?tiles(ids):'<p>No matching designs. <a class="under" href="/work">See all designs →</a></p>'}
     <div class="hm-links">${link('Structural drawings →','/drawings')}${link('External design references →','#cases')}</div>`);
  }
@@ -279,9 +370,9 @@ const studioCollection = (() => {
     <div class="hm-callout"><b>${market?'What to send':'For your sample'}</b><p>${h(alt)}.</p></div>
     ${button(market?'Discuss your project':'Quote this format',href)}</div>
     <a href="${workUrl(primary)}">${photo(primary,0,true,true)}<span>${h(items[primary].name)} ${arrow}</span></a></section>
-    ${sectionTitle('Huamei collection','Construction & details',link('Our work →','/work'))}
-    <div class="hm-grid">${more.map(k=>tile(k)).join('')}${tile(primary,items[primary].views[4],items[primary].detail,null,4)}
-    ${!market&&drawingFor[id]?technical(drawingFor[id]):tile(primary,items[primary].views[3],items[primary].name,null,3)}</div>
+    ${sectionTitle('Huamei collection','Construction & details',link('View all '+designs.length+' designs →','/work'+encode('work',{[market?'industry':'format']:id})))}
+    <div class="hm-grid">${more.map(k=>tile(k)).join('')}
+    ${!market&&drawingFor[id]?technical(drawingFor[id]):''}</div>
     ${articleLinks()}
     ${quoteStrip('Planning a production run?','Minimums and timing depend on the structure, artwork and quantity. We confirm sample costs, production and shipping separately.',href)}
    </div>`
