@@ -1,6 +1,6 @@
 ---
 title: "How rigid box tooling costs work: dies, moulds, and setup at MOQ 300+"
-description: "A buyer's guide to tooling costs in custom luxury rigid box manufacturing — covering foil dies, emboss tools, foam die-cuts, moulded pulp tools, and how these one-time setup costs amortise across order volumes from 200 to 5,000 pieces."
+description: "Compare tooling costs for 300, 500 and 1,000 rigid boxes. Check which foil dies, insert moulds and cutting tools can be reused on a repeat order."
 slug: "rigid-box-tooling-costs"
 section: "blogs"
 primaryKeyword: "rigid box tooling costs"
@@ -11,7 +11,7 @@ secondaryKeywords:
   - "emboss die packaging"
   - "rigid box setup cost"
 intent: "investigative"
-wordCount: 1100
+wordCount: 1202
 author:
   name: "Sonia Sun"
   role: "Founder"
@@ -19,7 +19,7 @@ author:
   factory: "Henan"
   url: "/house/people"
 publishedAt: "2026-05-17T10:00:00+08:00"
-updatedAt: "2026-05-17T10:00:00+08:00"
+updatedAt: "2026-12-16T17:12:00+08:00"
 schema: "Article"
 internalLinks:
   - "/craft/rigid"
@@ -50,7 +50,7 @@ geo:
 
 # How rigid box tooling costs work: dies, moulds, and setup at MOQ 300+
 
-By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 17 May 2026. Updated 17 May 2026.
+By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 17 May 2026. Updated 16 December 2026.
 
 Sonia Sun has managed tooling and die fabrication for custom rigid box orders at Huamei since founding the company in Zhengzhou in 1992 — across every structure type in the library of ninety-nine structures, from flat-lid magnetic boxes to octagonal theatre presentations. The construction context for this sits in [custom luxury rigid box manufacturing](/blogs/custom-luxury-rigid-box-manufacturing), which walks through greyboard, wrapping, and assembly tolerances end-to-end.
 
@@ -86,7 +86,7 @@ The [Luoyang Dukang](/volumes/dukang) octagonal theatre box required a custom st
 
 **Foam die-cut inserts.** A CNC router or die-cut press cuts the foam to the product cavity shape. The die cost for a foam insert is lower than a foil die and fabrication is fast — typically 1–2 days for the die, 2–5 days total added to the sample timeline. Foam dies are retained for repeat orders.
 
-**Moulded paper pulp inserts.** A two-sided metal mould shapes the wet pulp under vacuum into the product contour. This is the highest tooling cost in the standard insert range — the mould is precision-machined and requires more fabrication time (10–15 days) than a die-cut tool. At 200 pieces, a pulp mould cost is often larger than the box tooling cost and can dominate the first-order per-unit cost. At 500–2,000 pieces, it amortises to an acceptable level. Brands that need pulp inserts for sustainability positioning should model the mould cost against their expected repeat volume before committing.
+**Moulded paper pulp inserts.** A two-sided metal mould shapes wet pulp to the product contour. Ask for the mould charge separately from the price of each insert. If one mould serves the full run, divide its charge by 300, 500 or 1,000 to compare the same insert at each quantity. Use the confirmed order volume for the launch budget. Count future orders only after the supplier confirms that the mould can be reused.
 
 **Hand-assembled paper inserts.** No tooling cost. A hand-assembled paper insert (folded from greyboard or card) is designed in the sample round and confirmed against the actual box with no die required. This is the correct default insert type for first orders at 300-piece MOQ — it avoids tooling cost and provides adequate presentation and protection for most wellness, tea, and cosmetic product weights.
 

@@ -11,7 +11,7 @@ secondaryKeywords:
   - "custom rigid box pricing"
   - "rigid box MOQ cost"
 intent: "commercial"
-wordCount: 1100
+wordCount: 1249
 author:
   name: "Sonia Sun"
   role: "Founder"
@@ -19,7 +19,7 @@ author:
   factory: "Henan"
   url: "/house/people"
 publishedAt: "2026-05-30T10:00:00+08:00"
-updatedAt: "2026-05-30T10:00:00+08:00"
+updatedAt: "2026-12-16T17:12:00+08:00"
 schema: "Article"
 internalLinks:
   - "/craft/rigid"
@@ -50,11 +50,13 @@ geo:
 
 # Luxury rigid box price per unit: what drives cost and how to get an accurate quote
 
-By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 30 May 2026. Updated 30 May 2026.
+By Sonia Sun, Founder, Huamei 華美 — since 1992. Published 30 May 2026. Updated 16 December 2026.
 
 Sonia Sun has quoted luxury rigid box orders for brands across cosmetic, spirits, tea, and gifting categories since founding Huamei in Zhengzhou in 1992 — across four factories in Henan, Zhejiang, Sichuan, and Guizhou. The structural options that affect cost are covered in detail at [rigid box structures](/craft/rigid).
 
-Brands asking for a luxury rigid box price per unit often receive a range so wide it is not useful, because the price depends almost entirely on specification decisions the brand has not yet made. A two-piece lift-off lid box in plain coated art paper at 500 pieces costs differently from a magnetic flip-top in soft-touch laminate with hot-foil and spot-UV at 200 pieces. This guide breaks down the five cost drivers so a buyer can understand where the cost is before asking for a quote — and what information a factory needs to give a number that is actually accurate.
+Ask each factory to quote the same rigid box at 300, 500 and 1,000 pieces. Keep the dimensions, board, wrap, closure, insert, artwork and delivery terms identical. Request separate first-order and repeat-order figures at each quantity, with sample, tooling and freight charges itemised.
+
+To compare closures, hold the quantity at 300 pieces and ask for a lift-off lid and a magnetic flap with the same finish. Ask the supplier to list any changes to board, hardware or assembly that each closure requires.
 
 ## What factors determine the price per unit for a luxury rigid box?
 
@@ -62,7 +64,7 @@ Brands asking for a luxury rigid box price per unit often receive a range so wid
 
 Rigid box pricing does not work like folding-carton pricing, where material cost is the dominant variable and quantity brackets drop the per-unit cost predictably. In rigid box production, the variable cost is labour: the hand-wrapping of the greyboard core, the foil registration, the closure seating, and the final inspection under raking light. A human hand makes each box. That time is priced per unit — and does not compress as dramatically as material cost does with volume.
 
-The practical implication: a 200-piece order of a complex foil-emboss-magnetic box costs more per unit than a 2,000-piece order of the same box, but the per-unit cost reduction from 200 to 2,000 pieces is smaller than buyers coming from folding-carton sourcing expect. The floor cost is set by the hand-assembly time, not the material.
+If a supplier quotes one fixed die charge, divide it by 300, 500 or 1,000 to find its contribution to each unit price. Add it only when the quoted unit price excludes tooling. The time spent wrapping and assembling each box still matters at the larger quantity.
 
 ## How does greyboard thickness affect rigid box price?
 
@@ -100,6 +102,6 @@ For brands evaluating closure types on cost, the lift-off lid is the cost-effici
 
 A request that produces a useful quote contains: finished external dimensions (L × W × D in mm); lid and base greyboard weight (1.5, 2.0, or 2.5 mm); closure type (lift-off, magnetic, drawer, clamshell); wrap paper type and surface (coated art, soft-touch laminate, specialty paper, kraft); primary surface decoration (foil — specify panel coverage area; emboss; spot UV; laminate); quantity; destination port (for [Incoterms](https://iccwbo.org/business-solutions/incoterms-rules/) and freight estimate); and whether [FSC](https://fsc.org/en) certification is required.
 
-A brief that omits closure type, surface decoration, and quantity cannot produce a meaningful per-unit figure — the range between a simple and a complex spec at 200 pieces is wide enough to change the sourcing decision.
+Before choosing a quote, confirm which charges recur and how long the supplier will keep the tooling. If the artwork changes on a reorder, ask whether the new logo or foil area needs a new die.
 
-Huamei's standard sample cycle is 7–10 days from artwork and specification lock; production follows at 15–20 days. MOQ floor is 300+ pieces. Start a brief at [/begin](/begin) — the quoting form captures the specification variables above and routes to the factory team in Henan.
+Huamei’s minimum production order is 300 pieces. For several designs, list the quantity for each and ask whether they can share a run. [Request a quote](/begin) and confirm the sample cost, production schedule and transit time separately.
