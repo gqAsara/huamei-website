@@ -2,6 +2,7 @@
 
 import { CatalogueLink } from "@/components/CatalogueLink";
 import Image from "next/image";
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { quoteForPage } from "@/lib/catalogue-quote";
@@ -20,7 +21,13 @@ function NavigationLinks() {
 }
 
 function NewsLinks() {
-  return <><a href="/news">Packaging Q&amp;A</a><a href="/company-updates">Company updates</a></>;
+  return (
+    <>
+      <Link href="/news" prefetch={false}>Packaging Q&amp;A</Link>
+      <Link href="/company-updates" prefetch={false}>Company updates</Link>
+      <Link href="/research" prefetch={false}>Packaging Research</Link>
+    </>
+  );
 }
 
 export function PrimaryNav() {
@@ -64,7 +71,7 @@ export function PrimaryNav() {
             <summary>News &amp; Q&amp;A</summary>
             <div><NewsLinks /></div>
           </details>
-          <a href="/#ordering">How to order</a>
+          <CatalogueLink href="/#ordering">How to order</CatalogueLink>
         </nav>
         <a
           className="buyer-quote"
@@ -79,7 +86,7 @@ export function PrimaryNav() {
           <nav aria-label="Mobile navigation">
             <NavigationLinks />
             <NewsLinks />
-            <a href="/#ordering">How to order</a>
+            <CatalogueLink href="/#ordering">How to order</CatalogueLink>
           </nav>
         </details>
       </div>

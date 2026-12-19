@@ -12,6 +12,11 @@
 - [Packaging Q&A](https://huamei.io/news) — illustrated answers for buyers comparing quotes, selecting structures and approving samples. Weekly studies include their method, results, limitations and downloadable data.
 - [Packaging Q&A RSS](https://huamei.io/news/feed.xml) — recent questions in publication order.
 
+## Packaging Research
+
+- [Huamei Packaging Research](https://huamei.io/research) — factory reports on turning packaging designs into production specifications.
+- [What has to be redrawn before an AI packaging design can go to print?](https://huamei.io/research/ai-packaging-design-to-print) — HPR-001 covers opening direction, flat artwork, colour separations, foil and sample approval.
+
 ## Sustainability & international supply chain
 
 - Over 80% of factory energy from solar — green-energy use across the press floors.

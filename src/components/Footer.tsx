@@ -13,7 +13,8 @@ const sections = [
     ["Quality standards", "/house/standards"], ["Certifications", "/house/certifications"],
   ]],
   ["News & Q&A", [
-    ["Packaging Q&A", "/news"], ["Company updates", "/company-updates"], ["Packaging guides", "/blogs"],
+    ["Packaging Q&A", "/news"], ["Company updates", "/company-updates"],
+    ["Packaging Research", "/research"], ["Packaging guides", "/blogs"],
   ]],
   ["Work with us", [
     ["How to order", "/#ordering"], ["Request a quote", "/#quote"],
