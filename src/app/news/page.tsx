@@ -41,6 +41,7 @@ export default async function PackagingNewsPage() {
         <div><h1>Packaging Q&amp;A</h1><p>One packaging decision each day, from the first quote to sample approval. Our weekly study includes the method, results and data you can download.</p></div>
         <div className="news-mast-links">
           {previousStudy && <a className="news-rss" href={"/news/" + previousStudy.date}>Latest packaging study</a>}
+          <Link className="news-rss" href="/research" prefetch={false}>Packaging Research</Link>
           <a className="news-rss" href="/news/feed.xml">RSS feed</a>
         </div>
       </header>

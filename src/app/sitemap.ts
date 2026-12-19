@@ -4,6 +4,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { navCategories } from "@/lib/nav";
 import { getAllBlogPosts } from "@/lib/blogs";
+import { getResearchReports, RESEARCH_URL } from "@/lib/research";
 import { getNewsIssues, NEWS_URL } from "@/lib/news";
 
 export const revalidate = 60;
@@ -66,6 +67,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const blogs = getAllBlogPosts();
   const news = await getNewsIssues();
+  const reports = getResearchReports(now);
 
   return [
     {
@@ -79,6 +81,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: issue.publishedAt ?? issue.date,
       changeFrequency: "yearly" as const,
       priority: 0.7,
+    })),
+    ...(reports.length ? [{
+      url: RESEARCH_URL,
+      lastModified: reports.map(report => report.updated ?? report.date).sort().at(-1),
+      changeFrequency: "weekly" as const,
+    }] : []),
+    ...reports.map(report => ({
+      url: report.url,
+      lastModified: report.updated ?? report.date,
+      images: report.images.map(image => SITE + image.src),
     })),
     ...staticPaths.map((path) => ({
       url: `${SITE}${path}`,
